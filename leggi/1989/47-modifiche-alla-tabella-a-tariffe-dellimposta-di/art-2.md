@@ -1,0 +1,5 @@
+Art. 2
+La presente legge entra in vigore il 1° giugno 1989.
+Data dalla Nostra Residenza, addì 5 maggio 1989/1688 d.F.R.
+I CAPITANI REGGENTI Mauro Fiorini - Marino Vagnetti
+IL SEGRETARIO DI STATO PER GLI AFFARI INTERNI Alvaro Selva
