@@ -1,0 +1,61 @@
+Art. 7
+Per coloro che violano le disposizioni in materia di trasporti di merci pericolose si applicano le
+norme di cui al Titolo Nono della Legge 20 settembre 1985 n.106.
+In materia di revisione, sospensione e revoca del Certificato di formazione professionale si fa
+riferimento, rispettivamente, agli articoli 17, 18 e 19 della Legge medesima.
+Il trasporto di merci pericolose in eccedenza rispetto alla massa massima autorizzata è punito con
+una sanzione pecuniaria amministrativa da lire cinquecentomila a lire due milioni.
+Il trasporto di merci pericolose senza regolare autorizzazione, ove prescritta, oppure senza rispettare
+le condizioni atte a tutelare la sicurezza è punito, senza pregiudizio di eventuali sanzioni penali, con
+una sanzione pecuniaria amministrativa da lire cinquecentomila a lire due milioni e la sospensione
+della Patente di Guida da due a sei mesi.
+Dato dalla Nostra Residenza, addì 8 giugno 1995/1694 d.F.R.
+I CAPITANI REGGENTI
+Marino Bollini - Settimio Lonfernini
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Antonio Lazzaro Volpinari
+Allegato - 1 -
+PROGRAMMA DI ESAME PER IL RILASCIO DEL CERTIFICATO DI FORMAZIONE
+PROFESSIONALE
+1)Normativa in vigore riguardante il trasporto di merci pericolose su strada.
+2)Classificazione merci pericolose (prodotti puri, miscele, rifiuti, rubriche collettive).
+3)Prescrizioni generali riguardanti il trasporto di tutte le merci pericolose.
+4)Principali tipi di rischi.
+5)Misure di prevenzione e di sicurezza appropriate per i diversi tipi di rischi
+6)Il trasporto di merci pericolose in cisterne, alla rinfusa imballate.
+7)Controllo delle merci pericolose (stato e condizionamento).
+8)Divieto di carico in comune sul medesimo veicolo o nei contenitori.
+9)Prescrizioni da osservare per lo stanziamento dei veicoli trasportanti merci pericolose.
+10)Etichettatura e segnaletica di pericolo sui veicoli.
+11)Precauzioni da adottare per il carico e lo scarico di merci pericolose.
+12)Il trasporto di materie radioattive.
+13)Il trasporto di esplosivi.
+14)Il trasporto di rifiuti pericolosi.
+15)Documentazione di trasporto - schede di sicurezza - abilitazione conducenti.
+16)L'oggetto ed il funzionamento dell'attrezzatura tecnica dei veicoli adibiti al trasporto di merci
+pericolose.
+17)Ciò che un conducente di veicolo deve fare e ciò che non deve fare quando trasporta merci
+pericolose.
+18)Comportamento da adottare dopo un incidente (primi soccorsi, sicurezza della circolazione,
+ecc.).
+19)Prevenzione e nozioni di pronto soccorso in relazione al tipo di pericolo della merce
+trasportata.
+20)Attrezzature di protezione e di prevenzione obbligatoriamente in dotazione al veicolo.
+21)Movimentazione e stivaggio dei colli sui veicoli.
+22)Criteri per l'ammaraggio dei colli sui veicoli.
+23)Conoscenza dei vari tipi di colli.
+24)Modalità di identificazione dei colli di tipo approvato, loro etichettatura e condizionamento.
+25)Conoscenza generale di un veicolo cisterna o di contenitori cisterna - attrezzature - accessori -
+dispositivi di sicurezza.
+26)Cisterne per il trasporto di gas compressi, liquefatti, fortemente refrigerati.
+27)Nozioni sul comportamento in marcia dei veicoli con cisterna o contenitori cisterna compresi i
+movimenti del carico.
+28)Operazioni di carico e scarico di veicoli cisterna.
+29)La bonifica della cisterna o di contenitori cisterna.
+Le conoscenze di cui ai punti 12), 13) e da 21) a 24), specifiche per i conducenti di veicoli che
+trasportano merci pericolose non in cisterna, devono essere in particolare accertate nel corso
+dell'esame.
+Le conoscenze di cui ai punti da 25) a 29), specifiche per i conducenti di veicoli cisterna o
+contenitori cisterna che trasportano merci pericolose devono essere in particolare accertate nel corso
+dell'esame.
