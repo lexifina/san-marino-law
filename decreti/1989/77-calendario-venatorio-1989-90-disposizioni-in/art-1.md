@@ -1,0 +1,5 @@
+Art. 1
+L'esercizio venatorio nella Repubblica di San Marino è soggetto
+al sistema di caccia controllata.
+L'esercizio della cacci è subordinato al possesso dello speciale
+tesserino rilasciato dalla Federazione Sammarinese della Caccia.
