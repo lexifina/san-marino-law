@@ -1,0 +1,192 @@
+Art. 3
+ Il Decreto 30 novembre 1995 n.133 espleta i suoi effetti fino al 1° gennaio 1998.
+Dato dalla Nostra Residenza, addì 29 dicembre 1997/1697 d.F.R.
+
+I CAPITANI REGGENTI
+Luigi Mazza - Marino Zanotti
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+UFFICIO PROGRAMMAZIONE ECONOMICA
+- CENTRO ELABORAZIONE DATI E STATISTICA
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+N.11 posti di Addetto a tempo parziale - Addetto Pulizie
+(1 posto a 33 ore mensili, 1 posto a 40 ore mensili, 1 posto a 4 ore sett., 1 posto a 6 ore sett. + 10 ore mensili, 2 posti a 12 ore sett., 1
+posto a 18 ore sett., 1 posto a 24 ore sett., 1 posto a 25 ore sett., 2 posti a 30 ore sett.)
+
+N. 2 posti di Addetto Qualificato - Addetto Tecnico
+
+
+
+
+
+
+
+
+
+
+
+Il personale inquadrato nei posti di " Addetto - Addetto Pulizie" a tempo parziale e non, che presti eventualmente servizio nei Reparti ha diritto alla
+corresponsione dell'indennità prevista per tale servizio, in proporzione alle ore effettuate.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SERVIZI VARI DEL SETTORE PUBBLICO ALLARGATO
+
+N. 5 posti di Addetto
+per inserimento temporaneo di personale, come previsto dall'Accordo P.A. - OO.SS. del 23 settembre 1994.
