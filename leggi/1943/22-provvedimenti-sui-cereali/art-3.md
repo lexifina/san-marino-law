@@ -1,0 +1,6 @@
+Art. 3.
+E' consentito - con l'autorizzazione scritta dell'Ispettorato Politico - di cambiare il prodotto
+trattenuto per la semina con prodotti selezionati di seme.
+Le quantità lasciate a disposizione dei produttori per fabbisogno famigliare, per l'alimentazione del
+bestiame e per le semine non possono formare oggetto di atti di compra vendita.
+Le eventuali eccedenze ai bisogni indicati nell'art.2 devono essere consegnati all'ammasso.
