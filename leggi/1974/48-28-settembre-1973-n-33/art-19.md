@@ -1,0 +1,57 @@
+Art. 19
+Le quote eccedenti il rapporto di copertura massimo ammissibile su ogni area pertinente sono
+destinate a verde. Sono vietati sulle aree destinate a verde depositi di materiali non di stretta
+necessità dell'abitazione e qualsiasi costruzione anche precaria.
+Data dalla Nostra Residenza, addì 3 luglio 1974-1673 d.F.R.
+I CAPITANI REGGENTI
+Ferruccio Piva - Giordano Bruno Reffi
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Giuseppe Lonfernini
+
+ALLEGATO "A"
+ZONA ARTIGIANALE DI GALAZZANO
+Foglio 3 numeri: 6-b, 10-b, 111, 11, 13, 14, 12, 232, 230, 66, 15- b, 196-b, 19-b, 199-b, 125.
+ZONA ARTIGIANALE DI CA' MARTINO
+F. 19 numeri: 42, 41, 277, 276, 280, 275, 273, 39, 271, 270, 269, 38, 266, 264, 265, 252, ,251, 253,
+254, 255, 256, 35, 257, 260, 246, 307, 281, 249, 37, 278, 262, 261, 33-b, 32-b, 30-b, 27-b, 29-b, 34-
+b.
+ZONA DI ESPANSIONE ARTIGIANALE DI CA' MARTINO
+Foglio 19 numeri: 33-a, 32-a, 30-a, 27-a, 29-a, 34-a, 28, 26, 31, 7, 8, 9.
+Foglio 17 numeri: 186, 185, 153, 154, 155.
+ZONA INDUSTRIALE DI CA' CHIAVELLO
+Foglio 48 numeri: 325, 313, 312, 309, 311, 310, 306, 305, 307, 308, 304, 303, 298, 301, 302, 300,
+299, 317-b, 316-b, 315-b, 314- b, 297, 296, 295, 231, 230-b, 229, 228, 226-b, 225-b, 224, 223, 183-
+b.
+Foglio 47 numeri: 151-b, 99, 48, 49, 98, 185, 47, 46, 45, 97, 96, 43, 42, 44, 94-b, 92, 144-b, 143.
+Foglio 46 numeri: 137-b, 138-b, 156, 180, 140, 142, 141, 132-b, 143, 147, 148.
+Foglio 57 n. 26.
+ZONA ESPANSIONE INDUSTRIALE DI CA' CHIAVELLO
+Foglio 48 numeri: 232-b, 234-b, 233, 239, 238, 236, 235, 237, 240-b, 196-b, 241, 242-b, 246, 247,
+249-b.
+ZONA INDUSTRIALE DI GAULDICCIOLO
+Foglio 16 numeri: 490, 487, 489, 551, 43, 553, 52, 554, 583, 321, 140, 310, 1, 3, 4, 6, 5, 480, 9, 8,
+7, 10, 376, 14, 13, 15, 16, 21, 17, 18, 19, 287, 581, 20, 582, 549, 375, 374, 11, 12, 24, 366, 27, 300,
+576, 577, 575, 573, 301, 368, 574, 572, 312, 28, 29, 32, 30, 31, 288, 36, 552, 37, 44, 45, 488, 38,
+40, 39, 41, 48, 304, 53, 42, 337, 62, 66, 338, 60, 58, 57, 56, 55, 427, 330, 64, 459, 473, 439, 96, 95,
+438, 570, 115, 94, 571, 466, 467, 382, 383, 380, 97, 98, 99, 465, 291, 468, 458, 116-b, 470, 378,
+460, 114, 343, 113, 112, 322, 141, 153-b, 154-b, 514, 155, 505, 156, 507, 508, 506, 510, 509, 158,
+151, 511, 159, 160, 161, 162, 163, 512, 513, 165, 143, 144, 148, 149, 331, 142, 145, 147, 152, 150,
+151, 146, 538-b, 537-b, 183-b, 184-b, 189-b, 497, 540, 498, 536, 209, 208, 207, 206, 535, 205, 204,
+212, 211, 210, 181, 494, 294, 182, 178, 179, 180, 533, 200, 201, 534, 202, 203, 369, 234, 242-b,
+535, 415, 236, 296, 241, 244-b, 261, 260, 262-b, 240, 230, 229, 231, 413, 414, 233, 232.
+ZONA DI ESPANSIONE RESIDENZIALE DI MURATA
+Foglio 54 numeri: 4, 5, 3, 6, 7, 8, 9, 383, 384, 443, 444, 648, 647, 646, 15, 16, 17, 18, 19, 20, 21,
+22, 23, 27, 624, 479, 477, 481, 480, 531, 530, 529, 565, 549-b, 675-b, 645, 421.
+Foglio 44 numeri: 211, 212, 213, 214, 216, 217, 218, 219, 220, 221, 222, 223, 228, 243, 529.
+Foglio 52 numeri: 269-b, 270, 271, 272, 306, 308, 275, 274, 276.
+Foglio 53 numeri: 16, 17, 18, 19-b, 14-b.
+ZONA DI ESPANSIONE RESIDENZIALE DI FIORENTINO
+Foglio 62 numeri: 296-b, 9, 10, 13-b, 31-b, 113-b, 112-b, 94, 247, 92, 93, 91, 114-b.
+ZONA DI ESPANSIONE RESIDENZIALE DI DOMAGNANO
+Foglio 22 numeri: 216, 220, 221, 222-b, 194, 193, 191.
+ZONA DI ESPANSIONE RESIDENZIALE DI LESIGNANO
+Foglio 14 numeri: 120, 121, 122, 124, 165, 167, 126, 127, 132, 350, 351-b, 169, 170, 171, 172, 125,
+128, 129, 130, 131, 137-b, 353-b.
+ZONA DI ESPANSIONE RESIDENZIALE DI CHIESANUOVA
+Foglio 59 numeri: 140-b, 228, 229, 226, 225, 227, 224, 221-b, 222-b.
