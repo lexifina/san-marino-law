@@ -1,0 +1,7 @@
+Art. 4
+L'autorizzazione di spese, per l'esercizio 1981, derivanti da leggi e decreti attualmente in vigore, che
+regolano attività o interventi di carattere continuativo o ricorrente, è disposta dalla presente legge
+entro i limiti degli importi indicati in corrispondenza di ciascun capitolo di spesa dell'allegato stato
+di previsione. Le procedure di gestione e le modalità di erogazione sono quelle indicate dalle leggi
+espressamente richiamate nella denominazione dei capitoli o nell'elenco allegato alla presente legge
+(Allegato B).
