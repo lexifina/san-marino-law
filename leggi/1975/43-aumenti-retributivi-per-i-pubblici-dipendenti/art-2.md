@@ -1,0 +1,69 @@
+Art. 2
+Il prospetto retribuzioni allegato alla legge 22 dicembre 1972 n. 41 e l'allegato "F" della medesima
+sono sostituiti da quelli allegati alla presente legge.
+Data dalla Nostra Residenza, addì 20 novembre 1975-1675 d.F.R.
+I CAPITANI REGGENTI
+Giovanni Vito Marcucci - Giuseppe Della Balda
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Giuseppe Lonfernini
+
+PROSPETTO RETRIBUZIONI
+PARAMETRO AUMENTO % DI CALCOLO DELLA BASE BASE INDENNITA' TOTALE
+(Arro.)
+350 49.000 70 279.300 119.700 399.000
+325 49.000 72,5 271.200 102.800 374.000
+300 49.000 75 261.800 87.200 349.000
+280 49.000 77 253.300 75.700 329.000
+265 49.000 78,5 246.500 67.500 314.000
+250 49.000 80 239.200 59.800 299.000
+235 49.000 81,5 231.500 52.500 284.000
+225 49.000 82,5 226.100 47.900 274.000
+220 49.000 83 223.300 45.700 269.000
+205 49.000 84,5 214.600 39.400 254.000
+190 49.000 86 205.500 33.500 239.000
+180 49.000 87 199.200 29.800 229.000
+175 49.000 87,5 196.000 28.000 224.000
+165 49.000 88,5 189.400 24.600 214.000
+150 49.000 90 179.100 19.900 199.000
+145 49.000 90,5 175.600 18.400 194.000
+140 49.000 91 172.000 17.000 189.000
+133 49.000 91,7 166.900 15.100 182.000
+128 49.000 92,2 163.200 13.800 177.000
+120 49.000 93 157.200 11.800 169.000
+113 49.000 93,7 151.800 10.200 162.000
+106 49.000 94,4 146.300 8.700 155.000
+100 49.000 95 141.600 7.400 149.000
+
+
+ALLEGATO "F"
+TABELLA FUORI ORGANICO
+Retribuzione Aumento % di calcolo Base Indennità TOTALE
+della base integrativa
+Segretario
+Esteri 600.000 49.000 66,66 432.600 216.400 649.000
+Segretario
+Interni 600.000 49.000 66,66 432.600 216.400 649.000
+Segretario
+Finanze 600.000 49.000 66,66 432.600 216.400 649.000
+Commissario
+della Legge 550.000 49.000 63,63 381.100 217.900 599.000
+Commissario
+Aggiunto 500.000 49.000 60 329.400 219.600 549.000
+Procuratore
+del Fisco 90.000 20.000 ----- -------- ------- 110.000
+Avvocato
+d'Ufficio 30.000 30.000 ----- -------- ------- 60.000
+Maestro
+Banda Militare 220.000 49.000 83 223.300 45.700 269.000
+Insegnante di
+Diritto - 18emi sulla base della retribuzione
+degli Insegnanti Liceo
+Insegnan-
+te di Religione 120.000 49.000 100 169.000 ------ 169.000
+Deputati
+(dipendenti dello Stato) 50.000
+Deputati
+(non dipendenti
+dello
+Stato) 100.000
