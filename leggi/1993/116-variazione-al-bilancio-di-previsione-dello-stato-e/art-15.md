@@ -1,0 +1,4 @@
+Art. 15
+Il Congresso di Stato è autorizzato a richiedere all'I.S.S. su rimborso pari al 10% dell'importo
+rilevato a consuntivo sul cap. 2-6390, a titolo di recupero forfettario delle quote di pensione
+corrisposte in regime Stato in favore degli ex dipendenti I.S.S.
