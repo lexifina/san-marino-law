@@ -1,0 +1,317 @@
+Decreto 7 gennaio 2002 n.1
+
+REPUBBLICA DI SAN MARINO
+
+Modifica Prezzi Vendita Tabacchi, Fiammiferi e Sali
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Vista la delibera del Congresso di Stato in data 7 gennaio 2002 n.1;
+ValendoCi delle Nostre Facoltà,
+Decretiamo, promulghiamo e mandiamo a pubblicare:
+
+Articolo Unico
+
+Con decorrenza 8 gennaio 2002 i prezzi di vendita dei tabacchi, fiammiferi e sali sono quelli
+indicati nelle tabelle allegate al presente decreto.
+
+
+
+
+Dato dalla Nostra Residenza, addì 7 gennaio 2002/1701 d.F.R.
+
+
+I CAPITANI REGGENTI
+Alberto Cecchetti - Gino Giovagnoli
+
+
+
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Fiorenzo Stolfi
+
+
+
+
+
+
+
+
+
+
+TABACCHI
+
+
+PREZZO DI VENDITA
+ PER KG. CONVENZIONALE PREZZO UNITARIO
+ € €
+TRINCIATI PER SIGARETTE
+DRUM 85,00 4,25 ogni busta da gr.50
+SAMSON 85,00 4,25 ogni busta da gr.50
+SAMSON 85,00 3,40 ogni busta da gr.40
+RED BULL 85,00 3,40 ogni busta da gr.40
+TRINCIATI ITALIANI
+DERBY 145,00 7,25 al pacchetto da gr.50
+FORTE DI 1° QUALITA' (MORO) 57,50 1,15 al pacchetto da gr.20
+TRINCIATI ESTERI
+AMPHORA FULL AROMA 99,00 4,95 ogni busta da gr.50
+AMPHORA REGULAR 99,00 4,95 ogni busta da gr.50
+AMPHORA ULTRA LIGHTS 101,00 5,05 ogni busta da gr.50
+BENSON & HEDGES MIXTURE 135,00 6,75 ogni busta da gr.50
+BORKUM RIFF ULTRA LIGHTS 104,00 5,20 ogni busta da gr.50
+BORKUM RIFF WHISKEY 104,00 5,20 ogni busta da gr.50
+CELLINI CLASSICO 104,00 5,20 ogni busta da gr.50
+CELLINI FORTE 104,00 5,20 ogni busta da gr.50
+CLAN AROMATIC 99,00 4,95 ogni busta da gr.50
+DAVIDOFF SCOTTISH MIXTURE 240,00 12,00 ogni busta da gr.50
+DUNHILL LONDON MIXTURE 190,00 9,50 ogni busta da gr.50
+MAC BAREN MIXTURE 104,00 5,20 ogni busta da gr.50
+PARK LANE N.7 115,00 5,75 ogni busta da gr.50
+SKANDINAVIK MIXTURE 99,00 4,95 ogni busta da gr.50
+SWETT DUBLIN MIXTURE 99,00 4,95 ogni busta da gr.50
+THOMAS RADFORD SUNDAY'S FANTASY 115,00 5,75 ogni busta da gr.50
+SIGARI E SIGARETTI ITALIANI
+AVANA 64,00 1,60 ogni scatola da 10
+ANTICO TOSCANO 270,00 6,75 ogni scatola da 5
+AMEZZATO GARIBALDI 114,00 2,85 ogni scatola da 5
+ANTICO TOSCANO DA 40 270,00 54,00 ogni scatola da 40
+TOSCANELLO 100,00 2,50 ogni scatola da 5
+TOSCANELLO MILD 64,00 1,60 ogni scatola da 10
+TOSCANELLO SPORT 64,00 1,60 ogni scatola da 10
+TOSCANELLO AROMA ANICE 128,00 3,20 ogni scatola da 5
+TOSCANO GARIBALDI 140,00 3,50 ogni scatola da 5
+TOSCANO 160,00 4,00 ogni scatola da 5
+TOSCANO ANTICA RISERVA 300,00 15,00 ogni scatola da 10
+TOSCANO ANTICA RISERVA 300,00 3,00 ogni scatola da 2
+TOSCANO EXTRAVECCHIO 188,00 4,70 ogni scatola da 5
+TOSCANO ORIGINALE 415,00 4,15 ogni scatola da 2
+TOSCANO ORIGINALE SELECTED 900,00 135,00 ogni scatola da 30
+SENESI 156,00 3,90 ogni scatola da 5
+
+
+
+SIGARI E SIGARETTI ESTERI
+AGIO MINI MEHARIS ORIGINAL 80,00 2,00 ogni scatola da 10
+AGIO MINI MEHARIS MILD & LIGHTS 80,00 2,00 ogni scatola da 10
+BALMORAL CORONA IDEAL 180,00 9,00 ogni scatola da 10
+BACHSCHMIDT PUROS 2 85,00 4,25 ogni scatola da 20
+BACKGAMMON CORONAS EXPECIALES 400,00 20,00 ogni scatola da 10
+BOLIVAR ROYAL CORONAS 1320,00 165,00 alla scatola da 25
+CAFE' NOIR 96,00 2,40 ogni scatola da 10
+CAFE' CREAM FILTER TIP 96,00 2,40 ogni scatola da 10
+CHE' CIGARILLOS SAUVAJES 100,00 5,00 ogni scatola da 20
+CHE' MINI 76,00 0,95 ogni scatola da 5
+CHURCHILL AVANA 260,00 6,50 ogni scatola da 5
+CHURCHILL SELECTION 168,00 4,20 ogni scatola da 5
+COHIBA LANCEROS 3000,00 375,00 alla scatola da 25
+COHIBA SIGLO I 1440,00 180,00 alla scatola da 25
+CORP DIPLOMATIC PANETELA 99,00 4,95 ogni scatola da 10
+DANNEMANN EXPECIAIS BRAZIL 90,00 2,25 ogni scatola da 10
+DANNEMANN PUROS 5 96,00 2,40 ogni scatola da 5
+DANNEMANN SUMATRA MENOR 164,00 4,10 ogni scatola da 10
+DAVIDOFF LONG PANATELLAS 640,00 16,00 ogni scatola da 10
+FONSECA COSACOS 800,00 20,00 alla scatola da 5
+HENRY WINTERMANS CORONA DE LUXE 260,00 32,50 ogni scatola da 25
+HENRY WINTERMANS EXCELLENTES 140,00 3,50 ogni scatola da 5
+H. HUPMAN BELVEDERES CELLO 480,00 60,00 alla scatola da 25
+INDIOZ MILD CIGARS 98,00 2,45 ogni scatola da 10
+LA PAZ CORANA 168,00 21,00 ogni scatola da 25
+LA PAZ GRAN CORONA 480,00 60,00 ogni scatola da 25
+LA PAZ MINI WILDE 85,00 4,25 ogni scatola da 20
+LE HOYO DU PRINCE 920,00 115,00 alla scatola da 25
+MONTECRISTO N.3 1560,00 195,00 ogni scatola da 25
+MONTECRISTO N.4 1000,00 25,00 ogni scatola da 5
+MOODS 95,00 4,75 alla scatola da 20
+MOODS FILTER 99,00 4,95 alla scatola da 20
+MOODS TUBOS 275,00 5,50 alla scatola da 4
+MOODS TUBOS 275,00 27,50 alla scatola da 20
+NOBEL PETIT 130,00 6,50 ogni scatola da 20
+PABLO CIGARILLOS 72,00 1,80 ogni scatola da 10
+PANTER LIGHTS 80,00 2,00 ogni scatola da 10
+PARMANT 165,00 8,25 ogni scatola da 10
+PARTAGAS ARISTOCRATS 520,00 65,00 alla scatola da 25
+PARTAGAS CHICOS CELLO 208,00 26,00 alla scatola da 25
+PEDRONI ANISETTE 136,00 3,40 ogni scatola da 5
+PEDRONI LEGGERO 120,00 3,00 ogni scatola da 5
+PEDRONI CLASSICO 120,00 3,00 ogni scatola da 5
+PEDRONI CLASSICO LUNGO 200,00 5,00 ogni scatola da 5
+PUNCH EXQUISITOS 480,00 60,00 alla scatola da 25
+QUINTERO BREVAS 256,00 32,00 alla scatola da 25
+ROMEO Y JULIETA CHURCHILLS 2800,00 350,00 ogni scatola da 25
+SAN LUIS REY MINI 145,00 7,25 ogni scatola da 20
+SIERRA MAESTRO HAVANA 330,00 16,50 ogni scatola da 10
+VEGUEROS MAREVAS 880,00 22,00 ogni scatola da 5
+VEGUEROS SEOANE 840,00 21,00 ogni scatola da 5
+VILLIGER KIEL MILD 100,00 2,50 ogni scatola da 5
+VILLIGER KIEL MILD JUNIOR 100,00 2,50 ogni scatola da 10
+WILLEM II° EXTRA SENORITAS 52,00 2,60 ogni scatola da 10
+WILLEM II° OPTIMUM 370,00 3,70 ogni scatola da 2
+WILLEM II° OPTIMUM 370,00 46,25 ogni scatola da 25
+WILLEM II° PRIMO MILD 84,00 2,10 ogni scatola da 10
+WILLEM II° PRIMO MILD MINI 76,00 1,90 ogni scatola da 10
+WILLEM II° WILDE AVANA 76,00 1,90 ogni scatola da 5
+SIGARETTE ITALIANE
+CLUB FILTRO 100,00 2,00 al pacchetto da 20
+ELITE 107,50 2,15 al pacchetto da 20
+EURA SLIM 100,00 2,00 al pacchetto da 20
+FUTURA FILTRO SUPER LEGGERA 100,00 2,00 al pacchetto da 20
+LIDO K.S. 90,00 1,80 al pacchetto da 20
+LIDO EXTRA MILD 90,00 1,80 al pacchetto da 20
+MS 100,00 2,00 al pacchetto da 20
+MS (da 10) 100,00 1,00 al pacchetto da 10
+MS BLU 100,00 2,00 al pacchetto da 20
+MS LIGHTS 100,00 2,00 al pacchetto da 20
+MS MILD 100,00 2,00 al pacchetto da 20
+MS INTERNATIONAL 115,00 2,30 al pacchetto da 20
+MS EXTRA LIGHTS 100,00 2,00 al pacchetto da 20
+MS MUNDIAL 100,00 2,00 al pacchetto da 20
+MS 100'S DE LUXE 115,00 2,30 al pacchetto da 20
+MS ITALIA 102,50 2,05 al pacchetto da 20
+MS CLUB SLIM 100,00 2,00 al pacchetto da 20
+MS CLUB LEGGERA 100,00 2,00 al pacchetto da 20
+MS BRERA SLIM 100,00 2,00 al pacchetto da 20
+MS CLASSIC 100,00 2,00 al pacchetto da 20
+MS 821 107,50 2,15 al pacchetto da 20
+MS PERSONAL 102,50 2,05 al pacchetto da 20
+NAZIONALI ESPORTAZIONE LUNGHE 87,50 1,75 al pacchetto da 20
+NAZIONALI ESPORTAZIONE SUPER 85,00 1,70 al pacchetto da 20
+NAZIONALI SUPER LS FILTRO 87,50 1,75 al pacchetto da 20
+NAZIONALI 85,00 1,70 al pacchetto da 20
+NAZIONALI BOX 87,50 1,75 al pacchetto da 20
+ZENIT 115,00 2,30 al pacchetto da 20
+SIGARETTE ESTERE DA 10
+MARLBORO FILTRO 140,00 1,40 al pacchetto da 10
+MARLBORO LIGHTS 140,00 1,40 al pacchetto da 10
+MARLBORO MEDIUM 140,00 1,40 al pacchetto da 10
+MERIT 138,00 1,38 al pacchetto da 10
+PHILIP MORRIS SUPER LIGHTS 138,00 1,38 al pacchetto da 10
+SIGARETTE ESTERE
+DIANA KS FILTRO 100,00 2,00 al pacchetto da 20
+DIANA SPECIALLY MILD 100,00 2,00 al pacchetto da 20
+DIANA ULTRA LIGHT 100,00 2,00 al pacchetto da 20
+DIANA LEGGERA SLIM 105,00 2,10 al pacchetto da 20
+DIANA KS FILTER (Ast da 10) 100,00 1,00 al pacchetto da 10
+DIANA SPECIALLY MILD (Ast. da 10) 100,00 1,00 al pacchetto da 10
+PALL MALL 107,50 2,15 al pacchetto da 20
+PALL MALL LIGHTS 107,50 2,15 al pacchetto da 20
+WEST FILTRO 112,50 2,25 al pacchetto da 20
+WEST LIGHTS 112,50 2,25 al pacchetto da 20
+WINFIELD FULL FLAVOUR 120,00 3,60 al pacchetto da 30
+WINFIELD LIGHTS 120,00 3,60 al pacchetto da 30
+WINSTON BOX EXPORT 125,00 2,50 al pacchetto da 20
+WINSTON LIGHTS EXPORT 125,00 2,50 al pacchetto da 20
+SIGARETTE ESTERE TIPO - A -
+AMADIS SUPER FILTER 105,00 2,10 al pacchetto da 20
+AMADIS LIGHTS 105,00 2,10 al pacchetto da 20
+GOLDEN AMERICAN CLASSIC 105,00 2,10 al pacchetto da 20
+GOLDEN AMERICAN CLASSIC LIGHTS 105,00 2,10 al pacchetto da 20
+PETER STUYVESANT 105,00 2,10 al pacchetto da 20
+PETER STUYVESANT LIGHTS 105,00 2,10 al pacchetto da 20
+SIGARETTE ESTERE TIPO - B -
+CAMEL 100'S INTERNATIONAL 115,00 2,30 al pacchetto da 20
+CAMEL INTERNATIONAL (BOX) 115,00 2,30 al pacchetto da 20
+CAMEL INTERNATIONAL (CART) 115,00 2,30 al pacchetto da 20
+CAMEL LIGHTS INTERNATIONAL 115,00 2,30 al pacchetto da 20
+CAMEL MEDIUM INTERNATIONAL 115,00 2,30 al pacchetto da 20
+CAMEL ORIGINAL 115,00 2,30 al pacchetto da 20
+CAMEL SUPER LIGHT INTERNATIONAL 115,00 2,30 al pacchetto da 20
+CHESTERFIELD KS FILTRO 115,00 2,30 al pacchetto da 20
+CHESTERFIELD KS FILTRO LIGHTS 115,00 2,30 al pacchetto da 20
+GAULOISES BLONDE FILTRO 115,00 2,30 al pacchetto da 20
+GAULOISES BLONDE LEGERES 115,00 2,30 al pacchetto da 20
+GAULOISES BLONDE SUPER LEGGERA 115,00 2,30 al pacchetto da 20
+SIGARETTE ESTERE TIPO - CKIM SLIM LEGGERA 137,50 2,75 al pacchetto da 20
+KIM SUPER LEGGERA 137,50 2,75 al pacchetto da 20
+KIM KS FILTRO 137,50 2,75 al pacchetto da 20
+KIM MENTHOL 137,50 2,75 al pacchetto da 20
+MERCEDES 100'S SPECIALLY MILD 137,50 2,75 al pacchetto da 20
+MERCEDES FILTRO 137,50 2,75 al pacchetto da 20
+MERIT BIANCA SLIM 137,50 2,75 al pacchetto da 20
+MERIT FILTRO 137,50 2,75 al pacchetto da 20
+MERIT ULTRA 137,50 2,75 al pacchetto da 20
+MERIT UNO 137,50 2,75 al pacchetto da 20
+MILDE SORTE FILTRO 137,50 2,75 al pacchetto da 20
+MULTIFILTER (BOX) 137,50 2,75 al pacchetto da 20
+MULTIFILTER (CART) 137,50 2,75 al pacchetto da 20
+MULTIFILTER EXTRA LIGHTS (BOX) 137,50 2,75 al pacchetto da 20
+MULTIFILTER EXTRA LIGHTS (CART) 137,50 2,75 al pacchetto da 20
+MULTIFILTER LIGHTS (SLIM) 137,50 2,75 al pacchetto da 20
+MULTIFILTER ULTRA LIGHTS (SLIM) 137,50 2,75 al pacchetto da 20
+MURATTI AMBASSADOR 137,50 2,75 al pacchetto da 20
+MURATTI AMBASSADOR EXTRA MILD 137,50 2,75 al pacchetto da 20
+MURATTI AMBASSADOR SUPER LIGHTS (SLIM) 137,50 2,75 al pacchetto da 20
+MURATTI AMBASSADOR ULTRA MILD 137,50 2,75 al pacchetto da 20
+NORTH POLE FILTRO 137,50 2,75 al pacchetto da 20
+PHILIP MORRIS LIGHTS SLIM 137,50 2,75 al pacchetto da 20
+PHILIP MORRIS ONE (1) 137,50 2,75 al pacchetto da 20
+PHILIP MORRIS SPECIAL BLEND 137,50 2,75 al pacchetto da 20
+PHILIP MORRIS SUPER LIGHTS 137,50 2,75 al pacchetto da 20
+PHILIP MORRIS SUPER LIGHTS SLIM 137,50 2,75 al pacchetto da 20
+PHILIP MORRIS ULTRA LIGHTS 137,50 2,75 al pacchetto da 20
+SALEM MENTHOL 137,50 2,75 al pacchetto da 20
+SIGARETTE ESTERE TIPO - D -
+BARCLAY ULTRA LIGHTS 140,00 2,80 al pacchetto da 20
+BENSON & EDGES FILTRO 140,00 2,80 al pacchetto da 20
+CAPRI MENTHOL 140,00 2,80 al pacchetto da 20
+CAPRI TRIM FILTER 140,00 2,80 al pacchetto da 20
+CAPRI TRIM SUPERLEGGERA 140,00 2,80 al pacchetto da 20
+CARTIER VENDOME FILTRO 140,00 2,80 al pacchetto da 20
+CARTIER VENDOME ULTRA LIGHTS 140,00 2,80 al pacchetto da 20
+CORTINA SUPER SLIM 140,00 2,80 al pacchetto da 20
+CORTINA KS ULTRA LIGHTS 140,00 2,80 al pacchetto da 20
+DAVIDOFF CLASSIC 140,00 2,80 al pacchetto da 20
+DAVIDOFF LIGHTS 140,00 2,80 al pacchetto da 20
+DAVIDOFF LIGHTS SLIM 140,00 2,80 al pacchetto da 20
+DAVIDOFF LIGHTS MENTHOL 140,00 2,80 al pacchetto da 20
+HB KS 140,00 2,80 al pacchetto da 20
+DUNHILL KS FILTRO 140,00 2,80 al pacchetto da 20
+ERNTE 23 FILTER 140,00 2,80 al pacchetto da 20
+GITANES CAPORAL 140,00 2,80 al pacchetto da 20
+GITANES CAPORAL FILTRE 140,00 2,80 al pacchetto da 20
+LUCKY STRIKE FILTRE 140,00 2,80 al pacchetto da 20
+LUCKY STRIKE LIGHTS 140,00 2,80 al pacchetto da 20
+MARLBORO 100'S 140,00 2,80 al pacchetto da 20
+MARLBORO FILTRO (BOX) 140,00 2,80 al pacchetto da 20
+MARLBORO FILTRO (CART) 140,00 2,80 al pacchetto da 20
+MARLBORO LIGHTS (BOX) 140,00 2,80 al pacchetto da 20
+MARLBORO LIGHTS (CART) 140,00 2,80 al pacchetto da 20
+MARLBORO LIGHTS 100'S 140,00 2,80 al pacchetto da 20
+MARLBORO MEDIUM 140,00 2,80 al pacchetto da 20
+MERIT 100'S 140,00 2,80 al pacchetto da 20
+MERIT ULTRA LIGHTS 100'S 140,00 2,80 al pacchetto da 20
+MORE 120'S 140,00 2,80 al pacchetto da 20
+PHILIP MORRIS 100'S SUPER LIGHTS 140,00 2,80 al pacchetto da 20
+ROTHMANS KS SPECIAL 140,00 2,80 al pacchetto da 20
+ROTHMANS KS FILTER TIPPED 140,00 2,80 al pacchetto da 20
+ROTHMANS LUXURY LEGGERA 140,00 2,80 al pacchetto da 20
+ROTHMANS LUXURY SUPERLEGGERA 140,00 2,80 al pacchetto da 20
+ROTHMANS LUXURY ULTRALEGGERA 140,00 2,80 al pacchetto da 20
+SIGARETTE ESTERE TIPO - E -
+BENSON & HEDGES LUXURY MILD 145,00 2,90 al pacchetto da 20
+DUNHILL INTERNATIONAL 145,00 2,90 al pacchetto da 20
+DUNHILL SUPERIOR MILD 145,00 2,90 al pacchetto da 20
+ROTHMANS INTERNATIONAL 145,00 2,90 al pacchetto da 20
+SIGARETTE ESTERE TIPO - F -
+DAVIDOFF MAGNUM 212,50 4,25 al pacchetto da 20
+
+FIAMMIFERI
+PREZZO DI VENDITA
+ PER KG. CONVENZIONALE PREZZO UNITARIO
+ € €
+FAMILIARI LEGNO 27,00 0,27 alla scatola da 100 pezzi
+CERINI 25,00 0,25 alla scatola da 80 pezzi
+MINERVA 20,00 0,20 alla scatola da 40 pezzi
+MINERVA GIGANTI 20,00 0,20 alla scatola da 10 pezzi
+CAMINETTO 50,00 5,00 alla scatola da 100 pezzi
+
+SALI
+
+ Prezzo al Kg. Prezzo al q.le Prezzo a confezione
+ € € €
+COMUNE da Kg.25 0,22 22,00 5,50 al sacco da Kg.25
+INDUSTRIALE da Kg.25 0,20 20,00 5,00 al sacco da Kg.25
+INTEGRALE da Kg.1 0,50 50,00 5,00 al pacco da Kg.10
+ 50,00 6,00 al pacco da Kg.12
+RAFFINATO da Kg.1 0,50 50,00 5,00 al pacco da Kg.10
