@@ -1,0 +1,7 @@
+Art.7
+Il Congresso di Stato è autorizzato, ai sensi dell'art.31 della Legge 24 aprile 1980 n.32 e successive
+modifiche, a convenzionarsi, con gli Istituti di Credito disponibili, per l'erogazione durante
+l'esercizio finanziario 1993 dei finanziamenti previsti dalla citata legge fino a concorrenza
+dell'importo massimo di L.2.500.000.000=, con la corresponsione di un contributo in conto interessi
+per un importo totale, comprensivo dei prestiti pregressi, non superiore a L.1.850.000.000=, da
+imputarsi sul cap.7-7100.
