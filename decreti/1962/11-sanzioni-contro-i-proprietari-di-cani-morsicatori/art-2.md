@@ -1,0 +1,8 @@
+Art. 2.
+Il presento entra in vigore il 10 maggio 1962.
+Dato dalla Nostra Residenza, addì 4 aprile 1962 - 1661 d.F.R.
+I CAPITANI REGGENTI
+Domenico Forcellini - Francesco Valli
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+G.L. Berti
