@@ -1,0 +1,17 @@
+LEGGE 28 giugno 1974, n. 47 (pubblicata nell'albo del Pubblico Palazzo in data 3 luglio 1974).
+Modifica dell'art. 36 della legge elettorale 23 dicembre 1958 n. 36.
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Promulghiamo e mandiamo a pubblicare la seguente legge approvata dal Consiglio Grande e
+Generale nella seduta del 28 giugno 1974.
+Articolo Unico
+Al 5° comma dell'art. 36 della legge elettorale 23 dicembre 1958 n. 36 è aggiunta la seguente frase:
+"E' data altresì facoltà all'elettore di esprimere la preferenza indicando il numero col quale il
+candidato è contraddistinto in lista. I numeri vanno scritti nelle apposite righe tracciate sulla
+scheda".
+Data dalla Nostre Residenza, addì 1° luglio 1974-1673 d.F.R.
+I CAPITANI REGGENTI
+Ferruccio Piva - Giordano Bruno Reffi
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Giuseppe Lonfernini
