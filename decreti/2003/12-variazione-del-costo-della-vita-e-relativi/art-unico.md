@@ -1,0 +1,63 @@
+Articolo unico
+Le variazioni dell'indice del costo della vita del 2002 ed i relativi coefficienti per il 2003, di cui
+all'articolo 32 della Legge 11 febbraio 1983 n. 15, sono desumibili dalla seguente tabella:
+
+ANNO-INDICE COEFFICIENTE
+ 2002-199,3 1
+ 2001-194,6 1,024
+ 2000-189,3 1,053
+ 1999-184,5 1,080
+ 1998-181,6 1,097
+ 1997-178,4 1,117
+ 1996-175,4 1,136
+ 1995-168,8 1,181
+ 1994-160,2 1,244
+ 1993-154,2 1,292
+ 1992-147,9 1,347
+ 1991-140,3 1,420
+ 1990-131,8 1,512
+ 1989-124,2 1,604
+ 1988-116,6 1,709
+ 1987-111,0 1,795
+ 1986-106,1 1,878
+ 1985-100,0 1,993
+ 1984-92,1 2,164
+ 1983-83,3 2,392
+ 1982-72,4 2,752
+ 1981-62,2 3,204
+ 1980-52,4 3,803
+ 1979-43,3 4,602
+ 1978-37,4 5,328
+ 1977-33,3 5,984
+ 1976-28,2 7,066
+ 1975-24,2 8,234
+ 1974-20,6 9,673
+ 1973-17,3 11,519
+ 1972-15,6 12,774
+ 1971-14,8 13,464
+ 1970-14,1 14,133
+ 1969-13,4 14,871
+ 1968-13,1 15,211
+ 1967-12,9 15,447
+ 1966-12,6 15,815
+ 1965-12,4 16,070
+
+
+
+Dato dalla Nostra Residenza, addì 29 gennaio 2003/1702 d.F.R.
+
+
+I CAPITANI REGGENTI
+Mauro Chiaruzzi - Giuseppe Maria Morganti
+
+
+
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Lo
+ris
+Fr
+an
+ci
+ni
