@@ -1,0 +1,4 @@
+Art.27
+Il Congresso di Stato è autorizzato, per l'esercizio finanziario 1992, ad erogare al Consiglio di
+Amministrazione dell'Università degli Studi un contributo massimo, pari a L.1.500.000.000=, con
+imputazione sul cap.9-3355 "Contributo all'Università degli Studi".
