@@ -1,0 +1,21 @@
+Art.2
+ Ai sensi della Legge 26 novembre 1980 n.88 e del Decreto 29 dicembre 1983 n.109, su
+conforme delibera del Consiglio di Amministrazione dell'A.A.S.P. n.2 del 17 ottobre 2003, è
+autorizzata la variazione al Bilancio di Previsione per l'esercizio finanziario 2003 dell'Azienda
+medesima, che risulta così modificato:
+Stato previsionale dell'Entrata
+Titolo 1-Entrate correnti € 22.618.964,14
+Titolo 2-Entrate patrimoniali € 10.000,00
+Titolo 4-Contabilità speciali €
+1.000.000,00
+Titolo 6-Partite di giro €
+12.852.700,00
+Totale Generale Entrate €
+36.481.664,14
+Stato previsionale dell'Uscita
+Titolo 1-Spese correnti € 13.490.000,00
+Titolo 2-Spese straordinarie € 8.983.964,14
+Titolo 3-Spese in conto capitale € 155.000,00
+Titolo 5-Contabilità speciali € 1.280.000,00
+Titolo 6-Partite di giro € 12.852.700,00
+Totale Generale Uscite € 36.761.664,14
