@@ -1,0 +1,12 @@
+Legge 13 novembre 1997 n.129
+
+
+MODIFICA DEI REQUISITI PER IL RILASCIO DELLA LICENZA DI OPERATORE
+AGRICOLO DI CUI ALL'ART.2 DELLA LEGGE 20 SETTEMBRE 1989 N.96
+(INTERVENTI PER LO SVILUPPO DELL'AGRICOLTURA) ED ALL'ART.2 DEL
+DECRETO 13 FEBBRAIO 1990 N.24 (REGOLAMENTO APPLICATIVO ALLA LEGGE
+20 SETTEMBRE 1989 N.96)
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+ Promulghiamo e mandiamo a pubblicare la seguente legge approvata dal Consiglio Grande
+e Generale nella seduta del 13 novembre 1997.
