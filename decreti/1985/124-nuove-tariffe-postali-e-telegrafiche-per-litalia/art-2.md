@@ -1,0 +1,10 @@
+Art. 2
+A decorrere dal 13 novembre 1985 sono abrogati i precedenti decreti in materia.
+Dato dalla Nostra Residenza, addì 30 ottobre 1985/1685 d.F.R.
+I CAPITANI REGGENTI
+Pier Paolo Gasperoni - Ubaldo Biordi
+IL SEGRETRIO DI STATO
+PER GLI AFFARI INTERNI
+Alvaro Selva
+
+(tabella da pag. 351 a 365)
