@@ -1,0 +1,26 @@
+REGOLAMENTO PER GLI UFFICI DELLE CANCELLERIE CIVILI E PENALI DEL
+TRIBUNALE COMMISSARIALE (1)
+15 Marzo 1907
+1.) La Cancelleria civile e quella penale vengono riunite in unico ufficio; e ne viene affidato il
+servizio ad un unico Funzionario, col titolo di "Cancelleria Commissariale", coadiuvato da un
+Vice-Cancelliere, sotto la direzione e la vigilanza del Commissario della Legge.
+2.) A detto ufficio è annesso quello del Casellario Giudiziale, istituto secondo la Legge
+approvata con Decreto 15 settem. 1906 il cui servizio rimane affidato al Cancelliere
+Commissariale a termini della citata Legge e relativo Regolamento.
+3.) Alle funzioni di Vice Cancelliere viene adibito il Segretario dell'Ufficio di conciliazione.
+4.) Dovrà il Vice-Cancelliere dar fedele esecuzione a tutte le pratiche, riflettenti sia il servizio
+civile e commerciale, sia il servizio penale che o direttamente o a mezzo del Cancelliere
+Commissariale, gli vengano commesse per il regolare andamento delle pratiche d'Ufficio dal
+Commissario della Legge; e particolarmente avrà l'incarico di sostituire il Cancelliere titolare
+e farne le veci in qualsiasi caso di assenza o impedimento del titolare medesimo, reputati
+legittimi dal Commissario.
+5.) Nulla viene innovato quanto all'orario da cui era regolato il servizio degli uffici di
+cancelleria; all'osservanza del quale orario è tenuto anche il Vice-Cancelliere, fatta eccezione
+però rispetto ai giorni nei quali questi debba assistere in detta qualità di Segretario, alle
+udienze del Giudice Conciliatore.
+6.) Potrà il V. Cancelliere conservare normalmente la sua sede d'ufficio nei locali della
+Segreteria del Conciliatore, anche nel disimpegnare le commessegli attribuzioni di V.
+Cancelliere commissariale, sempre che, s'intende, l'indole delle singole incombenze lo
+consenta e non sia altrimenti disposto dal Commissario per le particolari esigenze del servizio.
+
+(1) Ved. Legge sui Tribunali R. pag. 335.
