@@ -1,0 +1,16 @@
+Art.32
+(Altri fattori)
+1. Il datore di lavoro provvede affinché negli ambienti di lavoro sia limitata o comunque
+ridotta entro limiti di accettabilità la presenza di altri fattori di rischio, oltre a quelli elencati negli
+articoli precedenti, con particolare riferimento a:
+a) condizioni iperbariche o ipobariche;
+b) adeguata illuminazione diurna, notturna e di emergenza negli ambienti di lavoro, nei percorsi di
+transito e nelle vie ed uscite di emergenza;
+c) adeguata segnalazione ed informazione sull'uso delle macchine e degli impianti;
+d) affidabilità dei dispositivi di sicurezza e dei mezzi di protezione;
+e) efficacia o efficienza dei circuiti elettrici, idraulici e pneumatici tali da garantire
+l'affidabilità o la messa in sicurezza in caso di guasto.
+2. I riferimenti tecnici relativi ai fattori di cui al comma precedente sono definiti con uno o più
+decreti reggenziali. Tali decreti potranno anche prevedere l'attuazione delle disposizioni del
+presente articolo mediante prescrizioni per le materie per le quali non siano definibili parametri
+uniformi.
