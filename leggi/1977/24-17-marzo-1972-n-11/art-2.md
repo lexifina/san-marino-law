@@ -1,0 +1,8 @@
+Art. 2
+La presente legge entra in vigore immediatamente.
+Dato dalla Nostra residenza, addì 5 maggio 1977-1676 d.F.R.
+I CAPITANI REGGENTI
+Alberto Lonfernini - Antonio Lazzaro Volpinari
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Clara Boscaglia
