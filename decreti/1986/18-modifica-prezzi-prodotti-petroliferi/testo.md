@@ -1,0 +1,35 @@
+DECRETO 6 febbraio 1986 n. 18 (pubblicato in pari data)
+Modifica prezzi prodotti petroliferi
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Visto l'articolo 9 della Legge 11 novembre 1975 n. 42;
+Su conforme parere del Congresso di Stato in data odierna;
+ValendoCi delle Nostre Facoltà;
+Decretiamo, promulghiamo e mandiamo a pubblicare:
+Articolo Unico
+A partire dal giorno 6 Febbraio 1986 i prezzi massimi di vendita al consumo dei prodotti petroliferi
+di cui all'articolo 1 del Decreto 12 Marzo 1976 n. 5 e successive modifiche sono fissati come segue:
+A- Prodotti per autotrazione
+franco distributore
+stradale
+1)BENZINA SUPER
+98/100 N.O.R.M.
+Imposta Monofase
+Compresa lire al litro 1.300
+2)BENZINA NORMALE
+84/86 N.O.R.M.
+Imposta Monofase
+Compresalire al litro 1.250
+B - Prodotti per l'agricoltura per merce nuda franco rivenditore
+franco distributore
+stradale
+1)BENZINA NORMALE
+84/86 N.O.R.M.
+Imposta Monofase
+Compresa lire al litro 324
+Dato dalla Nostra Residenza, addì 6 febbraio 1986/1685 d.F.R.
+I CAPITANI REGGENTI
+Pier Paolo Gasperoni - Ubaldo Biordi
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Alvaro Selva
