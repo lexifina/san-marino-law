@@ -1,0 +1,117 @@
+Art.5
+Il primo comma dell'articolo 10 della Legge 25 luglio 2000 n.67 è così sostituito:
+
+"Alle attività di cui alla presente legge sono applicati una speciale imposta erariale comprensiva di
+quella afferente i premi e un onere per il servizio di controllo e vigilanza nella misura fissata dalla
+seguente tabella :
+TABELLA
+Imposta speciale erariale
+L'imposta speciale erariale è così stabilita :
+Giochi esercitati in forma temporanea
+L'imposta è calcolata sull'introito lordo del gioco o in assenza sul valore di mercato dei premi..
+L'imposta è corrisposta entro 60 gg dalla estrazione
+TIPO DI GIOCO
+A
+Tombola, bingo e similari
+
+12%
+
+B
+Lotterie anche istantanee e
+similari
+
+12%
+
+C
+Lotto
+
+12%
+
+D
+Apparecchi di intrattenimento
+
+1.000 euro
+Tassa fissa annua anticipata
+automatici a premio in natura
+Giochi esercitati in forma stabile
+L'imposta è calcolata sulla differenza fra il lordo degli incassi e i premi corrisposti. L'imposta è
+corrisposta entro 60gg dalla estrazione
+TIPO DI GIOCO
+A
+Tombola, bingo e similari
+
+40%
+
+B
+Lotterie anche istantanee e
+similari
+
+12%
+
+C
+Lotto
+
+12%
+L'imposta è ridotta al 9% il
+primo anno di attività e al 10,5%
+per il secondo anno
+E
+Scommesse
+
+12%
+
+
+
+
+
+
+Oneri di controllo e vigilanza.
+Gli oneri di controllo e vigilanza sono corrisposti al momento della autorizzazione per la parte "una
+tantum", a consuntivo per la parte percentuale.
+A fini della presente tabella, il tipo di gioco si differenzia per la diversa denominazione e per il
+diverso regolamento di gioco.
+TIPO DI GIOCO Per ogni tipo di gioco
+autorizzato
+(una tantum)
+Onere annuo fino a 2
+tipi di gioco (per
+gioco).
+Per ogni gioco oltre i 2
+Tutte le attività in
+forma stabile esclusi i
+ 0,5 % della imposta
+calcolata
+0,1% della imposta
+calcolata
+casi di cui agli artt.2 e
+3
+1.000 euro
+Giochi autorizzati ai
+sensi dell'articolo 2
+(forma automatizzata)
+
+3.000 euro
+0,5 %della imposta
+calcolata
+0,1% della imposta
+calcolata
+Giochi autorizzati ai
+sensi dell'articolo 3
+(utilizzo di strumenti
+telematici o telefonici)
+
+5.000 euro
+0,5 %della imposta
+calcolata
+0,1% della imposta
+calcolata
+Giochi di tipo D 500 euro
+"
+Dato dalla Nostra Residenza, addì 19 novembre 2001/1701 d.F.R.
+
+I CAPITANI REGGENTI
+Alberto Cecchetti - Gino Giovagnoli
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Fiorenzo Stolfi
