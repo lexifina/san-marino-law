@@ -1,0 +1,3270 @@
+Art.6
+ Le disposizioni contenute negli articoli che precedono entrano in vigore il 1° gennaio 2005.
+ E' abrogato il Decreto 10 marzo 2004 n. 37 di ratifica del Decreto Reggenziale 29 dicembre
+2003 n. 169 (Violazioni Amministrative).
+
+
+
+Dato dalla Nostra Residenza, addì 28 dicembre 2004/1704 d.F.R.
+
+
+I CAPITANI REGGENTI
+Giuseppe Arzilli - Roberto Raschi
+
+
+
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Lo
+ris
+Fr
+an
+ci
+ni
+
+
+Allegato A
+Costituiscono violazioni amministrative, di competenza del Commissario della Legge, le
+infrazioni previste dalle seguenti disposizioni di legge.
+Codice Penale
+1. art.166 sanzione da € 25,00 a € 77,00
+2. art. 181, 1° comma sanzione da € 25,00 a € 77,00
+3. art. 184, 2° comma sanzione da € 20,00 a € 51,00
+4. art. 222 sanzione da € 20,00 a € 51,00
+5. art.258 sanzione da € 103,00 a € 1549,00
+6. art.267 sanzione da € 20,00 a € 51,00
+7. art. 293 sanzione da € 25,00 a € 77,00
+8. art.294, 2° comma sanzione da € 20,00 a € 51,00
+9. art.312 sanzione da € 103,00 a € 1549,00
+10. art.320, 1° comma sanzione da € 25,00 a € 77,00
+11. art.323 sanzione da € 25,00 a € 77,00
+12. art.369 sanzione da € 41,00 a € 103,00
+13. art.392 sanzione da € 25,00 a € 1549,00
+14. art.407 sanzione da € 25,00 a € 103,00
+15. art.409 sanzione da € 20,00 a € 103,00
+16. Legge 28 maggio 1881
+(Stampa)
+artt. 2, 3, 4, 24, 28 e 34 sanzione di € 20,00
+artt. 27 e 31 sanzione di € 30,00
+17. Legge 19 dicembre 1957 n.31
+(Consegna degli stampati)
+art.3 sanzione da € 20,00 a € 51,00
+18) Legge 12 agosto 1946 n.43
+(Stato Civile)
+art.114 sanzione da € 20,00 a € 61,00
+19. Legge 16 settembre 1946 n.48
+(Anagrafe)
+art.36 sanzione da € 20,00 a € 30,00
+20. Legge 8 settembre 1967 n.38
+(Incompatibilità relative al Pubblico Impiego)
+art.5 sanzione da € 25,00 a € 129,00
+21. Regolamento annesso alla
+Legge 26 settembre 1980 n.74
+(Ordinamento topografico ed ecografico)
+art. 8 sanzione da € 25,00 a € 77,00
+22. Legge 26 settembre 1980 n.75
+(Adeguamento dell'ordinamento
+topografico ed ecografico)
+art.6 sanzione da € 25,00 a € 103,00
+23. Legge 28 aprile 1982 n.41
+(Tassa degli apparecchi radiotelevisivi)
+art.4 sanzione da 2 a 4 volte la tassa dovuta
+24. Decreto 3 febbraio 1986 n. 11
+(Apicoltura)
+art.14 sanzione da € 25,00 a € 103,00
+25. Legge 25 gennaio 1991 n.8,
+L. 25/2/1998 n.43
+(Tutela del diritto d'autore)
+art.118 modificato con
+Legge 29 gennaio 1996 n.5 e con
+Legge 24
+giugno
+1997 n.
+63
+ sanz
+ione di €
+51,00 per
+ogni
+copia
+illecita
+con il
+limite di €
+258.228,0
+0 e
+confisca
+dei
+prodotti
+abusivi,
+distruzion
+e o
+neutralizz
+azione
+degli
+oggetti
+confiscati.
+26. Testo Unico 20 febbraio 1991 n.26
+(Locazioni di immobili)
+art.24 sanzione da € 20,00 a € 103,00
+27. Legge 23 maggio 1995 n.70
+(Riforma della Legge 1 marzo 1983 n.27
+sulla raccolta informatizzata dei dati
+personali)
+art.17, 1° comma sanzione da € 25,00 a € 77,00
+28) Legge 30 aprile 2002 n. 59
+(Disposizioni varie in materia di procedura
+civile, penale e amministrativa)
+disposizioni in materia di perizie
+art. 2, punto 4.5 sanzione di € 1000,00
+29) Legge 17 giugno 2004 n.83
+(Norme in materia di rilascio della
+Carta d'identità)
+Art. 7, commi 3 e 1 sanzione da € 20,00 a € 40,00
+(Modifiche dei dati riguardanti il
+titolare - mancata osservanza)
+
+Allegato B
+Costituiscono violazioni amministrative, di competenza del Comandante di Polizia Civile o
+della Gendarmeria o del Comandante della Guardia di Rocca a seconda dell'organo che ha
+compiuto l'accertamento, le infrazioni previste dalle seguenti disposizioni di legge.
+Per l'infrazione richiamata al n. 8 sono altresì competenti i responsabili dei pubblici uffici.
+Per le infrazioni richiamate al n. 5 e al n. 6 dell'art.8 della Legge 28 febbraio 1996 n.24 è
+competente il Dirigente dell'Ufficio Registro automezzi (provvedimenti circa sospensione
+circolazione, confisca dei veicoli o parti di essi, sospensione patenti).
+1. Decreto 16 novembre 1922
+(Distesa di panni alle finestre e ai balconi)
+articolo unico sanzione di € 20,00
+2. Decreto 28 gennaio 1982 n.10
+(Rotta neve)
+art.1 sanzione da € 51,00 a € 103,00
+3. Legge 20 settembre 1985 n.107
+(Collaudo e revisione automezzi)
+modificata con Decreto 29 settembre
+1993 n.109
+art.12, 1° comma sanzione di € 51,00
+4. Legge 17 dicembre 1985 n.158
+modificata dalla Legge 16 ottobre
+1986 n.117 (vendita dei caschi
+motociclisti non omologati)
+art.3, 2° comma sanzione € 516,00
+5. Legge 24 luglio 1987 n.90
+(Volantinaggio)
+art.3 sanzione da € 103,00 a € 206,00
+6. Legge 8 febbraio 1989 n.7 e
+Decreto 12 aprile 1989 n.36
+(Commercio cinture di sicurezza
+e seggiolini non omologati)
+art.4, 5° comma della Legge n.7/89 sanzione di € 103,00
+7. Legge 10 marzo 1989 n.23
+modificata con art.5 Legge 28
+febbraio 1996 n.24
+(Carta di circolazione e
+targhe di immatricolazione)
+art.21 sanzioni, a seconda delle ipotesi, di € 51,00, di € 103,00, di € 51,00 e di € 25,00
+art.22, 2° comma n.1 sanzione di € 51,00
+
+8. Legge 21 novembre 1990 n.139
+(Tutela dall'esposizione al fumo
+di tabacco)
+art.6, 1° comma sanzione di € 25,00
+art.6, 2° comma sanzione di € 51,00
+9. Legge 20 febbraio 1991 n.27
+mod. con D.R. 20 novembre 1998 n.108
+(Disciplina di tassa di circolazione,
+di possesso autoradio, di trasporto merci)
+art.8, 1°
+comma
+ sanz
+ione pari
+a quattro
+volte la
+tassa per
+ogni mese
+di ritardo
+art.8, 3° comma sanzione di € 20,00
+art. 6, 2° comma
+D.R. 20 novembre 1998 n. 108
+(Veicoli considerati come "beni
+strumentali", destinati ad "autonoleggio",
+immatricolati in "locazione finanziaria"
+in caso di inadempimento alle prescrizioni
+dell'Uffici
+o Registro
+Automezz
+i)
+ sanz
+ione del
+100% del
+valore
+annuale
+della tassa
+di
+circolazio
+ne
+10) Legge 30 novembre 1995 n.134
+(Disciplina rilascio patente di guida)
+art.7, ultimo comma (assenza di
+abilitazione e autorizzazione per
+insegnare teoria in autoscuole e per
+istruire alla guida) sanzione di € 258,00
+11) Legge 28 febbraio 1996 n.24
+(Norme di comportamento nella
+circolazione stradale e nuovo
+sistema sanzionatorio, mod. con legge
+23 luglio 1997 n.74)
+art.5 n.1 sanzione da € 258,00 a € 774,00
+art.5 n.2 sanzione da € 154,00 a € 309,00
+art.5 n.3
+ sanz
+ione da €
+51,00 a €
+154,00
+salve
+ulteriori
+sanzioni
+di € 10,00
+e di €
+20,00 di
+triplicazio
+ne e di
+raddoppio
+della
+sanzione
+nelle
+ipotesi
+previste
+dall'art.5,
+3° comma
+lettera a),
+c) ed l)
+art.5 n.4 sanzione da € 25,00 a € 103,00
+art.5 n.5 sanzione da €15,00 a € 51,00,
+salve le
+ipotesi di
+ritiro
+immediat
+o della
+carta di
+circolazio
+ne, della
+targa di
+prova e
+relativa
+autorizzaz
+ione alla
+circolazio
+ne, della
+abilitazio
+ne a
+condurre
+veicoli e
+le ipotesi
+di
+sequestro
+e confisca
+del
+veicolo:
+ipotesi
+previste
+all'art.6;
+salve
+infine le
+ipotesi di
+sospensio
+ne e
+revoca di
+patente di
+guida,
+previste
+dall'art.7.
+
+12) Decreto 20 settembre 2004 n.118
+(Opere e dispositivi per la moderazione
+del traffico)
+Art. 12, comma 3 sanzione da € 51,00 a € 154,00
+(Lanterne semaforiche tarate -
+Obbligo di arresto)
+Allegato C
+
+Costituiscono violazioni amministrative, di competenza del Comandante della Gendarmeria,
+le infrazioni previste dalle seguenti disposizioni di legge.
+
+1) Legge 23 ottobre 1990 n.119
+(Disciplina della pesca in acque dolci)
+art. 6
+ sanz
+ioni, a
+seconda
+delle
+ipotesi, da
+€ 20,00 a
+€ 30,00 e
+da €
+51,00 a €
+103,00;
+pene
+raddoppia
+te in caso
+di
+recidiva.
+
+2) Legge 24 febbraio 2000 n. 22
+(Integrazioni disposizioni sui Forensi con
+riferimento al Regolamento 4 agosto 1927
+n. 23)
+art. 1
+ sanz
+ione di €
+258,00
+per la
+prima
+infrazione
+; di €
+516,00
+per la
+seconda
+infrazione
+(la
+recidiva
+reiterata
+costituisc
+e reato).
+
+Allegato D
+
+Costituiscono violazioni amministrative, di competenza del Direttore dell'Ufficio del Lavoro,
+le infrazioni previste dalle seguenti disposizioni di legge.
+
+1. Legge 17 febbraio 1961 n.7
+(Tutela del lavoro e dei lavoratori)
+art.16 (durata delle prestazioni) sanzione da € 60,00 a € 300,00
+art.32 (violazione disposizioni Titolo IV) sanzione da € 60,00 a € 300,00
+art.56 (violazione degli artt.53 e 54: come
+modificato dall'art.9 della Legge 16
+novembre 1995 n.127) sanzione da € 60,00 a € 450,00
+2. Legge 11 settembre 1961 n.27
+(Tutela dell'apprendistato)
+art.20 sanzione da € 60,00 a € 150,00
+art.30 (ipotesi di gravità e recidiva) sanzione da € 60,00 a € 300,00
+3. Legge 9 giugno 1981 n.49,
+modificata con Legge 17 marzo 1982 n.25
+(Lavoro a domicilio)
+art.3 e 4 sanzione da € 300,00 a € 600,00
+artt. 5, 2° comma, 7, 8 e 9 sanzione di € 150,00 per ogni inosservanza rilevata
+4. Legge 15 febbraio 1985 n.13
+(Contenimento costo del lavoro e sostegno
+attività produttiva)
+art.10
+ sanz
+ione pari
+all'impost
+a evasa,
+di cui
+all'art. 20
+della
+Legge 28
+marzo
+1984 n.36
+5. Legge 21 dicembre 1989 n.128
+(Assunzione di lavoratori senza nulla-osta)
+art.1, 1°
+comma
+ sanz
+ione per i
+datori di
+lavoro in
+misura
+fissa di €
+200,00 e
+proporzio
+nale di €
+40,00 per
+ogni
+lavoratore
+e per ogni
+giorno,
+oltre
+all'ordine
+di
+immediat
+a
+cessazion
+e del
+rapporto
+di lavoro
+subordina
+to.
+art.1, 2°
+comma
+ sanz
+ione per i
+lavoratori
+sprovvisti
+di nullaosta: €
+40,00,
+oltre
+all'ordine
+di
+immediat
+a
+cessazion
+e del
+rapporto
+di lavoro
+subordina
+to.
+art.4 (recidiva) sanzione per il datore di lavoro
+aumentata
+da due a
+quattro
+volte,
+salvi gli
+altri
+provvedi
+menti di
+legge
+5 bis) Legge 25 luglio 2003 n.97
+(Abusivismo in ambito lavorativo)
+art.4, 1° comma intimazione di immediata cessazione del
+rapporto di lavoro
+abusivo anche da parte
+di
+funzionari
+della
+Sezione
+Ispettiva
+dell'Uffici
+o del
+Lavoro
+6. Legge 29 maggio 1991 n.71
+(Inserimento lavorativo degli invalidi e dei portatori di deficit)
+art.12, 4°
+comma
+ sanz
+ione di €
+600,00
+per il
+datore di
+lavoro
+che non
+adempia
+le
+disposizio
+ni
+dell'Uffici
+o del
+Lavoro.
+7. Legge 25 giugno 1991 n.69
+(Prestazioni lavorative delle
+persone anziane)
+art.9, 1°
+comma
+ sanz
+ione ex
+art. 1, 1°
+comma e
+art.4
+Legge 21
+dicembre
+1989
+n.128
+art.9, 2°
+comma
+ il
+pensionat
+o subisce
+la
+incompati
+bilità col
+percepim
+ento della
+pensione.
+8. Legge 16 novembre 1995 n.127
+(Sanzione per imprese e società
+che operano nel territorio senza
+le prescritte autorizzazioni)
+art.1
+ sanz
+ione in
+misura
+fissa di €
+350,00 e
+proporzio
+nale di €
+60,00 per
+ogni
+lavoratore
+art.4 (in
+caso di
+recidiva)
+ sanz
+ione come
+sopra,
+aumentata
+da 2 a 4
+volte,
+salve le
+sanzioni
+penali in
+casi di
+recidiva
+reiterata
+art.7 (Violazioni dell'art.52 commi 2°, 3°
+e 4° Legge 17 febbraio 1961 n.7 sanzioni come previste ai precedenti artt.1 e 4
+
+
+
+
+Allegato E
+
+
+Costituiscono violazioni amministrative, di competenza del Direttore dell'Ufficio Tributario,
+le infrazioni previste dalle seguenti disposizioni di legge.
+
+1. Legge 22 dicembre 1972 n.40
+(Importazione di merci) modificata
+con Decreti 31 marzo 1995 n.45,
+19 settembre 1995 n.106, 25 giugno
+1996 n.83, 2 ottobre 1997 n.108
+art.27
+qualunqu
+e
+evasione
+di
+imposta
+ sanz
+ione dalla
+metà al
+triplo
+dell'impos
+ta evasa,
+oltre
+interessi.
+1 bis)
+Legge 22
+dicembre
+1972 n.40
+(Importaz
+ione di
+merci)
+art.27:
+mancata
+apposizio
+ne del
+visto;
+ritardata
+presentazi
+one
+fattura
+ sanz
+ione dalla
+metà al
+triplo
+dell'impos
+ta evasa,
+oltre
+interessi,
+in caso di
+ritardata
+presentazi
+one oltre
+il 60°
+giorno
+2. Legge 11 novembre 1975 n.42
+(imposta sui prodotti petroliferi)
+art.10, 1° comma sanzione di € 15,00 per ogni giorno di ritardo
+art.10, 3° comma n.4 (non tenere
+aggiornato il libro di carico e scarico:art.8) sanzione da € 103,00 a € 1549,00
+3. Legge 25 novembre 1997 n.137
+(regime delle merci in conto lavorazione
+deposito o ad altro titolo)
+art.6 violazione degli obblighi previsti
+dall'art.2 (comunicazioni Ufficio Tributatario, documenti di accompagnamento
+merci e relativo registro) sanzione di € 258,00
+4. Decreto 19 settembre 1978 n.38
+(disciplina benzolo, toluolo, xilolo, ecc.)
+art.10 sanzione da € 41,00 a € 103,00
+5. Legge 27 settembre 1987 n.49
+(regolamento di applicazione
+della Legge 22 dicembre 1972 n.40)
+art.2
+ sanz
+ione
+dell'1,30
+% e del
+2,60%
+dell'impos
+ta dovuta
+per i
+ritardi
+nella
+consegna
+delle
+fatture di
+importazi
+one,
+rispettiva
+mente
+fino al
+30°
+giorno e
+fino al
+60°
+giorno di
+ritardo.
+6. Legge 23 ottobre 1991 n.131
+(modalità della fatturazione delle prestazioni
+dei
+servizi)
+art.8, 3°
+comma
+ sanz
+ione da €
+258,00 a
+€ 2582,00
+(inosserva
+nza delle
+prescrizio
+ni di cui
+all'art.3)
+art.8, 4°
+comma
+ sanz
+ione da €
+774,00 a
+€ 7746,00
+(infrazion
+i
+particolar
+mente
+gravi)
+
+
+7. Legge 17 marzo 1993 n.41
+(disposizioni per l'attuazione
+della normativa convenzionale
+fra San Marino e C.E.E.)
+art.2, 1°
+comma
+ sanz
+ioni
+previste
+dalla
+Legge 20
+dicembre
+1972 n.40
+e dalla
+Legge 27
+marzo
+1987 n.49
+8. Decreto 24 marzo 1993 n.50
+(applicazione dell'Accordo
+Interinale di commercio ed
+unione doganale del 27/11/92
+tra la Repubblica di San Marino
+e la C.E.E.)
+art.10 sanzione da € 258,00 a € 2582,00
+(inosserva
+nza alle
+disposizio
+ni
+contenute
+nel
+presente
+Decreto e
+nel
+Decreto
+30
+dicembre
+1992 n.
+108
+quando le
+infrazioni
+non sono
+particolar
+mente
+gravi in
+ragione
+della
+tipologia,
+della
+quantità e
+del
+valore);
+sanzione
+da €
+774,00 a
+€ 7746,00
+(negli
+altri casi)
+9. Legge 11 dicembre 1995 n.140
+(Imposta complementare sulle
+importazioni)
+art.5
+a. omessa presentazione
+denunzia ed omesso pagamento imposta sanzione ex art. 27 Legge 22 dicembre 1972 n.40
+b. ritardato pagamento imposta sanzione ex art.2 Legge 27 marzo 1987 n.49.
+9. Legge 28 luglio 2000 n. 67
+Disciplina per l'esercizio dei giochi, dei
+concorsi a premi delle lotterie, del lotto
+dei giochi della sorte e dell'abilità e delle scommesse
+Art. 14
+a. Mancata o infedele presentazione
+della denuncia sanzioni pari all'imposta evasa, oltre al tasso di interesse legale maggiorato di
+2 punti.
+b. ritardo superiore a 30 giorni nella
+presentazione della denuncia sanzione pari al 20% dell'imposta evasa, oltre al tasso di
+interesse legale maggiorato di 2 punti.
+c. mancato o insufficiente pagamento dell'imposta
+evasa
+ sanz
+ioni pari
+all'impost
+a evasa,
+oltre al
+tasso di
+interesse
+legale
+maggiorat
+o di 2
+punti.
+Riduzione
+della
+sanzione
+ad un
+terzo se il
+pagament
+o avviene
+prima
+dell'accert
+amento.
+
+
+
+
+11) Decreto 29 novembre 2004 n.163
+(Regolamento di rimborso dell'imposta
+sulle importazioni - Ratifica Decreto 11
+novembre 2004 n. 156)
+art. 1, comma 11,
+(requisiti delle fatture di cessione -
+omissioni) sanzione pari al 20% del rimborso maturato
+art. 18, comma 1,
+(ritardata presentazione delle
+fatture) sanzione pari al 20% del
+rimborso maturato
+comma 2 la sanzione è duplicata in caso di mancato pagamento
+art. 19
+(ritardata o omessa presentazione della
+dichiarazione annuale)
+comma 2
+ sanz
+ione €
+1.000,00,
+in caso di
+ritardo
+entro il
+mese di
+ottobre
+comma 3
+ sanz
+ione €
+2.000, in
+caso di
+ritardo
+entro il
+mese di
+dicembre
+comma 4
+ sanz
+ione €
+5.000, in
+caso di
+ritardo
+entro il
+mese di
+febbraio
+del
+successiv
+o anno
+
+Allegato F
+
+Costituiscono violazioni amministrative, di competenza del Dirigente del Servizio Igiene
+Ambientale, le infrazioni previste dalle seguenti disposizioni di legge.
+1. Regolamento di Igiene 21 gennaio 1954 n.3
+art.183 (escluse le ipotesi
+di sequestro) sanzione da € 51,00 a € 516,00
+2. Decreto 12 agosto 1959 n.30
+(profilassi mixomatosi)
+art.5 sanzione da € 51,00 a € 516,00
+3) Decreto 29 aprile 1966 n.12
+(zona bianca)
+art.2 sanzione da € 20,00 a € 41,00
+4) Legge 2 luglio 1969 n.41
+(prevenzione infortuni nelle costruzioni)
+art.74 lett.b) sanzione da € 516,00 a € 2582,00
+art.75 lett.b) sanzione da € 258,00 a € 1549,00
+art.76 lett.b) sanzione da € 103,00 a € 1032,00
+5) Legge 14 marzo 1991 n.42
+(riordino del servizio veterinario)
+art.8 sanzione da € 51,00 a € 516,00
+6) Legge 23 aprile 1991 n.54
+(prevenzione del randagismo, tutela
+della popolazione canina e della salute
+pubblica) art.31, mod. con art.5
+Legge 24
+luglio
+1992 n.62
+ sanz
+ione da €
+51,00 a €
+516,00
+per le
+violazioni
+di cui agli
+artt.5, 8,
+9, 23
+lett.d);
+sanzione
+da €
+51,00 a €
+516,00
+per le
+violazioni
+di cui
+all'art.7
+lettera a);
+sanzione
+da €
+51,00 a €
+516,00
+per le
+violazioni
+di cui
+all'art.7
+lettera b);
+sanzione
+da €
+258,00 a
+€ 516,00
+per le
+violazioni
+di cui
+all'art.10;
+sanzione
+da €
+51,00 a €
+516,00
+per le
+violazioni
+di cui
+all'art.14;
+sanzione
+da €
+103,00 a
+€ 516,00
+per le
+violazioni
+di cui
+all'art.25;
+sanzione
+da €
+51,00 a €
+516,00
+per le
+violazioni
+di cui
+all'art.26.
+
+Decreto 22 marzo 1993 n.47
+art.3
+(vaccinazi
+one
+antirabbic
+a)
+ sanz
+ione da €
+51,00 a €
+516,00
+(art.15
+Legge 23
+aprile
+1991
+n.54).
+7) Decreto 13 dicembre 1991 n.152
+(tassa annua per la registrazione dei cani)
+art.3 sanzione da € 51,00 a € 516,00
+8) Legge 29 ottobre 1992 n.85
+(disciplina igiene alimenti e bevande)
+art.12 per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+9) Decreto 31 agosto 2000 n. 74
+(Condizioni sanitarie per la
+produzione e l'immissione sul
+mercato di carni fresche)
+Art.16
+ per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+10) Decreto 27 aprile 1993 n.60
+mod. con D. 31 agosto 2000 n. 80
+(Condizioni sanitarie per la
+produzione e l'immissione sul
+mercato di prodotti a base di
+carne e di alcuni prodotti di
+origine animale)
+Art.15
+ per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+1549,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+11) Decreto 31 agosto 2000 n. 78
+(Condizioni sanitarie per la
+produzione e l'immissione sul
+mercato di carni macinate,
+delle carni in pezzi di peso
+inferiore a 100 grammi e delle
+preparazioni di carni)
+Art.9 per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni
+12) Decreto 27 aprile 1993 n.63
+mod. con D. 31 agosto 2000 n. 75
+(Condizioni sanitarie per la
+produzione e l'immissione sul
+mercato di carni fresche di
+volatili da cortile)
+Art.18
+ per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni
+13) Decreto 31 agosto 2000 n. 83
+(Norme che vietano l'utilizzazione
+di talune sostanze ad azione ormonica,
+tireostatica e delle sostanze B-agonistiche
+nelle produzioni animali)
+art. 11
+(sanzioni
+come l.
+29/10/92
+n. 85) per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni
+14) Decreto 27 aprile 1993 n.65
+(Disposizioni relative ai medicinali
+veterinari)
+Art.9 per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+15) Decreto 27 aprile 1993 n.68,
+integrato con Decreto 23 settembre
+1993 n.107 (idoneità igienico-sanitarie
+dei mezzi di trasporto di sostanze
+alimentari
+) per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+16) Decreto 27 aprile 1993 n.69,
+integrato dal Decreto 23 settembre
+1993 n.108 (igiene e sanità del personale
+addetto alla produzione, manipolazione
+e vendita di sostanze alimentari ed alle
+operazion
+i di
+trasporto)
+ per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+17) Decreto 27 aprile 1993 n.70,
+modificato all'art.18 dal Decreto
+25 agosto 1993 n.97 (etichettatura,
+presentazione e pubblicità dei prodotti
+alimentari
+) per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+18) Decreto 18 luglio 1994 n.64
+(introduzione di carni fresche e congelate)
+Art.5 per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+19) Decreto 3 marzo 1995 n.37
+(norme sanitarie relative alla
+produzione e commercio di
+latte) art.
+17 per
+ogni
+inosserva
+nza non
+costituent
+e illecito
+penale:
+sanzione
+da €
+51,00 a €
+2582,00;
+nelle
+ipotesi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+
+
+20) Decreto 3 marzo 1995 n.38
+(polizia sanitaria sui movimenti
+di equidi e sulle importazioni di equidi da Paesi terzi)
+art. 16 sanzione da € 25,00 a € 25822,00 salva ipotesi di reato
+21) Decreto 3 marzo 1995 n.39
+(disciplina della riproduzione in campo equino)
+art.11 (monta non autorizzata) sanzione da € 516,00 a € 1032,00
+art.12 (impiego di stalloni non riconosciuti
+idonei o monta girovaga) sanzione da € 516,00 a € 1032,00
+22) Decreto 20 maggio 1996 n.46
+Allegato "A" - capitolo III n.10
+(violazione delle norme obbligatorie
+del piano di profilassi per la
+tubercolosi e di risanamento) sanzione da € 41,00 a € 206,00
+Allegato "B" - capitolo I n.15
+(violazione delle norme relative
+alla brucellosi) sanzione da € 41,00 a € 206,00
+Allegato "C" capitolo I n.8
+(violazione delle norme relative
+alla leucosi bovina enzootica) sanzione da € 41,00 a € 206,00
+23) Decreto 20 maggio 1996 n.47
+(condizioni di Polizia Sanitaria
+negli scambi ovini e caprini)
+art.10, 1° comma sanzione da € 25,00 a € 2582,00
+art.10, 2° comma sanzione da € 41,00 a € 206,00
+24) Decreto 20 maggio 1996 n. 48
+(misure di lotta contro l'afta
+epizotica)
+art. 16
+ sanz
+ione da €
+51,00 a €
+413,00
+salve
+maggiori
+pene
+previste
+da altre
+leggi
+25) Decreto 20 maggio 1996 n.49
+(misure di lotta contro la peste
+classica suina)
+art. 20
+ sanz
+ione da €
+51,00 a €
+413,00
+salve
+maggiori
+pene
+previste
+da altre
+leggi
+26) Decreto 20 maggio 1996 n.50
+(disposizioni di identificazione e
+registrazione di bovini e suini
+e ovicaprini)
+art. 9
+ sanz
+ione da €
+51,00 a €
+413,00
+salve
+maggiori
+pene
+previste
+da altre
+leggi
+
+27) Decreto 20 maggio 1996 n.51
+(misure di lotta contro l'influenza
+aviaria)
+art. 16 sanzione da € 51,00 a € 258,00 salve ipotesi di reato
+28) Decreto 20 maggio 1996 n.52
+e Ordinanza della Reggenza n. 1 anno 2000
+(Misure di lotta contro la malattia
+di Newcastle)
+art. 20 sanzione da € 51,00 a € 258,00 salve ipotesi di reato
+29) Decreto 20 maggio 1996 n.54
+mod. con D. 31 agosto 2000 n. 77
+(Norme sanitarie per gli scambi
+fra San Marino e Paesi CEE di
+prodotti di origine animale non
+compresi in altri specifici Decreti
+art.7 (richiamo alle sanzioni di cui
+alla
+Legge 27
+ottobre
+1992
+n.85)
+ sanz
+ione da €
+51,00 a €
+2582,00,
+salve
+ipotesi di
+reato; in
+casi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€ 7746,00
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni
+30) Decreto 20 maggio 1996 n.55
+(norme sanitarie relative ai
+rifiuti di origine animale e
+alla protezione degli agenti
+patogeni degli alimenti per
+animali)
+art. 13
+ sanz
+ione da €
+51,00 a €
+413,00
+salve
+maggiori
+pene
+previste
+da altre
+leggi
+31) Decreto 20 maggio 1996 n.56
+mod. con Decreto 31 agosto 2000 n. 79
+(Norme sanitarie relative agli scambi
+fra San Marino e Paesi della CEE di
+animali e prodotti di origine animale
+non compresi nel successivo Decreto
+20 maggio 1996 n.59)
+art. 17
+ sanz
+ione da €
+51,00 a €
+413,00
+salve
+maggiori
+pene
+previste
+da altre
+leggi
+32) Decreto 20 maggio 1996 n.57
+(condizioni sanitarie relative alla
+produzione ed immissione sul mercato
+degli ovoprodotti)
+art.9 (richiamo alle sanzioni di cui
+alla Legge 29 ottobre 1992 n.85) sanzione da € 51,00 a € 2582,00 salve ipotesi di reato;
+in casi di
+particolar
+e gravità:
+sanzione
+da €
+154,00 a
+€
+7746,00;
+in caso di
+recidiva
+può
+essere
+aggiunta
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni.
+33) Decreto 20 maggio 1996 n.58
+(norme sanitarie sulla produzione
+e commercializzazione di carni di
+coniglio e di selvaggina da allevamento)
+art.11 (richiamo alle sanzioni di cui alla
+Legge 29 ottobre 1992 n.85) sanzioni come al n.32 che precede
+34) Decreto 20 maggio 1996 n.59
+(norme sui controlli veterinari
+per gli scambi di animali vivi
+e prodotti di origine animale)
+art.13 (richiamo alle sanzioni
+di cui alla
+Legge 29
+ottobre
+1992
+n.85)
+ sanz
+ioni come
+al n.32
+che
+precede,
+salve le
+sanzioni
+previste
+dalle
+normative
+vigenti
+per ogni
+specifico
+prodotto
+35) Decreto 20 maggio 1996 n. 61
+(norme relative in materia sanitaria per
+l'uccisione di selvaggina e la commercializzazione delle relative carni)
+art.5 (richiamo alle sanzioni di cui alla
+Legge 29 ottobre 1992 n. 85) sanzioni come al n.32 che precede
+36) Decreto 20 maggio 1996 n.62
+(norme di polizia Sanitaria sulle misure
+generali di lotta contro alcune malattie
+degli animali e misure specifiche per la
+malattia vescicolare dei suini)
+art.15
+ sanz
+ione da €
+51,00 a €
+413,00
+salve
+maggiori
+pene
+previste
+da altre
+leggi
+37. Legge 18 febbraio 1998 n.31
+Legge quadro in materia di sicurezza
+e salute nei luoghi di lavoro (Decreto
+30/7/1999 n. 89)
+art. 35 n. 3
+(violazione dell'art. 15, 1° e 2° comma:
+riunioni periodiche nel Servizio di
+Prevenzione e Protezione) sanzione da € 516,00 a € 2582,00
+art. 36, 1° comma
+(sanzioni applicabili ai datori di lavoro, ai
+dirigenti ed ai preposti che non osservano
+le prescrizioni di cui alle lettere a), d), e) sanzione da € 774,00 a € 2324,00
+art. 36, 3° comma
+(omessa tenuta dei registri degli infortuni
+da parte dei datori di lavoro, dirigenti e
+preposti) sanzione di € 516,00
+art. 37
+(sanzioni applicabili ai lavoratori per violazione degli obblighi di cui all'art.8, 2°
+comma lettere a), b), c), d) ed e) sanzione da € 51,00 a € 1032,00
+art. 39 lett. b)
+(medico del lavoro che non effettua le
+comunicazioni previste dall'art. 17, 3°
+comma lett. f) sanzione da € 774,00 a € 2324,00
+art. 39, lett. c)
+(medico del lavoro che non cura la formazione di cartelle sanitarie o la visita annuale agli ambienti di lavoro) sanzione da € 1549,00 a € 2582,00
+art. 41
+(violazione delle disposizioni contenute
+nei Decreti Reggenziali emanati ai sensi
+del Titolo VIII della legge - disposizioni
+settoriali -, salvo che il fatto non
+costituisca reato) sanzione da € 1549,00 a € 2582,00
+art. 42
+(sostituzione dell'art. 146 l. 2/7/1969 n.40:
+ipotesi della lett. d) per inosservanza di
+norme diverse da quelle indicate alle lettere
+a), b) e c) da parte dei datori di lavoro e dirigenti) sanzione da € 1549,00 a € 2582,00
+art. 43
+(sostituzione dell'art. 148 l. 2/7/1969 n.40:
+ipotesi della lettera b) sulle sanzioni applicabili ai preposti per inosservanza dell'art.
+3 lett. c) della Legge n. 40/1969) sanzione da € 516,00a € 1549,00
+art. 44
+(sostituzione dell'art. 149 l. 2/7/1969 n.40:
+sanzioni a carico dei lavoratori per violazione degli obblighi di cui all'art. 5 lettere b),
+d. ed e) della Legge n. 40/1969) sanzione da € 51,00 a € 103,00
+(inosservanza di altre norme della stessa
+legge) sanzione da € 103,00 a € 1032,00
+art. 45
+(sostituzione dell'art. 74 lett. b) della legge
+2/7/1969 n. 41: sanzioni per inosservanza
+di norme diverse di quelle di cui alla lett.
+a. da parte dei datori di lavoro e dei dirigenti) sanzione da € 1549,00 a € 2582,00
+
+
+art. 46
+(sostituzione dell'art. 75 lett. b) della legge
+2/7/1969 n. 41: sanzioni per inosservanza
+delle norme di cui agli artt. 10, 3° e 5° co.;
+15; 36, 2° e 5° co.; 43; 45; 49, 3° ed ult.co.;
+50, 1°, 2° ed ult.co.; 51; 70, 2° e 3° comma;
+omessa vigilanza sui lavoratori per l'os-
+servanza da parte loro delle norme di cui
+all'art. 47, lett. b) sanzione da € 103,00 a € 1032,00
+art. 47
+(sostituzione dell'art. 76, lett. b) della legge
+2/7/1969 n. 41: sanzioni a carico dei lavoratori per violazione delle norme di cui agli
+artt. 8, 1° comma; 16; 35, 2° e 3° comma;
+51, 4° comma; 54, 5° comma; 57, ult.comma;
+59, 1° comma; 70, 3° comma) sanzione da € 103,00 a € 1032,00
+38. Decreto 23 febbraio 1998 n. 34
+(Regolamento vaccinazioni per esportazione
+animali)
+art. 10 per violazione delle norme del
+Decreto sanzione da € 103,00 a € 2582,00, salve ipotesi
+di reato.
+39. Decreto 15 luglio 1999 n. 80
+(Norme sanitarie produzione e commercializzazione prodotti della pesca)
+art. 11 per violazione delle norme del
+Decreto sanzioni come previste nella Legge 29 ottobre
+1992 n.85:
+per ogni inosservanza non costituente illecito penale: sanzione da € 51,00 a € 2582,00;
+nelle ipotesi di particolare gravità: sanzione da € 154,00 a € 7746,00;
+in caso di recidiva può essere aggiunta la sanzione accessoria della sospensione dell'attività
+di impresa da 3 a 90 giorni.
+40. Decreto 31 agosto 2000 n. 76
+(Norme sanitarie produzione e com-
+mercializzazione di molluschi bivalvi)
+art. 10 sanzioni come previste nella Legge 29 ottobre
+1992 n.85:
+per ogni inosservanza non costituente illecito penale: sanzione da € 51,00 a € 2582,00;
+nelle ipotesi di particolare gravità: sanzione da € 154,00 a € 7746,00;
+in caso di recidiva può essere aggiunta la sanzione accessoria della sospensione dell'attività
+di impresa da 3 a 90 giorni.
+
+
+
+41. Decreto 31 agosto 2000 n. 82
+(Norme di Polizia Sanitaria per la commercializzazione di animali e prodotti
+d'acquacultura)
+art. 22 sanzioni come previste nella Legge 29 ottobre
+1992 n.85:
+per ogni inosservanza non costituente illecito penale: sanzione da € 51,00 a € 2582,00;
+nelle ipotesi di particolare gravità: sanzione da € 154,00 a € 7746,00;
+in caso di recidiva può essere aggiunta la sanzione accessoria della sospensione dell'attività
+di impresa da 3 a 90 giorni.
+42. Decreto 31 agosto 2000 n. 84
+(Piano di controllo per le ricerche di
+residui indesiderati negli animali di allevamento ed in taluni alimenti di origine
+animale)
+art. 20 sanzioni come previste nella Legge 29 ottobre
+1992 n.85:
+per ogni inosservanza non costituente illecito penale: sanzione da € 51,00 a € 2582,00;
+nelle ipotesi di particolare gravità: sanzione da € 154,00 a € 7746,00;
+in caso di recidiva può essere aggiunta la sanzione accessoria della sospensione dell'attività
+di impresa da 3 a 90 giorni.
+43. Decreto 1° febbraio 2001 n. 13
+(Identificazione e registrazione dei bovini)
+art. 8 - inosservanza delle relative norme sanzione come al n. 26 (art. 9 D. 2/5/1996 n. 50)
+44. Decreto 15 marzo 2001 n. 40
+(Regolamentazione sull'uso di proteine
+animali per l'alimentazione per animali)
+art. 4 - violazione delle relative norme sanzione da € 1032,00 a € 5164,00 salve le ipotesi di
+reato
+45) Decreto 26 febbraio 2002 n. 25
+(Disposizioni in materia di cantieri -
+L. n.31/1998)
+Violazioni commesse dal Committente o
+dal Responsabile dei lavori
+art. 17, comma 2°, a), b), c) sanzione da € 1549,00 a € 2582,00
+art. 17, comma 3°, a) e b) sanzione da € 258,00 a € 774,00
+art. 19,
+violazioni commesse dalle imprese
+esecutrici
+comma 3° sanzione da € 1549,00 a € 2582,00
+comma 5° sanzione da € 258,00 a € 774,00
+
+art. 22
+comma 4°, lett.b.):
+in caso di ravvedimento operoso
+o di
+esecuzion
+e della
+prescrizio
+ne
+ sanz
+ione
+ridotta a
+norma
+dell'art.
+22,
+comma
+4°, lett.b)
+46. Legge 30 ottobre 2003 n.142
+(Protezione dalle esposizioni a campi
+elettrici, magnetici ed elettromagnetici)
+art.11, salvo che il fatto non costituisca reato
+1° comma
+(esubero dei limiti di esposizione) sanzione da € 5000,00 ad € 50.000,00
+2° comma
+(mancata presentazione del piano di
+risanamento) sanzione da € 5000,00 ad € 50.000,00
+3° comma
+(mancato risanamento degli impianti) sanzione da € 5000,00 ad € 50.000,00
+4° comma
+(reiterazione delle violazioni di cui ai
+commi 1), 2), 3) ) sanzione: interdizione uso dell'impianto
+5° comma
+(esercizio di attività in assenza di
+autorizzazione) sanzione da € 5000,00 ad € 50.000,00,
+oltre all'interdizione all'uso dell'impianto
+6° comma
+(inosservanza delle prescrizioni) sanzione oltre alla sanzione
+pecuniaria amministrativa:
+- sospensione autorizzazione da uno a quattro mesi;
+- revoca dell'autorizzazione in caso di reiterazione
+47. Legge 26 febbraio 2004 n.29
+(Disciplina della preparazione e del
+commercio degli alimenti per animali)
+art. 17
+comma 4 (produzione di prodotti ali=
+mentari per animali senza le prescritte
+autorizzazioni) sanzione da € 1.549 a € 5.165
+comma 5 (impiego di prodotti, per uso
+proprio, da parte di imprenditori agri=
+coli, allevatori, coltivatori diretti, in dif=
+formità alle disposizioni di legge) sanzione da € 1.549 a € 5.165
+comma 6 (vendita o preparazione per
+la distribuzione di prodotti in difformità
+alle norme sul confezionamento) sanzione da € 516 a € 2.582
+comma 7 (vendita o distribuzione di
+prodotti scaduti) sanzione da € 516 a € 2.582
+comma 8 (vendita o distribuzione di
+prodotti non rispondenti alle prescri=
+zioni o non conformi alle dichiarazioni) sanzione da € 516 a € 2.582
+comma 9 (vendita o distribuzione di
+mangimi pericolosi per il bestiame) sanzione da € 1.549 a € 5.165
+comma 10 (vendita o distribuzione di
+prodotti dannosi per il bestiame, con=
+tenenti sostanze vietate o dichiarazioni
+ingannevoli) sanzione da € 1549 a € 5.165
+comma 11 (sanzioni per gli allevatori) sanzione da € 1.549 a € 5.165
+comma 12 (ogni altra inosservanza) sanzione da € 52 a € 2.582
+comma 13 (infrazione particolarmente sanzione aumentata di tre volte nel minimo e massimo
+grave)
+comma
+15
+(recidiva)
+ sanz
+ione
+principale
++
+sospensio
+ne
+dell'attivit
+à da 3 a
+90 giorni
+comma 17 (circostanze di particolare sanzione principale + revoca dell'autorizzazione
+gravità)
+48) Decreto 19 aprile 2004 n.51 sanzione: rinvio alle sanzioni di cui
+(Etichettatura dei prodotti della al Decreto 27 aprile n. 70 "Etichettatura,
+pesca) presentazione e pubblicità dei prodotti alimentari"
+49) Decreto 13 aprile 2004 n.52
+(Norme per surgelazione di pro=
+dotti alimentari nelle attività di
+somministrazione
+Art. 10
+comma 2 (operazioni di conge= sanzione da € 100 a € 900
+lamento senza autorizzazione) oltre alla revoca dell'Autorizzazione Sanitaria del locale
+comma 3 (operazioni di conge= sanzione: rinvio alle sanzioni di cui al
+lamento in violazione dell'art. 6) Decreto 27 aprile 1993 n.70
+ "Eti
+chettatura
+,
+presentazi
+one e
+pubblicità
+di
+prodotti
+alimentari
+"
+comma 4 (fattispecie sanzionatorie
+residuali) sanzione: rinvio alla Legge 29 ottobre 1992 n.85
+
+
+Allegato G
+Costituiscono violazioni amministrative, di competenza del Dirigente Ufficio Gestione Risorse
+Ambientali e Agricole, le infrazioni previste dalle seguenti disposizioni di legge.
+1) Decreto 31 maggio 1957 n.6
+(Carburanti agricoli)
+art.3 sanzione da € 20,00
+2) Legge 25 gennaio 1991 n.9
+(Ricerca e raccolta dei funghi)
+art.13, 2° comma sanzione da € 51,00 a € 516,00
+oltre il
+ritiro
+temporan
+eo del
+tesserino
+e, in caso
+di
+recidiva,
+la revoca
+definitiva
+art.13, 4° comma sanzione da € 10,00 a € 103,00
+3) Legge 13 marzo 1991 n.39
+(Produzioni agricole biologiche)
+art.6 sanzione di € 258,00
+4) Legge 16 novembre 1995 n.126
+e Decreto 4 luglio 2000 n. 57 sul relativo Regolamento (Tutela dell'ambiente
+e salvaguardia del paesaggio, della
+vegetazione e della flora)
+art.43 (danno ambientale con possibilità di
+ripristino)
+ sanz
+ione
+amministr
+ativa da 2
+a 3 volte
+del
+profitto
+derivante
+dalla
+trasgressi
+one oltre
+il
+ripristino;
+ sanz
+ione
+pecuniari
+a
+riducibile
+fino a 1/3
+(ipotesi di
+ripristino
+immediat
+o) e
+aumentab
+ile del
+15% per
+ogni
+giorno
+intero di
+ritardo nel
+ripristino.
+art. 45 (danno ambientale senza possibilità di
+ripristino)
+ sanz
+ione
+amministr
+ativa fra il
+triplo e il
+quadruplo
+del
+profitto
+derivante
+dalla
+trasgressi
+one con
+obbligo di
+recupero
+ambiental
+e,
+secondo
+l'ingiunzi
+one
+dell'Autor
+ità
+competen
+te;
+sanzione
+aumentab
+ile del 5%
+per ogni
+giorno
+intero di
+ritardo nel
+recupero
+ambiental
+e.
+art.46 1- riferimento all'art.29: sanzione da
+ € 132,00 a € 2582,00
+2-
+riferiment
+o
+all'art.32:
+sa
+nz
+io
+ne
+da
+€
+15
+4,
+00
+a
+€
+15
+49
+,0
+0
+sa
+nz
+io
+ne
+da
+€
+41
+,0
+0
+a
+€
+41
+3,
+00
+sa
+nz
+io
+ne
+da
+€
+10
+,0
+0
+a
+€
+10
+3,
+00
+sa
+nz
+io
+ne
+da
+€
+77
+,0
+0
+a
+€
+25
+8,
+00
+sa
+nz
+io
+ne
+da
+€
+77
+,0
+0
+a
+€
+25
+8,
+00
+sa
+nz
+io
+ne
+da
+€
+10
+32
+,0
+0
+a
+€
+25
+82
+,0
+0,
+olt
+re
+rip
+ris
+tin
+o
+sa
+nz
+io
+ne
+da
+€
+10
+32
+,0
+0
+a
+€
+25
+82
+,0
+0,
+olt
+re
+rip
+ris
+tin
+o
+sa
+nz
+io
+ne
+da
+€
+15
+4,
+00
+a
+€
+77
+4,
+00
+sa
+nz
+io
+ne
+da
+€
+25
+8,
+00
+a
+€
+12
+91
+,0
+0
+sa
+nz
+io
+ne
+da
+€
+51
+,0
+0
+a
+€
+51
+6,
+00
+sa
+nz
+io
+ne
+da
+€
+51
+,0
+0
+a
+€
+15
+49
+,0
+0
+sanzione
+da €
+1032,00 a
+€ 2582,00
+5) Decreto 4 agosto 2004 n.111
+(Calendario venatorio 2004/2005)
+art.19, comma 1, sanzione da € 51,00 a € 258,00;
+(inosservanza di leggi, decreti,
+prescrizioni, ordini)
+comma 2
+ sanz
+ione
+raddoppia
+ta e
+sospensio
+ne della
+licenza da
+10 giorni
+a 1 anno
+nelle
+ipotesi di
+cui alle
+lettere a),
+b), c), d),
+e), f);
+art. 20
+ sanz
+ione
+accessoria
+della
+confisca
+della
+selvaggin
+a e dei
+mezzi di
+caccia
+vietati
+con ritiro
+cautelare
+dei
+tesserini e
+divieto
+temporan
+eo di
+caccia su
+tutto il
+territorio
+6) Decreto 14 dicembre 1998 n.117,
+ratificato con Decreto 17/2/99 n.21
+(Disciplina dei registri di cantina)
+art. 9 (omessa tenuta dei registri
+prescritti)
+ sanz
+ione da €
+516,00 a
+€
+3098,00,
+salve
+maggiori
+pene
+previste
+da altre
+leggi
+art. 9 (registrazione in maniera difforme da quanto stabilito nel Decreto)
+ sanz
+ione da €
+51,00 a €
+619,00,
+salve
+maggiori
+pene
+previste
+da altre
+leggi
+7) Decreto 14 dicembre 1998 n.118,
+ratificato con Decreto 17/2/99 n.22
+(Definizione dei prodotti vitivinicoli)
+art. 6 (Definizioni difformi dal Decreto - violazioni alle disposizioni
+del Decreto - immissione al consumo di prodotti con caratteristiche
+diverse da
+quelle
+stabilite)
+ sanz
+ione da €
+51,00 a €
+619,00
+salve
+maggiori
+pene
+previste
+da altre
+leggi.
+8) Decreto 14 dicembre 1998 n.119,
+ratificato con Decreto 17/2/99 n.23
+(Pratiche e trattamenti enologici)
+art. 13 (Violazione delle disposizioni
+del
+Decreto)
+ sanz
+ione da €
+516,00 a
+€
+3098,00,
+salve
+maggiori
+pene
+previste
+da altre
+leggi.
+9) Decreto 14 dicembre 1998 n.120,
+ratificato con Decreto 17/2/99 n.24
+(Vino spumante)
+art. 9 (Violazione delle disposizioni
+del
+Decreto)
+ sanz
+ione da €
+516,00 a
+€
+3098,00,
+salve
+maggiori
+pene
+previste
+da altre
+leggi.
+10) Decreto 14 dicembre 1998 n.121,
+ratificato con Decreto 17 febbraio 1999
+n.25 (Designazione e presentazione dei
+vini)
+art. 22 (Violazione delle disposizioni
+del
+Decreto)
+ sanz
+ione da €
+103,00 a
+€
+1032,00,
+salve
+maggiori
+pene
+previste
+da altre
+leggi.
+11)Decreto 21 ottobre 1999 n.105
+(Disciplinare vino "Tessano di San Marino")
+ sanzione come al n.10 che precede
+12) Decreto 21 ottobre 1999 n. 106
+(Disciplinare vino "Roncale di San Marino")
+ sanzione come al n.10 che precede
+13) Decreto 19 aprile 2000 n. 40
+(Protezione della nidificazione degli uccelli rapaci nelle aree rupestri)
+art.4 sanzione da € 516,00 a € 1549,00
+Allegato H
+Costituiscono violazioni amministrative, di competenza del Direttore Generale dell'Istituto
+Sicurezza Sociale, le infrazioni previste dalle seguenti disposizioni di legge.
+1) Legge 7 febbraio 1939 n.2
+(assicurazione obbligatoria contro
+gli infortuni e le malattie professionali)
+art.70
+Legge 11 febbraio 1983 n.15
+(mancato invio denunce - moduli riepilogativi)
+art.6 sanzione da € 51,00 a € 258,00
+2) Legge 22 dicembre 1955 n.42
+(riordinamento dell'I.S.S.)
+art.63 sanzione da € 51,00 a € 258,00
+3) Decreto 26 aprile 1976 n.15
+(assegni familiari)
+art.17 sanzione da € 51,00 a € 413,00
+4) Legge 17 marzo 1967 n.17
+(indennità in caso di sospensione
+o riduzione del lavoro)
+art.22 (ora art.12 della Legge
+6 dicembre 1968 n.41) sanzioni di € 51,00 per i lavoratori
+sanzioni
+da €
+51,00 a €
+413,00 e
+da €
+51,00 a €
+103,00
+per i
+datori di
+lavoro
+5) Legge 28 ottobre 1975 n.37
+(cassa integrazione guadagni)
+art.17, 1° comma sanzione da € 51,00 a € 413,00
+art.17, 2° comma sanzione da € 51,00 a € 154,00
+6) Legge 11 febbraio 1983 n.15
+(riforma sistema pensionistico)
+art.64 (ipotesi non dolose) sanzione da € 51,00 a € 309,00
+
+
+Allegato I
+Costituiscono violazioni amministrative, di competenza del Direttore Generale delle Poste, le
+infrazioni previste dalle seguenti disposizioni di legge.
+Decreto 28 gennaio 1986 n.7
+(concessioni postali)
+art.9 sanzione da 10 a 60 volte la tariffa dovuta
+Allegato L
+Costituiscono violazioni amministrative, di competenza del Dirigente dell'Ufficio Industria -
+Artigianato e Commercio, le infrazioni previste dalle seguenti disposizioni di Legge.
+1) Legge 25 luglio 2000 n. 65
+(Disciplina del commercio e norme di sviluppo
+della rete distributiva commerciale)
+art. 76, 2° comma sanzione da € 516,00 a € 2582,00
+art. 76, 4° comma sanzione da € 2582,00 a € 7746,00
+art. 76,
+commi
+6°, 7° 8°
+ in
+caso di
+recidiva,
+sanzioni
+aumentate
+sino a 3
+volte
+tanto nel
+minimo
+quanto
+nel
+massimo
+e
+comunqu
+e non
+inferiore a
+€
+2582,00.
+Non è
+ammessa
+l'oblazion
+e e si
+aggiunge
+la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3 a 90
+giorni
+ .
+art. 76, 5° comma
+(Disposizione sanzionatoria
+residuale) - Rinvio: sanzione da € 258,00 a € 2582,00
+- Legge
+31 ottobre
+1990 n.
+125
+(Disciplin
+a agenti
+di
+commerci
+o,
+rappresen
+tanti,
+procacciat
+ori,
+mediatori,
+commissi
+onari -
+Art. 10 -)
+- Decreto 2 febbraio 1996 n. 9
+(Vendite di liquidazione, di saldi o di fine stagione,
+promozionali e straordinarie - Art. 23 -)
+- Legge 31 ottobre 1994 n. 89
+(Regolamentazione e controllo dei prezzi dei generi
+di consumo e delle tariffe dei servizi avente interesse
+pubblico o turistico - art. 11-)
+- Legge 29 aprile 1997 n. 45
+(Commercio di artifici pirotecnici - art. 7)
+2) Legge 29 novembre 1995 n. 131
+(Legge a sostegno dell'artigianato artistico o
+tradizionale e istitutiva del marchio di origine e tipicità)
+del
+marchio)
+ sanz
+ione di €
+2582,00
+(salve le
+ipotesi di
+sanzioni
+penali per
+contraffaz
+ione e
+frode in
+commerci
+o)
+2. Legge 28 aprile 1999 n. 53 e
+Decreto 1° febbraio 2002 n.9
+(Disciplina per il rilascio di licenze
+industriali e artigianali per l'esercizio
+sia in forma individuale che associata
+di attività di impresa)
+Art. 24, 9° comma
+(Ogni inosservanza della legge e
+delle normative in materia
+di industria ed artigianato) sanzione da € 258,00 a € 2582,00
+Art. 24,
+10°
+comma
+ per
+infrazioni
+particolar
+mente
+gravi la
+sanzione
+va
+aumentata
+tre volte
+nel
+minimo e
+nel
+massimo;
+Art. 24,
+11°
+comma
+ in
+caso di
+recidiva si
+applica la
+sanzione
+accessoria
+della
+sospensio
+ne
+dell'attivit
+à di
+impresa
+da 3
+giorni;
+Art. 24,
+13°
+comma
+ sanz
+ione
+accessoria
+della
+confisca
+della
+merce
+(attività
+svolta
+senza
+licenza);
+Art. 24,
+14°
+comma
+ sanz
+ione
+pecuniari
+a
+straordina
+ria,
+qualora la
+merce
+non sia di
+proprietà
+dell'agent
+e oppure
+l'infrazion
+e riguardi
+servizi
+oppure
+l'attività
+sia svolta
+per
+diversi da
+quelli
+contempl
+ati dalla
+licenza.
+4) Legge 19 novembre 2004 n.162
+(Riforma del sistema concessorio
+e degli organi di controllo delle
+società)
+Art. 13, commi 1 e 2,
+(Ricezione, da parte del notaio,
+di atti nulli) - sanzione: € 3.000,00
+- in caso
+di
+recidiva:
+sanzione
+doppia e
+sospensio
+ne
+dell'eserci
+zio della
+professio
+ne da 15
+giorni a 2
+mesi.
+5) Legge 18
+dicembre 2003
+n.165
+(Bilanci di
+previsione dello
+Stato e degli
+Enti pubblici per
+l'esercizio
+finanziario 2004
+e bilanci
+pluriennali
+2004/2006)
+Art. 59
+V° e VI°
+comma
+ la
+ritardata o
+mancata
+esibizione
+dei
+document
+i entro il
+termine di
+6 mesi
+comporta
+l'applicazi
+one di
+una
+sanzione
+amministr
+ativa di €
+1000,00 e
+l'annulla
+mento
+dell'atto
+di rilascio
+della
+licenza.
+6) Legge 27 ottobre 2004 n.146
+(Istituzione del Registro dei revisori
+contabili e delle società di revisione)
+art. 8, 2° comma
+(Sostituzione degli amministratori
+e dei rappresentanti legali - Obblighi
+di comunicazione) sanzione nei confronti della società:
+ sospensione di sei (6) mesi
+ sanz
+ione nei
+confronti
+del legale
+rappresen
+tante:
+€
+2.000,00
+
+Costituiscono violazioni amministrative, di competenza del Consiglio di Amministrazione
+della A.A.S.P., le infrazioni previste dalle seguenti disposizioni di legge.
+Legge 28 maggio 1992 n.42
+(disposizioni relative al
+suolo ed allo spazio pubblico)
+art. 9 sanzione da € 258,00 a € 1549,00
+sanzione
+triplicata
+per
+violazioni
+relative al
+centro
+storico
+
+
+Allegato N
+Costituiscono violazioni amministrative, di competenza del Dirigente dell'Ufficio di Stato per
+il Turismo, le infrazioni previste dalla seguente disposizione.
+Legge 18 marzo 1993 n.43
+(classificazione delle aziende
+alberghiere)
+art. 11 sanzione da € 154,00 a € 1032,00
+
+
+Allegato O
+Costituiscono violazioni amministrative, di competenza del Consiglio di Amministrazione
+dell'Azienda Autonoma di Stato per i Servizi Pubblici (A.A.S.S.), le infrazioni previste dalle
+seguenti disposizioni di legge.
+Decreto 24 febbraio 1994 n.21
+(regolamento di viaggi sui mezzi
+di trasporto pubblico dell'A.A.S.S.)
+art.3, 1°
+comma
+(biglietto
+assente,
+scaduto o
+alterato)
+ sanz
+ione pari
+a 10 volte
+il prezzo
+del
+biglietto
+fatte salve
+le ipotesi
+di reato
+art.10 (violazione del divieto di fumare:
+artt.2 e 6 Legge 21 novembre 1990 n.139) sanzione di € 51,00
+Allegato P
+Costituiscono violazioni amministrative, di competenza del Dirigente dell'Ufficio Urbanistica,
+le infrazioni previste dalle seguenti disposizioni di legge.
+Legge 19 luglio 1995 n.87
+(testo unico leggi urbanistiche ed edilizie)
+art. 127
+1°
+accertame
+nto
+ sanz
+ione di €
+103,00
+2°
+accertame
+nto
+ sanz
+ione di €
+258,00
+3°
+accertame
+nto
+ sanz
+ione di €
+1549,00
+successivi
+accertame
+nti
+ sanz
+ione di €
+2582,00
+oltre
+diffida
+con
+obbligo
+rimozione
+scritte
+abusive e
+sgombro
+suolo
+pubblico.
+art. 128
+ sanz
+ione da
+due a
+quattro
+volte la
+somma
+dovuta
+per un
+anno di
+esposizio
+ne o
+occupazio
+ne suolo
+pubblico,
+oltre
+l'applicazi
+one
+dell'art.
+127.
+art. 176,
+4° comma
+ sanz
+ione pari
+al triplo
+dell'incre
+mento di
+valore.
+art. 176,
+8° comma
+ sanz
+ione pari
+al doppio
+dei
+contributi
+previsti
+per le
+opere di
+concessio
+ne e da €
+258,00 a
+€ 1549,00
+per le
+opere
+soggette
+ad
+autorizzaz
+ione.
+art. 178,
+2° comma
+ sanz
+ione
+personale
+dell'esecu
+tore dei
+lavori alla
+metà di
+quelle
+previste
+all'art.
+176 per il
+proprietar
+io o
+avente
+titolo,
+committe
+nte,
+titolare
+della
+concessio
+ne o
+autorizzaz
+ione.
+art. 178,
+3° comma
+ sanz
+ione
+personale
+del
+progettist
+a,
+direttore
+lavori e
+certificato
+re del
+progetto
+pari ad un
+quinto
+della
+sanzione
+prevista
+all'art.
+176.
+Allegato Q
+Costituiscono violazioni amministrative, di competenza del Dirigente Ufficio Tecnico del
+Catasto, le infrazioni previste dalle seguenti disposizioni di legge.
+Legge 21 febbraio 1995 n. 27
+(disposizioni circa la locazione
+di immobili destinati ad abitazione)
+art. 9, 1° comma sanzione pari a quattro volte l'imposta evasa
+art. 9, 2° comma sanzione pari a tre volte l'imposta evasa.
+
+
+Allegato R
+Costituiscono violazioni amministrative, di competenza del Dirigente del Servizio di Medicina
+di Base, le infrazioni previste dalle seguenti disposizioni di legge.
+Legge 23 maggio 1995 n.69
+(disciplina delle vaccinazioni)
+(inosservanza delle disposizioni
+dell'art. 7, escluse le fattispecie
+previste come reato)
+art. 10 sanzione da € 516,00 a € 774,00.
+
+
+Allegato S
+Costituiscono violazioni amministrative, di competenza del Garante (art. 15 Legge 23 maggio
+1995 n. 70), le infrazioni previste dalle seguenti disposizioni di legge.
+Legge 23 maggio 1995 n.71
+(disciplina della raccolta dei
+dati statistici e della compe-
+tenza in materia informatica
+pubblica)
+art. 3 sanzione da € 77,00 a € 258,00
+Allegato T
+Costituiscono violazioni amministrative, di competenza della Direzione Vigilanza della Banca
+Centrale già Ispettorato per il Credito e le Valute, le infrazioni previste dalle seguenti
+disposizioni di legge.
+1. Legge 25 aprile 1996 n.41
+(Disposizioni in materia valutaria)
+art.10, 1° comma
+(operazioni valutarie e/o cambi senza
+abilitazione o in violazione della stessa) sanzione dal 5% al 20%
+(violazion
+e non
+superiore
+a €
+7746,00);
+sanzione
+dal 15%
+al 30%
+(violazion
+e
+superiore
+a €
+7746,00
+fino a €
+20658,00)
+;
+sanzione
+dal 25%
+al 40%
+(violazion
+e
+superiore
+a €
+20658,00
+fino a €
+38734,00)
+;
+sanzione
+dal 50%
+fino al
+70%
+(violazion
+e
+superiore
+a €
+38734,00)
+;
+art.10, 2° comma sanzione come all'art.10, 1°
+comma
+per
+violazioni
+della
+misure di
+salvaguar
+dia (art.7)
+e delle
+disposizio
+ni sul
+commerci
+o dell'oro
+greggio
+(art.8);
+le
+suddette
+sanzioni
+possono
+essere
+aumentate
+, nei casi
+particolar
+mente
+gravi,
+sino ad un
+importo
+pari al
+profitto
+conseguit
+o con
+l'illecito
+con il
+limite del
+quintuplo
+del valore
+della
+valuta,
+dei beni e
+dei diritti
+oggetto
+della
+violazion
+e (art.10,
+3°
+comma)
+art.10, 5°
+comma
+ sanz
+ione
+amministr
+ativa da €
+206,00 a
+€ 2065,00
+(persona
+fisica che
+ometta le
+prescritte
+comunica
+zioni o le
+renda
+errate o
+incomplet
+e);
+sanzione
+da €
+516,00 a
+€ 5164,00
+(quando
+sia
+responsab
+ile un
+ente o una
+persona
+giuridica).
+art. 12
+ sanz
+ione da €
+258,00 a
+€ 5164,00
+(ogni altra
+violazion
+e della
+legge,
+non
+costituent
+e reato o
+più grave
+illecito
+amministr
+ativo).
+art. 13
+ in
+caso di
+recidiva,
+per tutte
+le
+infrazioni
+previste,
+si
+aggiunge
+la
+sanzione
+accessoria
+della
+sospensio
+ne da 3 a
+90 giorni
+dell'attivit
+à di
+impresa.
+
+2. Legge 15 dicembre 1998 n.123,
+(Lotta al riciclaggio ed all'usura)
+art. 9 (violazione delle norme della
+legge e delle disposizioni emanate
+dall'Ispettorato per il Credito e le
+Valute ex art. 3 D. 29/5/96 n. 71,
+non costituenti reato, sanzione fino ad un terzo dell'importo di ciascuna operazione( a)
+accertato trasferimento di denaro contante o di titoli al portatore in lire o in valuta estera,
+effettuato a qualsiasi titolo direttamente tra soggetti diversi quando il valore da trasferire
+supera l'importo di € 15493,00; b) violazione degli obblighi riguardanti l'identificazione e/o
+la registrazione da parte del personale dell'azienda di credito o finanziaria; c) emissione di
+assegni bancari di importo singolarmente superiore a quello di € 15493,00 non muniti con la
+clausola "non trasferibile"; d) omessa segnalazione delle operazioni sospette e degli assegni
+irregolari bancari privi della clausola "non trasferibile")
+3. Decreto 27 novembre 2001 n.121
+Art. 3 (medaglie e gettoni in Euro)
+Violazion
+e del
+divieto di
+cui al
+comma 1°
+ sanz
+ione
+pecuniari
+a
+amministr
+ativa del
+40% del
+valore dei
+beni e dei
+diritti
+oggetto
+dell'illecit
+o e in
+aggiunta
+sanzione
+amministr
+ativa da €
+1,00 a €
+15,00 per
+ogni
+medaglia,
+gettone
+metallico
+od
+oggetto
+metallico
+vietato
+dal
+comma 1
+Art.
+7(obbligo
+di ritiro
+dalla
+circolazio
+ne
+e di
+trasmissio
+ne delle
+banconote
+e delle
+monete in
+Euro
+sospette
+di falsità)
+comma 3°
+i soggetti
+che
+violino o
+non
+ottemperi
+no alle
+disposizio
+ni
+emanate
+non
+ritirano e
+non
+trasmetto
+no le
+monete
+metallich
+e o
+banconote
+sospette
+di
+falsità
+ da €
+2500,00 a
+€
+25.000,00
+4) Legge
+19
+novembre
+2004
+n.162
+(Riforma
+del
+sistema
+concessor
+io e
+degli
+organi di
+controllo
+delle
+società)
+Art. 13,
+commi 3
+e 4,
+(Partecipa
+zione di
+Società
+Fiduciarie
+in Società
+senza
+NullaOsta.
+Inosserva
+nza di
+obblighi)
+ -
+sanzione:
+€ 10.000
+ - in
+caso di
+recidiva:
+sanzione
+ dop
+pia
+
+Allegato U
+Costituiscono violazioni amministrative, di competenza del Dirigente dell'Ispettorato di
+Vigilanza di cui all'art. 175 Legge 19 luglio 1995 n. 87.
+Legge 20 novembre 1996 n.140
+(modifiche alla Legge 30 dicembre 1992 n.86:
+regolamentazione presidi diagnostici e curativi,
+ambulatoriali e delle case di cura)
+art. 30
+ sanz
+ione di €
+516,00,
+con
+sanzione
+accessoria
+della
+sospensio
+ne degli
+uffici
+direttivi
+
+Allegato V
+Costituiscono violazioni amministrative, di competenza del Dirigente dell'Esercizio della
+Funivia Borgo - San Marino.
+Decreto 17 giugno 1999 n. 69
+(Regolamento esercizio della Funivia
+Borgo - San Marino)
+art. 12, 1°
+comma
+ sanz
+ione da €
+10,00 a €
+103,00
+(salvo che
+il fatto
+non
+costituisc
+a reato)
+
+Allegato Z
+Costituiscono violazioni amministrative di competenza del Comitato di Controllo e Vigilanza,
+sull'attività di organizzazione e gestione di giochi, concorsi a premi, lotterie.
+1) Legge 25 luglio 2000 n. 67
+(Disciplina per l'esercizio dei Giochi,
+dei Concorsi a Premi, delle Lotterie,
+del Lotto, dei Giochi della Sorte e dell'Abilità e delle Scommesse)
+art.15, 4° comma, punto 6 sanzione da € 516,00 a € 5164,00
+art.15, 4° comma, punto 7 sanzione da € 258,00 a € 2582,00
+art.15, 4° comma, punto 8 sanzione da € 258,00 a € 2582,00
+art.15, 4°
+comma,
+punto 9
+ sanz
+ione
+aumentata
+3 volte
+nel
+minimo e
+nel
+massimo
+per
+infrazioni
+particolar
+mente
+gravi.
+2) Decreto 10 giugno 2003 n.72
+integrativo del Decreto 19 novembre 2001
+n.113
+(installazione di apparecchiature di
+intrattenimento non ammesse)
+art.4, 2° comma
+(rinvio art. 15, 4° comma, punto 7,
+Legge 25 luglio 2000 n.67) sanzione da € 258,00 a € 2582,00
+ salvo che il fatto non costituisca reato
+Allegato Z 1
+Costituiscono violazioni amministrative, di competenza dei diversi Giudici aditi.
+Legge 25 luglio 2003 n.99
+(Disposizioni fiscali sugli atti giudiziari)
+art. 3, 1° comma sanzione pari all'imposta evasa
+
+
+Allegato Z 2
+Costituiscono violazioni amministrative, di competenza del Direttore dell'Ufficio del Registro,
+le violazioni previste dalla seguenti disposizioni di legge.
+1. Legge 18 dicembre 2003, n. 165
+Art. 74, comma 2 (Prestazioni di servizi
+che non siano soggette ad imposta sulle
+importazioni od a ritenuta a titolo
+d'imposta generale sui redditi)
+Versamento con ritardo inferiore a 30 giorni sanzione 10% dell'imposta dovuta
+Versamento con ritardo superiore a 30 giorni sanzione 30% dell'imposta dovuta
+M
+a
+n
+c
+a
+t
+o
+o
+d
+i
+n
+s
+u
+f
+f
+i
+c
+i
+e
+n
+t
+e
+versamentosanzionedaunaatrevoltel'imposta
+dovuta
+. Suiritardatipagamentidecorrono,anor
+madilegge,gliinteressialtassolegalemaggiora
+t
+o
+d
+i
+d
+u
+e
+p
+u
+n
+t
+i
+.
+
+
+Allegato Z 3
+Costituiscono violazioni amministrative, di competenza dell'Organismo (Authority) per
+l'autorizzazione, l'accreditamento e la qualità dei servizi sanitari, socio-sanitari e socioeducativi, le violazioni previste dalle seguenti disposizioni di legge.
+Legge 25 maggio 2004 n.69
+(Disciplina in materia di autorizza=
+zione alla realizzazione, all'esercizio
+ed all'accreditamento istituzionale
+delle strutture sanitarie e socio-sani=
+tarie pubbliche e private)
+Art. 15
+comma 1 (esercizio di attività sanzione da € 5.000 a € 20.000
+senza autorizzazione) + divieto di esercizio di attività per un anno
+Allegato Z 4
+Costituiscono violazioni amministrative, di competenza dell'Esattoria Unica, le violazioni
+previste dalla seguenti disposizioni di legge.
+Legge 25 maggio 2004 n.70
+(Servizio Esattoria Unica)
+Art. 91
+comma 2 (ritardato pagamento sanzione: - € 25,00 entro il mese successivo
+di tributi
+non
+sanzionat
+o in alla
+scadenza
+forma specifica)
+- € 50,00 oltre il mese successivo alla scadenza.
+Allegato Z 5
+Costituiscono violazioni amministrative, di competenza dell'Autorità per la Navigazione
+Marittima della Repubblica di San Marino (salvo diversa disciplina da emanare con apposito
+Decreto Reggenziale ex artt.2 e 16 della Legge 30 novembre 2004 n.164), le violazioni previste
+dalla seguenti disposizioni di legge.
+Legge 30 novembre 2004 n.164
+(Istituzione di un Registro Navale
+per unità di diporto)
+Art. 16, comma 2,
+(Comando o condotta di una unità
+di diporto con abilitazione scaduta) sanzione da € 200 a €1.000
+
+Art. 16, comma 3,
+(Inosservanza di disposizioni di
+legge o di possedimenti dell'au=
+torità competente). sanzione da € 200 a €1.000
