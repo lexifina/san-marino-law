@@ -1,0 +1,7 @@
+LEGGE 11 dicembre 1980, n. 98 (pubblicata nell'albo del Pubblico Palazzo in data 16 dicembre
+1980)
+Ripristino della Commissione di cui al titolo II della Legge 10 giugno 1919 n. 17.
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Promulghiamo e mandiamo a pubblicare la seguente legge approvata dal Consiglio Grande e
+Generale nella seduta dell'11 dicembre 1980.
