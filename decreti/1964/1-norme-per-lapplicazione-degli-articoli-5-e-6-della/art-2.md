@@ -1,0 +1,113 @@
+Art. 2.
+Il presente decreto entra in vigore il giorno successivo alla sua legale pubblicazione.
+Dato dalla Nostra Residenza, addì 24 gennaio 1964/1663 d.F.R.
+I CAPITANI REGGENTI
+Giovan Luigi Franciosi - Domenico Bollini
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+G.L. Berti
+Modulo A
+OGGETTO: Domanda per ottenere il mutuo di cui agli articoli 5 e 6 della legge 27 febbraio 1963,
+n. 10, sul "Piano di sviluppo dell'Agricoltura Sammarinese".
+
+ALLA COMMISSIONE GOVERNATIVA
+AGRARIA E FORESTALE
+San Marino
+Allo scopo di ottenere il mutuo contemplato dalla legge in oggetto per l'acquisto del fondo rustico
+provvisto di fabbricati
+sprovvisto
+rurali, sito in Parrocchia di .............. località ............. distinto nel Catasto Terreni al foglio con le
+particelle ......................................................... ....................................................................
+....................................................................
+avente la superficie catastale di Ha. ............................ il R.D. di L. ..............., il R.A. di L.
+................., il R.L. di L. .............; i.... sottoscritt.....(1)
+........................................................................................................................................resident... in
+..............., Parrocchia ............. di ............... intendendo ampliare una proprietà contadina alla
+costituire
+quale dedicare l'attività propria e quella dei componenti il nucleo familiare, si rivolg.... a codesta
+Spett. Commissione al fine di ottenere:
+1) il riconoscimento di abituale lavoratore della terra;
+2) il riconoscimento circa l'idoneità del podere piu' sopra descritto alla costituzione di una proprietà
+contadina;
+ampliamento
+3) la concessione di un mutuo di L. .............. (..............)
+I... richiedent.... fa.... presente che:
+a) la superficie del fondo è così ripartita per qualità di coltura
+seminativo semplice Ha. ............
+seminativo arborato " ............
+colture legnose specializzate:
+vigneto " ............
+oliveto " ............
+frutteto " ............
+pascoli e boschi " ............
+tare e incolti " ............
+_________________
+Totale Ha. ............
+_________________
+b) il fondo è dotato dei seguenti fabbricati: ................... ....................................................................
+R.C.L. ............................................................
+c) i... sottoscritt... già possied.... altro fondo rustico, sito in Parrocchia di ............, località ........,
+della superficie complessiva di ettari .......... coltivabili, dotato dei seguenti fabbricati
+..................................... R.C.L. ............
+d) la cooperativa agricola è stata costituita a rogito notaio
+.................................................................... ....................................................................
+....................................................................
+SI IMPEGNA.... ad acconsentire l'iscrizione del privilegio a norma dell'art. 26 comma 3° della
+legge ipotecaria 16 marzo 1854 sul fondo oggetto dell'acquisto a favore dell'Istituto di credito che
+effettuerà il mutuo e dichiara che il fondo medesimo è libero da ipoteche e da altri oneri reali (2)
+............................ ....................................................................
+.................................................................... ...................................................................
+DICHIARA ..., infine di avere perfetta conoscenza di tutte le norme previste in materia della legge
+27 febbraio 1963, n. 10, e dai decreti relativi.
+San Marino, li ............
+(firm....)
+........................
+
+
+Allegati: a) estratto catastale, planimetria del fondo oggetto dell'acquisto e dei terreni già in
+proprietà, stato di famiglia.
+b) per le cooperative ........................................... ......................................................
+
+Modulo B.
+UFFICIO GOVERNATIVO AGRARIO E FORESTALE
+Prot. N. ..........
+All' .....................
+................
+..........
+
+
+L'Ufficio Governativo Agrario e Forestale, in relazione alla domanda presentata da
+........................................ resident... in .............., Parrocchia..............;
+- vista la documentazione esibita ed espletate le indagini del caso;
+- accertato che ............ dedica .... la .... attività alla lavorazione della terra e che i terreni, oggetto
+dell'acquisto, sono idonei alla ........... della proprietà contadina;
+- accertato, infine, che il valore ............................., stimato conformemente a quanto previsto
+dall'art. 6 della legge 27 febbraio 1963, n.10, ammonta a L. ................ (............);
+- visto, infine, il parere favorevole della Commissione Agraria e Forestale in data .........
+AUTORIZZA
+codesto Istituto di Credito ....................................
+a concedere a favore del ........................................
+un mutuo di L. .................... (.......................),
+equivalente al 9/10 del valore de .........................
+San Marino, li ..............
+IL
+DIRETT
+ORE
+......................
+I.... sottoscritt. ............................... resident... dichiara... di aver ricevuto da ........... la somma di L.
+..................... (.............................).
+Acconsent .... all'iscrizione del privilegio a norma dell'art. 26 comma 3° della legge ipotecaria 16
+marzo 1854 a favore dell'Istituto di Credito ...................................
+sui beni immobili siti ................................ distinti in Catasto ...................................................... a
+garanzia della somma di L. ....................... ( .........) ricevuta a titolo di mutuo.
+Autorizz .... gli Uffici competenti a compiere le opportune formalità, esonerandoli da ogni e
+qualsiasi responsabilità.
+San Marino, li ..............
+Firm......
+.................
+(1) Indicare per i singoli acquirenti le generalità complete.
+Qualora si tratti di Cooperativa la domanda dovrà essere prodotta
+dal presidente della medesima, che dovrà indicare le sue
+generalità e la ragione sociale della Cooperativa.
+(2) Qualora l'immobile offerto in garanzia sia gravato da ipoteca
+o da altri oneri, indicare la data, durata, ammontare.
