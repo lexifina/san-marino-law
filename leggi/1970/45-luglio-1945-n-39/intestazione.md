@@ -1,0 +1,6 @@
+LEGGE 28 ottobre 1970, n. 45 (pubblicata nell'albo del Palazzo Governativo il 9 novembre 1970).
+Modifica della legge 4 luglio 1945 n. 39.
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Promulghiamo e mandiamo a pubblicare la seguente legge approvata dal Consiglio Grande e
+Generale nella seduta del 28 ottobre 1970:
