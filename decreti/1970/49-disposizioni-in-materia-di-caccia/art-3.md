@@ -1,0 +1,3 @@
+Art. 3
+E' vietata la caccia nelle oasi di ripopolamento previste dal Decreto 29 marzo 1968 n. 6 e nelle zone
+di divieto di cui al Decreto 19 dicembre 1968 n. 45.
