@@ -1,0 +1,3 @@
+Art.1
+Costituiscono violazioni amministrative le infrazioni elencate negli allegati di questo Decreto A, B,
+C, D, E, F, G, H, I, secondo la competenza degli organi che applicano le relative sanzioni.
