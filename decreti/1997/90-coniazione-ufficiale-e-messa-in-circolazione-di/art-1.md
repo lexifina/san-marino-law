@@ -1,0 +1,4 @@
+Art.1
+E' autorizzata la coniazione di una moneta d'argento fondo a specchio millesimo 1997 del valore
+nominale di L.10.000 le cui caratteristiche tecniche sono le seguenti: Argento 835°/00, peso legale
+gr.22, diametro mm.34, quantitativo massimo da coniare n.40.000 esemplari.
