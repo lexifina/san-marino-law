@@ -1,0 +1,59 @@
+Articolo unico
+Agli effetti del secondo comma dell'art. 27 della Legge 1984 n.91, la tabella dei coefficienti allegata
+al Decreto 14 marzo 1986 n.36 è sostituita dalla seguente:
+Coefficienti per moltiplicare i valori espressi in lire degli
+anni sottoindicati per tradurli in lire 1987
+1940 646,4036
+1941 558,6556
+1942 483,3427
+1943 288,2155
+1944 64,8559
+1945 32,9294
+1946 27,9018
+1947 17,2168
+1948 16,2607
+1949 16,0258
+1950 16,2440
+1951 14,8058
+1952 14,2025
+1953 13,9312
+1954 13,5665
+1955 13,1960
+1956 12,5705
+1957 12,3324
+1958 11,7685
+1959 11,8180
+1960 11,5123
+1961 11,1853
+1962 10,6425
+1963 9,8995
+1964 9,3444
+1965 8,9554
+1966 8,7797
+1967 8,6075
+1968 8,4992
+1969 8,2671
+1970 7,8671
+1971 7,4925
+1972 7,0939
+1973 6,4274
+1974 5,3810
+1975 4,5926
+1976 3,9414
+1977 3,3374
+1978 2,9679
+1979 2,5644
+1980 2,1168
+1981 1,7833
+1982 1,5328
+1983 1,3330
+1984 1,2054
+1985 1,1100
+1986 1,0462
+1987 1,0000
+Dato dalla Nostra Residenza, addì 22 marzo 1988/1687 d.F.R.
+I CAPITANI REGGENTI
+Gianfranco Terenzi - Rossano Zafferani
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Alvaro Selva
