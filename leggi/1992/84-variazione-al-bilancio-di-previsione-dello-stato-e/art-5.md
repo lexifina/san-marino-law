@@ -1,0 +1,5 @@
+Art.5
+E' autorizzata, ai sensi della Legge 26 novembre 1980 n.88 e del Decreto 31 gennaio 1984 n.12, la
+nota di variazione del Bilancio di previsione dell'A.A.S.F.N. per l'esercizio finanziario 1992,
+approvata dal Consiglio di Amministrazione dell'Azienda medesima con delibera n.11 del 3 luglio
+1992.
