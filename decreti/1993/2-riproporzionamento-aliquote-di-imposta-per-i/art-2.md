@@ -1,0 +1,4 @@
+Art.2
+La detrazione d'imposta prevista all'ottavo comma dell'art.6 della Legge 30 dicembre 1986 n.155
+per spese inerenti alla produzione del reddito da lavoro dipendente è fissata al 6,20% da calcolarsi
+sulla retribuzione lorda fino ad un importo massimo detraibile di L.3.720.000=.
