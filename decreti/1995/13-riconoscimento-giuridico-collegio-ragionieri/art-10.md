@@ -1,0 +1,23 @@
+Art. 10
+(Doveri)
+Il ragioniere commercialista, nell'esercizio della propria attività professionale, deve:
+a) comportarsi con lealtà, integrità morale e correttezza;
+b) svolgere con fedeltà gli incarichi affidatigli dal cliente, indirizzando sempre la propria attività
+esclusivamente nell'interesse di questi e fornendogli, se richiesto, tutte le informazioni sull'attività
+in corso;
+c) adempiere ai propri doveri professionali con diligenza e curare costantemente la propria
+preparazione professionale, evitando anche tutte le situazioni che potrebbero provocare una
+diminuzione nella qualità delle prestazioni professionali, inclusa quella dell'eccessivo lavoro;
+d) conservare il segreto sull'attività prestata e mantenere comunque la riservatezza sugli affari
+trattati, curandone il rispetto anche da parte dei collaboratori;
+e) mantenere le proprie autonomia ed indipendenza nell'esercizio dell'attività professionale,
+rinunciando eventualmente a quegli incarichi che le pregiudichino o le pongano in pericolo;
+f) prestare la propria attività quando ne sia richiesto dagli Organi Giudiziari in base alle leggi
+vigenti;
+g) evitare situazioni di incompatibilità o comunque dichiararle al cliente;
+h) rispettare ed applicare gli onorari previsti dalle tariffe vigenti per le proprie prestazioni
+professionali;
+i) denunciare al Collegio i casi di abusivo esercizio della professione;
+l) rispettare le norme deontologiche dei Collegi di altri stati quando si trovi ad operare, anche
+indirettamente, in altri stati o quando entri in contatto con colleghi che vi operino, ove tali norme
+non contrastino col presente statuto o con norme inderogabili dell'ordinamento sammarinese.
