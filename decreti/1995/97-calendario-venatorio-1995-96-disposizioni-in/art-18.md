@@ -1,0 +1,5 @@
+Art.18
+L'uso dei richiami è consentito dal 17 settembre 1995.
+E' vietata l'uccellagione con qualsiasi sistema di rete e aucupio.
+E' vietato l'uso e la detenzione, durante l'esercizio venatorio, di richiami a funzionamento
+elettromagnetico munito o meno di amplificatori del suono.
