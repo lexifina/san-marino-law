@@ -1,0 +1,9 @@
+Art. 17
+Il Congresso di Stato è autorizzato ad erogare all'A.A.S.F.N. anticipazioni periodiche a render conto
+sulla base di apposita convenzione annuale in cui deve essere definito il programma delle emissioni
+filateliche e numismatiche per il 1987 ed il relativo costo preventivo, nonchè l'aggio di riscossione
+pattuito per la vendita dei valori filatelici e numismatici.
+L.A.A.S.F.N. è autorizzata a riscuotere per conto della Tesoreria di Stato e dell'Amministrazione
+delle Poste i proventi della vendita di monete sfuse e di francobolli per uso postale al valore
+facciale, con l'obbligo di provvedere almeno mensilmente al versamento in Tesoreria delle somme
+riscosse, da imputarsi sul cap. 2240 del Bilancio di previsione dello Stato per il 1987.
