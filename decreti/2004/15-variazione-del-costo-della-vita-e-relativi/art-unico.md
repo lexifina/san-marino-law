@@ -1,0 +1,64 @@
+Articolo unico
+Le variazioni dell'indice del costo della vita del 2003 ed i relativi coefficienti per il 2004, di cui
+all'articolo 32 della Legge 11 febbraio 1983 n. 15, sono desumibili dalla seguente tabella:
+
+Anno Indice Coefficiente
+2003 204,3 1
+2002 199,3 1,025
+2001 194,6 1,050
+2000 189,3 1,079
+1999 184,5 1,107
+1998 181,6 1,125
+1997 178,4 1,145
+1996 175,4 1,165
+1995 168,8 1,210
+1994 160,2 1,275
+1993 154,2 1,325
+1992 147,9 1,381
+1991 140,3 1,456
+1990 131,8 1,550
+1989 124,2 1,645
+1988 116,6 1,752
+1987 111,0 1,840
+1986 106,1 1,925
+1985 100,0 2,043
+1984 92,1 2,218
+1983 83,3 2,452
+1982 72,4 2,822
+1981 62,2 3,284
+1980 52,4 3,899
+1979 43,3 4,718
+1978 37,4 5,462
+1977 33,3 6,135
+1976 28,2 7,244
+1975 24,2 8,441
+1974 20,6 9,917
+1973 17,3 11,808
+1972 15,6 13,095
+1971 14,8 13,803
+1970 14,1 14,488
+1969 13,4 15,245
+1968 13,1 15,594
+1967 12,9 15,836
+1966 12,6 16,213
+1965 12,4 16,474
+
+
+
+Dato dalla Nostra Residenza, addì 4 febbraio 2004/1703 d.F.R.
+
+
+I CAPITANI REGGENTI
+Giovanni Lonfernini - Valeria Ciavatta
+
+
+
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Lo
+ris
+Fr
+an
+ci
+ni
