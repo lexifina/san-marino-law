@@ -1,0 +1,19 @@
+LEGGE 10 dicembre 1973, n. 49 (pubblicata nell'albo del Palazzo Governativo in data 12 dicembre
+1973).
+Legge sulle locazioni e sublocazioni.
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Promulghiamo e mandiamo a pubblicare la seguente legge approvata dal Consiglio Grande e
+Generale nella seduta del 10 dicembre 1973.
+Articolo Unico
+In attesa di apposita normativa, in via provvisoria e d'urgenza i contratti di locazione e sublocazione
+degli immobili di ogni tipo, nonchè i relativi canoni, sono prorogati da oggi a tutto il 10 marzo
+1974.
+La proroga ha luogo di diritto nonostante qualunque patto in contrario ed anche in caso di
+trasferimento degli immobili.
+Dato dalla Nostra Residenza, addì 11 dicembre 1973-1673 d.F.R.
+I CAPITANI REGGENTI
+Antonio Volpinari - Giovan Luigi Franciosi
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Giuseppe Lonfernini
