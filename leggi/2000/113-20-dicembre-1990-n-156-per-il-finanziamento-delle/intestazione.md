@@ -1,0 +1,11 @@
+LEGGE 29 novembre 2000 n.113
+
+REPUBBLICA DI SAN MARINO
+MODIFICA E PROROGA DELLA LEGGE 20 DICEMBRE 1990 N.156 PER IL
+FINANZIAMENTO DELLE PRESTAZIONI PREVIDENZIALI ASSICURATIVE ED
+ASSISTENZIALI EROGATE DALL'ISTITUTO PER LA SICUREZZA SOCIALE ED
+INTERVENTI IN MATERIA PENSIONISTICA
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+ Promulghiamo e mandiamo a pubblicare la seguente legge approvata dal Consiglio
+Grande e Generale nella seduta del 29 novembre 2000.
