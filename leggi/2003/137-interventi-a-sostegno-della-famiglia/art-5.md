@@ -1,0 +1,39 @@
+Art. 5
+(Congedi parentali)
+ Nei primi otto anni di vita del bambino ciascun genitore, alternativamente, ha diritto di
+astenersi dal lavoro, in caso di malattia del figlio certificata dal medico curante, secondo i tempi e le
+modalità di seguito specificate e precisamente:
+1) per l'intera durata della malattia, senza retribuzione, se il figlio ha un'età inferiore ai tre anni;
+2) fino a 5 giorni lavorativi non retribuiti all'anno, qualora il figlio abbia un'età compresa fra i tre e
+gli otto anni.
+La malattia del bambino di età inferiore a otto anni, che dia luogo a ricovero ospedaliero,
+interrompe il decorso del periodo di ferie o congedo in godimento da parte del genitore.
+ Ai fini della fruizione dei congedi di cui al presente articolo la madre o il padre sono tenuti a
+presentare una dichiarazione attestante che l'altro genitore non è in astensione dal lavoro negli stessi
+giorni per il medesimo motivo.
+ Il genitore che svolge un'attività lavorativa, sia essa di lavoro dipendente che di lavoro
+autonomo, o, in alternativa, il famigliare che abitualmente si prende cura del portatore di grave
+handicap permanente, ha diritto di assentarsi dal lavoro fino a 3 giorni al mese, non cumulabili
+nell'arco dell'anno, o eccezionalmente l'equivalente in ore rapportate all'orario di lavoro settimanale,
+a titolo di permesso speciale retribuito.
+ Le richieste dei permessi speciali retribuiti per la cura del portatore di handicap grave
+dovranno essere inoltrate almeno 3 giorni prima, fatti salvi i casi di comprovata urgenza.
+ L'handicap permanente grave deve essere certificato - per la prima volta - dalla Direzione
+dei Servizi Ospedalieri e Specialistici, sentito il Servizio Neuropsichiatrico ed il Servizio Minori,
+per quanto di rispettiva competenza, su domanda da presentarsi al Medico Fiscale il quale,
+verificata la sussistenza dei requisiti, rilascerà la necessaria autorizzazione.
+ Gli oneri relativi ai permessi speciali retribuiti in favore delle famiglie che hanno a carico
+portatori di gravi handicap permanenti sono imputati alla "Cassa Corresponsione Assegni Familiari"
+dell'I.S.S., con anticipazione del datore di lavoro da recuperarsi mediante detrazione dai contributi
+dovuti nel mese corrente.
+ Il permesso speciale sarà corrisposto al 100% della retribuzione netta al lavoratore
+dipendente ed al 100% del reddito dichiarato o accertato nell'anno precedente, rapportato a 365
+giorni, per il lavoratore autonomo.
+
+
+
+ Apposito regolamento del Consiglio di Amministrazione dell'I.S.S. disciplinerà le modalità
+di richiesta dei permessi speciali di cui sopra e le modalità di calcolo per la corresponsione al
+lavoratore autonomo di quanto previsto al comma che precede per la mancanza di reddito dichiarato
+o accertato nell'anno di riferimento o per l'impossibilità di applicare ad esso il rapporto di 365
+giorni.
