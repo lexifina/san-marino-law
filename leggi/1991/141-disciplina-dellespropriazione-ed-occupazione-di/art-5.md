@@ -1,0 +1,12 @@
+ART. 5
+In sede di dichiarazione di pubblica utilità, il Consiglio Grande e Generale, su proposta della
+Commissione Urbanistica, può imporre condizioni o modalità.
+Il Consiglio Grande e Generale, su proposta della Commissione Urbanistica, stabilisce inoltre i
+termini di inizio e di ultimazione dei lavori, dalla cui inosservanza deriverà la decadenza della
+procedura espropriativa.
+I termini di cui al comma che precede potranno essere prorogati dal Consiglio Grande e Generale
+per casi di forza maggiore, ma sempre con determinata prefissione di tempo ed in ogni caso per un
+periodo non eccedente il terzo di quello inizialmente concesso.
+Alla Commissione Urbanistica compete l'emissione della delibera di occupazione temporanea,
+stabilendo il tempo massimo per cui può essere protratta, nei limiti di cui al II comma dell'art. 1,
+nonché i termini di decadenza del provvedimento.
