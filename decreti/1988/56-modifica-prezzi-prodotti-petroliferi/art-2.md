@@ -1,0 +1,27 @@
+Art. 2
+A partire dal giorno 28 MARZO 1988 le aliquote di imposta di cui all'articolo 2 della Legge 11
+novembre 1975 n. 42 e successive modifiche sono fissate come segue:
+Benzina
+1)Benzina normale e super con contenuto max Pb
+0,40 gr/lt.lire al litro 867,33
+Gasolio
+1)Gasolio uso autotrazionelire al litro 326,45
+2)Gasolio denaturato uso riscaldamentolire al litro 326,45
+3)Gasolio altri usilire al litro 334,00
+Petrolio
+1)Petrolio lampante uso illuminazione e
+riscaldamento domesticolire al litro 248,12
+Olio combustibile
+1)Olio Combustibile fluidissimolire al Kg. 371,91
+2)Olio Combustibile fluido 3/5lire al Kg. 124,29
+3)Olio Combustibile semi-fluido 5/7lire al Kg. 105,24
+4)Olio Combustibile denso 15/20lire al Kg. 10,00
+Gas di petrolio liquefatti
+1)G.P.L. uso autotrazione lire al Kg. 285,00
+2)G.P.L. uso combustibilelire al Kg. 90,00
+Dato dalla Nostra Residenza, addì 28 marzo 1988/1687 d.F.R.
+I CAPITANI REGGENTI
+Gian Franco Terenzi - Rossano Zafferani
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Alvaro Selva
