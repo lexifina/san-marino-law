@@ -1,0 +1,6 @@
+REGOLAMENTO PER LA BIBLIOTECA
+E PER IL MUSEO GOVERNATIVO
+23 Marzo 1909
+Biblioteca
+TITOLO I. -
+Formazione = Scopo - Direzione.
