@@ -1,0 +1,8 @@
+Art. 2
+La presente legge entra in vigore il 5° giorno dalla sua legale pubblicazione.
+Data dalla Nostra Residenza, addì 29 aprile 1982/1681 d.F.R.
+I CAPITANI REGGENTI
+Giuseppe Maiani - Marino Venturini
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Alvaro Selva
