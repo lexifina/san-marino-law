@@ -1,0 +1,5 @@
+Art.3
+ E' autorizzata, ai sensi della Legge 20 dicembre 1990 n.156 e della Legge 8 luglio 1991
+n.85, la nota di variazione del Bilancio di previsione dell'I.S.S., per l'esercizio finanziario 2001,
+approvata dal Consiglio di Amministrazione dell'Istituto medesimo con delibera n.6 del 18 ottobre
+2001.
