@@ -1,0 +1,4 @@
+LEGGE SULL'EDUCAZIONE ED ISTRUZIONE PRIMARIA
+5 dicembre 1914 N. 33
+CAPITOLO PRIMO
+Organi direttivi ed amministrativi
