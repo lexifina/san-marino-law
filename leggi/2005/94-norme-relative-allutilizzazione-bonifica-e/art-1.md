@@ -1,0 +1,9 @@
+Art. 1
+(Finalità)
+1. E' fatto divieto, nell'intero territorio della Repubblica di San Marino, di importare, esportare,
+commercializzare, produrre e utilizzare amianto e materiali contenenti amianto, questi ultimi
+individuati dall'elenco nell'Allegato 1 della presente legge.
+2. La presente legge concerne la bonifica e lo smaltimento dell'amianto e dei materiali
+contenenti amianto nel territorio della Repubblica di San Marino e detta norme per la realizzazione
+di misure di decontaminazione e di bonifica delle aree interessate dall'inquinamento da amianto o
+materiali contenenti amianto.
