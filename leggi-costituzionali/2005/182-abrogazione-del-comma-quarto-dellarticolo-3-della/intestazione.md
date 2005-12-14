@@ -1,0 +1,10 @@
+REPUBBLICA DI SAN MARINO
+LEGGE DI REVISIONE COSTITUZIONALE 14 dicembre 2005 n.182
+ABROGAZIONE DEL COMMA QUARTO DELL’ARTICOLO 3 DELLA LEGGE 8 LUGLIO 1974 N.59
+(DICHIARAZIONE DEI DIRITTI DEI CITTADINI E DEI PRINCIPI FONDAMENTALI
+DELL’ORDINAMENTO SAMMARINESE) COSÌ COME MODIFICATO DALL’ARTICOLO 3 DELLA LEGGE
+26 FEBBRAIO 2002 N.36
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+ Promulghiamo e mandiamo a pubblicare la seguente legge di revisione
+costituzionale approvata dal Consiglio Grande e Generale nella seduta del 14 dicembre 2005.
