@@ -1,0 +1,9 @@
+Art.4
+Gli organi competenti, nell’emettere l’ingiunzione di cui agli Artt. 33 lett. b) e 34 della
+Legge 28 giugno 1989 n. 68, applicano la sanzione discrezionalmente nei limiti di legge; devono
+tuttavia nella ingiunzione indicare sempre che il contravventore ha facoltà di oblazione mediante
+pagamento nel termine di 20 giorni della metà della misura minima o unica della sanzione
+pecuniaria prevista dalla legge, che sarà trascritta. Per le infrazioni amministrative di cui alla Legge
+28 febbraio 1996 n.24, modificata con Legge 23 luglio 1997 n.74 (Norme di comportamento della
+circolazione stradale) l’importo della oblazione è pari alla sanzione pecuniaria minima (art. 8 n.3
+Legge 28 febbraio 1996 n. 24).
