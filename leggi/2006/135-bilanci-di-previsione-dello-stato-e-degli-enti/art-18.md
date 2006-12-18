@@ -1,0 +1,7 @@
+Art.18
+(Convenzionamenti agevolati per l’Agricoltura)
+ Il Congresso di Stato è autorizzato a convenzionarsi, per il 2007, con gli Istituti di Credito
+disponibili per l'erogazione dei prestiti a tasso agevolato di cui alle Leggi 11 marzo 1981 n.22 e 20
+settembre 1989 n. 96 fino a concorrenza dell'importo complessivo di € 1.550.000,00 con
+imputazione degli oneri conseguenti a carico dello Stato, anche per i prestiti pregressi, sui pertinenti
+capitoli di spesa.
