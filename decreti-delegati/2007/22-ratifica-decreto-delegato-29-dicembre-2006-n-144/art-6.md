@@ -1,0 +1,58 @@
+Art.6
+Le disposizioni contenute negli articoli che precedono entrano in vigore il 1° gennaio
+2007.
+E’ abrogato il Decreto 25 gennaio 2006 n. 16 di ratifica del Decreto 28 dicembre 2005
+n. 192 (Violazioni Amministrative).
+Dato dalla Nostra Residenza, addì 8 febbraio 2007/1706 d.F.R
+I CAPITANI REGGENTI
+Antonio Carattoni – Roberto Giorgetti
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
+Allegato A
+Costituiscono violazioni amministrative, di competenza del Commissario della Legge, le infrazioni
+previste dalle seguenti disposizioni di legge.
+Codice Penale
+1) art.166 sanzione da € 25,00 a € 77,00
+2) art. 181, 1° comma sanzione da € 25,00 a € 77,00
+3) art. 184, 2° comma sanzione da € 20,00 a € 51,00
+4) art. 222 sanzione da € 20,00 a € 51,00
+5) art.258 sanzione da € 103,00 a € 1.549,00
+6) art.267 sanzione da € 20,00 a € 51,00
+7) art. 293 sanzione da € 25,00 a € 77,00
+8) art.294, 2° comma sanzione da € 20,00 a € 51,00
+9) art.312 sanzione da € 103,00 a € 1.549,00
+10) art.320, 1° comma sanzione da € 25,00 a € 77,00
+11) art.323 sanzione da € 25,00 a € 77,00
+12) art.369 sanzione da € 41,00 a € 103,00
+13) art.392 sanzione da € 25,00 a € 1.549,00
+14) art.407 sanzione da € 25,00 a € 103,00
+15) art.409 sanzione da € 20,00 a € 103,00
+16) Legge 28 maggio 1881 (Stampa)
+artt. 2, 3, 4, 24, 28 e 34 sanzione di € 20,00
+artt. 27 e 31 sanzione di € 30,00
+17) Legge 19 dicembre 1957 n.31 (Consegna degli stampati)
+Art.3 sanzione da € 20,00 a € 51,00
+18) Legge 12 agosto 1946 n.43 (Stato Civile)
+Art.114 sanzione da € 20,00 a € 61,00
+19) Legge 16 settembre 1946 n.48 (Anagrafe)
+Art.36 sanzione da € 20,00 a € 30,00
+20) Legge 8 settembre 1967 n.38 (Incompatibilità relative al Pubblico Impiego)
+Art.5 sanzione da € 25,00 a € 129,00
+21) Regolamento annesso alla
+Legge 26 settembre 1980 n.74
+(Ordinamento topografico ed ecografico)
+art. 8 sanzione da € 25,00 a € 77,00
+22) Legge 26 settembre 1980 n.75 (Adeguamento dell’ordinamento topografico ed ecografico)
+art.6 sanzione da € 25,00 a € 103,00
+23) Legge 28 aprile 1982 n.41 (Tassa degli apparecchi radiotelevisivi)
+art.4 sanzione da 2 a 4 volte la tassa dovuta
+24) Decreto 3 febbraio 1986 n. 11 (Apicoltura)
+art.14 sanzione da € 25,00 a € 103,00
+25) Legge 25 gennaio 1991 n.8,
+L. 25/2/1998 n.43
+(Tutela del diritto d’autore)
+art.118 modificato con Legge
+29 gennaio 1996 n.5 e con
+Legge 24 giugno 1997 n. 63
+Legge 22 febbraio 2006 n. 43
