@@ -1,0 +1,12 @@
+Art.2
+Gli organi competenti indicati negli Allegati, con l’ingiunzione di cui all’articolo 33
+della Legge 28 giugno 1989 n.68, applicano, oltre le sanzioni pecuniarie amministrative, anche le
+sanzioni accessorie previste dalla legge. Restano escluse le ipotesi in cui la legge attribuisca
+direttamente al Commissario della Legge la relativa competenza o qualifichi le sanzioni
+espressamente come sanzioni penali quali interdizione e confisca o preveda misure di sequestro.
+Sono rimesse al Giudice Ordinario, che procede secondo le norme del diritto penale sostanziale e
+processuale vigente, le violazioni amministrative oggettivamente connesse con reati ovvero con
+altre infrazioni amministrative di competenza dello stesso Giudice. In tal caso il termine per
+l’oblazione volontaria, prevista dagli articoli 33 e 34 della Legge 28 giugno 1989 n.68, è di venti
+giorni dall’avvenuta legale conoscenza della sentenza di primo grado o del decreto penale di
+condanna o della ingiunzione.
