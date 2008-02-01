@@ -1,0 +1,20 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 1 febbraio 2008 n.12
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Visto l’articolo 55, ultimo comma, della Legge 11 febbraio 1983 n.15;
+Vista la deliberazione del Congresso di Stato n.48 adottata nella seduta del 28 gennaio 2008;
+Visti l’ articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+RIVALUTAZIONE DELLE PENSIONI PRIVILEGIATE DI CUI ALL’ARTICOLO 55
+DELLA LEGGE 11 FEBBRAIO 1983 N. 15
+Articolo Unico
+La percentuale di rivalutazione delle pensioni privilegiate di cui all’articolo 55 della Legge
+11 febbraio 1983 n.15 per l’anno 2008, è del 2,67% (duevirgolasessantasettepercento).
+Dato dalla Nostra Residenza, addì 1 febbraio 2008/1707 d.F.R
+I CAPITANI REGGENTI
+Mirco Tomassoni – Alberto Selva
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
