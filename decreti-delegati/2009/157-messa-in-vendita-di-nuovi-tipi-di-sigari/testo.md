@@ -1,0 +1,36 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 13 novembre 2009 n.157
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Vista la Convenzione di Amicizia e Buon Vicinato stipulata con la Repubblica Italiana il 31 marzo
+1939 e le successive integrazioni;
+Vista la deliberazione del Congresso di Stato n.1 adottata nella seduta del 13 novembre 2009;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MESSA IN VENDITA DI NUOVI TIPI DI SIGARI
+
+Articolo Unico
+
+In data mercoledì 18 novembre 2009 verranno posti in vendita i seguenti tipi di tabacchi:
+
+HABANOS SELECCION ROBUSTOS art. 11403
+prezzo di vendita per Kg. convenzionale € 3.140,00=
+prezzo unitario € 78,50= alla confezione da 5 sigari.
+
+ROMEO Y JULIETA LOS TRES ROMEO art. 11404
+prezzo di vendita per Kg. convenzionale € 1.080,00=
+prezzo unitario € 16,20= alla confezione da 3 sigari.
+
+Dato dalla Nostra Residenza, addì 13 novembre 2009/1709 d.F.R
+
+I CAPITANI REGGENTI
+Francesco Mussoni – Stefano Palmieri
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
