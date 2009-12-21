@@ -1,0 +1,14 @@
+Art. 5
+(Utilizzo del Certificato di Credito Sociale)
+
+Il Certificato di Credito Sociale assegnato al richiedente può essere utilizzato dallo stesso nei
+modi previsti dall’articolo 9 del Decreto Delegato 20 dicembre 2007 n. 125.
+Il Congresso di Stato, in deroga al comma precedente, può autorizzare, in alternativa al
+rilascio del Certificato di Credito Sociale, il pagamento di una somma in denaro al beneficiario pari
+
+2
+
+al valore dello stesso.
+In entrambi i casi previsti a commi precedenti la spesa troverà imputazione sul capitolo di
+bilancio di cui all’articolo 1 del presente decreto nei limiti dello stanziamento dello stesso.
+
