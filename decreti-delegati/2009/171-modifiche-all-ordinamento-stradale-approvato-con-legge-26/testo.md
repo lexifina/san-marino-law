@@ -1,0 +1,69 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 28 dicembre 2009 n.171
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 2, primo comma della Legge 30 ottobre 1989 n.109;
+Vista la Nota dell’Ufficio urbanistica, Settore Numerazione Civica, in data 8 ottobre 2009 (prot.
+n.01366);
+Vista la nota della Giunta di castello di Acquaviva del 19 novembre 2009 (prot. n.297);
+Visto il parere favorevole dell’Archivio Pubblico dello Stato del 25 novembre 2009 (prot.
+n.0749/09);
+Visto il parere favorevole dell’Ufficio Programmazione Economica e Centro Elaborazione Dati e
+Statistica del 4 dicembre 2009 (prot. n.00969/2009);
+Vista la deliberazione del Congresso di Stato n.6 adottata nella seduta del 22 dicembre 2009;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MODIFICHE ALL’ORDINAMENTO STRADALE APPROVATO CON LEGGE 26
+SETTEMBRE 1980 N. 74
+
+Articolo unico
+
+All’Allegato “B” della Legge 26 settembre 1980 n.74 è apportata la seguente aggiunta:
+
+Area N.
+
+1025
+
+Specie:
+
+PIAZZALE
+
+Denominazione:
+
+CAVA DELLA FONTE
+
+Coordinate:
+Lettera
+
+D
+
+Numero
+
+11
+
+Delimitazione:
+
+da 280 a 280
+
+Settore Topografico:
+
+H
+
+Castello
+
+ACQUAVIVA
+
+Dato dalla Nostra Residenza, addì 28 dicembre 2009/1709 d.F.R.
+
+I CAPITANI REGGENTI
+Francesco Mussoni – Stefano Palmieri
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+
+Valeria Ciavatta
