@@ -1,0 +1,15 @@
+Articolo 10
+Procedura di reciproco accordo
+
+1. Laddove sorgano difficoltà o dubbi tra le Parti in merito all’attuazione o
+interpretazione del presente Accordo, le rispettive autorità competenti cercano di risolvere la
+questione mediante reciproco accordo.
+
+2. Oltre agli accordi di cui al paragrafo 1, le autorità competenti delle Parti
+Contraenti possono concordare reciprocamente le procedure da utilizzare conformemente agli
+Articoli 5 e 6.
+
+3. Le autorità competenti delle Parti Contraenti possono comunicare
+reciprocamente direttamente ai fini del raggiungimento dell’accordo ai sensi del presente
+Articolo.
+
