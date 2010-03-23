@@ -1,0 +1,37 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 22 marzo 2010 n.56
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Vista la Convenzione di Amicizia e Buon Vicinato stipulata con la Repubblica Italiana il 31 marzo
+1939 e le successive integrazioni;
+Vista la deliberazione del Congresso di Stato n.1 adottata nella seduta del 22 marzo 2010;
+Visti l’ articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MESSA IN VENDITA DI NUOVI TIPI DI SIGARETTI E TRINCIATI
+
+Articolo Unico
+
+In data mercoledì 24 marzo 2010 verranno posti in vendita i seguenti tipi di tabacchi:
+
+ROMEO Y IULIETA MINI  art. 11416
+prezzo di vendita per Kg. convenzionale €. 162,00=
+prezzo unitario €. 4,05= alla confezione da 10 sigaretti
+
+PUEBLO art. 11417
+prezzo di vendita per Kg. convenzionale €. 114,00=
+prezzo unitario €. 3,42= alla confezione da gr. 30
+
+Dato dalla Nostra Residenza, addì 22 marzo 2010/1709 d.F.R
+
+I CAPITANI REGGENTI
+Francesco Mussoni – Stefano Palmieri
+
+p. IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Il Segretario di Stato
+Marco Arzilli
