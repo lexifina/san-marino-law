@@ -1,0 +1,12 @@
+Art.10
+(Revocatoria)
+
+1.
+Le obbligazioni derivanti dai finanziamenti di cui al presente decreto delegato ed il relativo
+privilegio di cui al precedente articolo 9 non saranno soggetti, dopo il consolidamento del
+privilegio di cui al seguente comma, né all’azione revocatoria concorsuale prevista dall’articolo 3
+della Legge 15 novembre 1917 n.17 e successive modifiche, né all’azione revocatoria “pauliana”.
+2.
+Il privilegio di cui al precedente articolo 9 si consolida entro 10 giorni dall’iscrizione
+presso la Conservatoria dei Registri Immobiliari.
+
