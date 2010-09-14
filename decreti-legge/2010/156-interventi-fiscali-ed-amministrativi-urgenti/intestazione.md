@@ -1,0 +1,23 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO - LEGGE 13 settembre 2010 n.156
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visti i presupposti di necessità ed urgenza di cui all’articolo 2, comma 2, punto b) della Legge
+Costituzionale 15 dicembre 2005 n.183 ed all’articolo 12 delle Legge Qualificata 12 dicembre 2005
+n.184 e precisamente la necessità e l’urgenza di porre in essere gli interventi di cui all’Ordine del
+Giorno del Consiglio Grande e Generale adottato nella seduta del 23 luglio 2010 che possano
+immediatamente favorire nuove entrate e l’incremento dei consumi interni;
+Vista la deliberazione del Congresso di Stato n.1 adottata nella seduta del 13 settembre2010;
+Visto l’articolo 5, comma 2, della Legge Costituzionale n. 185/2005 e gli articoli 9 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto-legge:
+
+INTERVENTI FISCALI ED AMMINISTRATIVI URGENTI
+
+CAPO I
+DISPOSIZIONI IN MATERIA D’IMPOSTA SULLA IMPORTAZIONI E IMPOSTA
+GENERALE SUI REDDITI
+
