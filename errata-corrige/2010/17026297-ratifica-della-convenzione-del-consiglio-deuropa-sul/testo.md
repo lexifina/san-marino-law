@@ -1,0 +1,25 @@
+REPUBBLICA DI SAN MARINO
+
+ERRATA CORRIGE
+
+al titolo del Decreto Consiliare 26 luglio 2010 n.137
+“RATIFICA DELLA CONVENZIONE DEL CONSIGLIO D’EUROPA SUL
+RICICLAGGIO, LA RICERCA, IL SEQUESTRO E LA CONFISCA DEI PROVENTI DI
+REATO E SUL FINANZIAMENTO DEL TERRORISMO, ADOTTATA A VARSAVIA IL
+16 MAGGIO 2005 E DELLE RELATIVE DICHIARAZIONI E RISERVE”
+
+A seguito di errore materiale intervenuto nella fase di promulgazione del Decreto Consiliare
+26 luglio 2010 n.137, nel titolo del decreto è stata erroneamente inserita la dicitura “e delle relative
+dichiarazioni e riserve”.
+La formulazione corretta del titolo è pertanto la seguente:
+
+“RATIFICA DELLA CONVENZIONE DEL CONSIGLIO D’EUROPA SUL
+RICICLAGGIO, LA RICERCA, IL SEQUESTRO E LA CONFISCA DEI PROVENTI DI
+REATO E SUL FINANZIAMENTO DEL TERRORISMO, ADOTTATA A VARSAVIA IL
+16 MAGGIO 2005”
+
+San Marino, addì 28 settembre 2010/1710 d.F.R
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
