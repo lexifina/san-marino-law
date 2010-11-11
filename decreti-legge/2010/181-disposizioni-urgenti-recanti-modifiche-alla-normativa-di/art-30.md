@@ -1,0 +1,9 @@
+Art.30
+
+1.
+Gli articoli 87 e 88 della Legge 17 giugno 2008 n. 92 sono abrogati .
+
+TITOLO II
+ATTIVITA’ FINANZIARIA ESERCITATA IN MODO OCCASIONALE O SU SCALA
+MOLTO LIMITATA
+
