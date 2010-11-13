@@ -1,0 +1,23 @@
+1
+
+REPUBBLICA DI SAN MARINO
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 4 della Legge Costituzionale n.185/2005 e l’articolo 6 della Legge Qualificata
+n.186/2005;
+Promulghiamo e mandiamo a pubblicare la seguente legge ordinaria approvata dal Consiglio
+Grande e Generale nella seduta del 29 ottobre 2010:
+
+LEGGE 4 NOVEMBRE 2010 N.178
+
+DISPOSIZIONI PER IL RAFFORZAMENTO DELL’AUTONOMIA DELLA BANCA
+CENTRALE ED AGGIORNAMENTI STATUTARI
+
+TITOLO I
+MODIFICHE ALLA LEGGE 17 NOVEMBRE 2005 N.165 (LEGGE SULLE IMPRESE E SUI SERVIZI
+BANCARI, FINANZIARI E ASSICURATIVI)  COME MODIFICATA DALLA LEGGE 21 DICEMBRE 2007
+N.129, DALLA LEGGE 17 GIUGNO 2008 N.92, DAL DECRETO - LEGGE 3 DICEMBRE 2009 N.162 E
+DALLA LEGGE 21 GENNAIO 2010 N.5
+
