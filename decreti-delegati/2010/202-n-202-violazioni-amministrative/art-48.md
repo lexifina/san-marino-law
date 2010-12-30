@@ -1,0 +1,17 @@
+Art. 48
+(Imposta complementare sui Servizi)
+
+comma 7
+
+- omesso versamento dell’imposta alle
+scadenze stabilite
+sanzione di una volta l’imposta
+dovuta
+- omesso versamento dell’imposta dopo
+addebitamento al committente
+sanzione raddoppiata
+
+sui ritardati pagamenti
+decorrono gli interessi al tasso
+legale maggiorato di due punti
+
