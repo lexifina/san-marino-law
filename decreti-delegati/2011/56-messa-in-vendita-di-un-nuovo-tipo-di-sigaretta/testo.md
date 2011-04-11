@@ -1,0 +1,32 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 11 aprile 2011 n.56
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Vista la Convenzione di Amicizia e Buon Vicinato stipulata con la Repubblica Italiana il 31 marzo
+1939 e le successive integrazioni;
+Vista la deliberazione del Congresso di Stato n.7 adottata nella seduta del 5 aprile 2011;
+Visti l’ articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MESSA IN VENDITA DI UN NUOVO TIPO DI SIGARETTA
+
+Articolo Unico
+
+In data mercoledì 13 aprile 2011 verrà messo in vendita un nuovo tipo di sigaretta:
+
+MERIT BAY art. 11440
+prezzo di vendita per Kg. convenzionale € 175,00.=
+prezzo unitario € 3,50.= al pacchetto da 20 sigarette
+
+Dato dalla Nostra Residenza, addì 11 aprile 2011/1710 d.F.R
+
+I CAPITANI REGGENTI
+Maria Luisa Berti – Filippo Tamagnini
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
