@@ -1,0 +1,87 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 27 aprile 2011 n.65
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Visto l’articolo 16, ultimo comma, della Legge 18 dicembre 2006 n.135;
+Visto l’articolo 4, terzo comma, del Regolamento Amministrativo dell’Azienda Autonoma di Stato
+Filatelica e Numismatica (A.A.S.F.N.) adottato con Decreto 31 gennaio 1984 n.12;
+Vista la deliberazione del Congresso di Stato n.25 adottata nella seduta 19 aprile 2011;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n. 186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+EMISSIONE DI QUATTRO SERIE DI FRANCOBOLLI DENOMINATE “I CENTO ANNI
+DEL BRESCIA CALCIO” - “SUA SANTITÀ PAPA BENEDETTO XVI IN VISITA NELLA
+REPUBBLICA DI SAN MARINO” – “ EMISSIONE CONGIUNTA ITALIA - SAN
+MARINO. 150° ANNIVERSARIO DEL CONFERIMENTO DELLA CITTADINANZA
+ONORARIA SAMMARINESE A GIUSEPPE GARIBALDI” - “GIORNATA MONDIALE
+DEL TEATRO”
+Articolo Unico
+E’ autorizzata l’emissione, in data 4 giugno 2011, di quattro serie di francobolli denominate “I
+cento anni del Brescia Calcio” - “Sua Santità Papa Benedetto XVI in visita nella Repubblica di San
+Marino” – “ Emissione Congiunta Italia - San Marino. 150° Anniversario del conferimento della
+cittadinanza onoraria sammarinese a Giuseppe Garibaldi” - “Giornata mondiale del teatro”.
+I cento anni del Brescia Calcio
+- Valori un valore da € 1.00
+- Tiratura n. 109.992 serie in fogli da 12 francobolli con bandella a destra
+del foglio
+- Stampa offset a quattro colori con lamina oro a cura di BDT
+- Dentellatura 15x14
+- Formato del francobollo 29,79x40,64 mm
+- Autore del bozzetto Davide Cheli
+Nel francobollo è rappresentato su sfondo blu il logo del Centenario Brescia Calcio, al centro la
+legenda “Brescia Century 1911-2011”. A completare il francobollo la legenda “San Marino”, il
+valore “1,00”, il poligrafico che ha curato la stampa, l’anno di emissione e il nome dell’autore del
+bozzetto “Davide Cheli”.
+Sua Santità Papa Benedetto XVI in visita nella Repubblica di San Marino
+- Valori un valore da € 1,00
+- Tiratura n. 200.000 serie stampate in minifogli da 5 francobolli
+- Stampa offset a quattro colori con lamina oro a cura di BDT
+- Dentellatura 15x14
+- Formato del francobollo 40,64 x 29,79 mm
+- Autore del bozzetto Davide Cheli
+A sinistra del francobollo su sfondo azzurro Papa Benedetto XVI, a destra la Basilica di San
+Marino. Su sfondo laminato oro le legende “San Marino”, “1,00”, “Papa Benedetto XVI”,
+“19.06.2011”. A completare il francobollo il poligrafico che ha curato la stampa, l’anno di
+emissione e il nome dell’autore del bozzetto “Davide Cheli”.
+Emissione Congiunta Italia - San Marino
+150° Anniversario del conferimento della cittadinanza onoraria sammarinese a Giuseppe
+Garibaldi
+- Valori foglietto con un valore da € 1.50
+- Tiratura n. 150.000 foglietti
+- Stampa offset a sei colori a cura di IPZS in carta non filigranata
+fluorescente
+- Dentellatura 13x13 ¼
+- Formato del foglietto 80x60 mm
+- Formato dei francobolli 40x30 mm
+- Autore del bozzetto C. Bruscaglia-Centro Filatelico IPZS
+Al centro del foglietto il francobollo, a sinistra la figura di Giuseppe Garibaldi e a destra la Prima
+Torre. In alto la legenda “EMISSIONE CONGIUNTA SAN MARINO-ITALIA”, a destra il logo
+ufficiale del 150° anniversario dell’Unità d’Italia. In basso, rispettivamente a sinistra e a destra, il
+logo dell’Azienda Autonoma di Stato Filatelica e Numismatica e lo stemma della Repubblica di San
+Marino.
+Il francobollo riproduce in primo piano Anita e Giuseppe Garibaldi, a sinistra la Prima Torre di San
+Marino. In alto la legenda “GARIBALDI A SAN MARINO”, in basso “SAN MARINO” e il valore
+“1,50”. A completare il francobollo il poligrafico di stampa, il luogo di stampa, l’anno di emissione
+e il nome dell’autore del bozzetto “C. Bruscaglia”.
+Giornata mondiale del teatro
+- Valori un foglietto con sei valori da € 0.85
+- Tiratura n. 70.000 foglietti
+- Stampa offset a quattro colori a cura di Joh. Enschedé
+- Dentellatura 13x13 ¼
+- Formato del foglietto 105x137 mm
+- Formato dei francobolli 24.65x42 mm
+- Autore del bozzetto Cristian Ceccaroni
+Nel foglietto sono rappresentate immagini di ballerine, di attori nella recita, di maschere del teatro
+greco e della commedia veneziana, di parti di scenografie, architetture e bagliori di luce che si
+fondono con il Palazzo Pubblico, le tre Torri e l’allegoria della Statua della Libertà. In alto a destra
+la legenda “Giornata Mondiale del Teatro”, al centro lo stemma della Repubblica e la legenda
+“Repubblica di San Marino”. A completare il foglietto il logo dell’Azienda Autonoma di Stato
+Filatelica e Numismatica, il poligrafico di stampa, l’anno di emissione e il nome dell’autore del
+bozzetto “Cristian Ceccaroni”
+Nei sei francobolli all’interno del foglietto la legenda “San Marino” e il valore “0,85”.
+Dato dalla Nostra Residenza, addì 27 aprile 2011/1710 d.F.R
+I CAPITANI REGGENTI
+Maria Luisa Berti – Filippo Tamagnini
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
