@@ -1,0 +1,49 @@
+Art. 38
+(Sanzioni amministrative)
+
+1.
+La violazione dei divieti di cui all’articolo 23, comma 1, lettere c) e d) relativamente a rifiuti
+urbani e assimilati o assimilabili agli urbani e l’abbandono di rifiuti  urbani e assimilati o
+assimilabili agli urbani non pericolosi in violazione delle lettere a) e b) del comma 1 del medesimo
+articolo è punito con sanzione pecuniaria amministrativa da € 100,00 a € 1.000,00. Nel caso di
+violazione dei divieti di cui all’articolo 23, comma 1, lettere c) e d) relativamente a rifiuti speciali
+non pericolosi e di abbandono di rifiuti speciali non pericolosi in violazione dell’articolo 23, comma
+1, lettere a) e b) la sanzione è raddoppiata tanto nella misura minima che in quella massima.
+2.
+Le sanzioni di cui al comma 1, primo periodo si applicano anche in caso di irregolare
+consegna dei rifiuti ai soggetti abilitati all’esecuzione della raccolta “porta a porta” dei rifiuti urbani
+e assimilati così come disciplinata dall’AASS mediante propri regolamenti.
+3.
+Fatta salva l’eventuale concorrente applicazione delle sanzioni penali, sono puniti con una
+sanzione pecuniaria amministrativa da € 1.000,00 a € 2.500,00 i seguenti soggetti:
+a) il produttore o detentore che ometta di presentare o di aggiornare la dichiarazione di cui
+all’articolo 19, commi 1 e 2;
+b) i soggetti di cui all’articolo 22, comma 3 che omettono di presentare o presentano
+irregolarmente la comunicazione ivi prevista.
+4.
+Fatta salva l’eventuale concorrente applicazione delle sanzioni penali, sono puniti con una
+sanzione pecuniaria amministrativa da € 2.500,00 a € 5.000,00 i seguenti soggetti:
+a) i soggetti di cui all’articolo 22, comma 3 che omettono di tenere o tengono irregolarmente il
+registro di carico e scarico previsto all’articolo 21;
+b) i soggetti che effettuino il trasporto di rifiuti speciali senza formulario di cui all’articolo 25 o in
+condizioni difformi a quanto descritto sul formulario ovvero in assenza o difformità dei
+documenti previsti dall’articolo 26 per le operazioni di trasporto transfrontaliero.
+5.
+I regolamenti emanati dalla CTA a mente dell’articolo 27, comma 1 stabiliscono le sanzioni
+pecuniarie amministrative applicabili in caso di violazione alle disposizioni ivi contenute.
+6.
+La facoltà di oblazione volontaria di cui all’articolo 33 della Legge 28 giugno 1989 n.68 è
+ammessa mediante il pagamento della metà della sanzione irrogata.
+7.
+In caso di recidiva alle violazioni amministrative di cui ai commi precedenti la sanzione
+amministrativa viene aumentata fino a tre volte tanto nel minimo quanto nel massimo, tenuto conto
+della gravità dell’infrazione e non è ammesso l’esercizio della facoltà di oblazione volontaria di cui
+all’articolo 33 della Legge n.68/1989. In caso di recidiva alle violazioni amministrative di cui al
+comma 4 da parte di soggetti autorizzati dal CT, il CT medesimo provvede a revocare
+l’autorizzazione, senza possibilità di nuovo rilascio in favore del trasgressore.
+8.
+Agli effetti del presente decreto delegato è recidivo chi, nei cinque anni precedenti l'ultima
+violazione, risulta aver commesso la medesima violazione amministrativa.
+
+20
+
