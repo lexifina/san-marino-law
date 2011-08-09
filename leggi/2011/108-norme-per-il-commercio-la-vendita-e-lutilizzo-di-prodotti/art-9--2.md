@@ -1,0 +1,54 @@
+Art. 9
+REGISTRO DEI TRATTAMENTI DI CAMPAGNA
+
+Ufficio Gestione Risorse
+ Ambientali ed Agricole
+
+Ragione sociale o Cognome e nome...........................................................
+Repubblica di San Marino
+
+1
+DATA DEL
+TRATTAMENTO
+
+2
+COLTURA
+
+3
+SUPERFICIE
+ TRATTATA
+4
+PRODOTTO
+UTILIZZATO
+5
+CHILOGRAMMI
+UTILIZZATI
+6
+CARENZA
+
+20
+
+REGISTRO DEI TRATTAMENTI DI CAMPAGNA
+
+1
+DATA DEL
+TRATTAMENTO
+
+2
+COLTURA
+
+3
+SUPERFICIE
+ TRATTATA
+4
+PRODOTTO
+UTILIZZATO
+5
+CHILOGRAMMI
+UTILIZZATI
+6
+CARENZA
+
+21
+numerazione progressiva
+ALLEGATO 7
