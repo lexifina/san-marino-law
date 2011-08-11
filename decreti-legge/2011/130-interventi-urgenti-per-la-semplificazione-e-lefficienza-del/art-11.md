@@ -1,0 +1,27 @@
+Art. 11
+(Contratto di lavoro in praticato a contenuto formativo)
+
+1.
+Il contratto di lavoro in praticato a contenuto formativo, di cui all’articolo 10 della Legge 29
+settembre 2005 n. 131, è a tempo determinato e ha una durata massima di 18 mesi. Il superamento
+
+6
+
+del terzo mese dall’assunzione non determina la modifica della natura giuridica del rapporto
+contrattuale.
+2.
+Qualora al termine del contratto di lavoro in praticato a contenuto formativo, il datore di
+lavoro lo trasformi in rapporto a tempo indeterminato, ha diritto a conservare, nella misura del
+50%, gli sgravi contributivi per ulteriori 12 mesi. Nel caso in cui il rapporto si estingua durante il
+periodo coperto dagli sgravi per causa non imputabile al lavoratore, il datore di lavoro sarà tenuto
+alla restituzione integrale di quanto ottenuto a tale titolo.
+3.
+Durante il periodo di durata del contratto di lavoro in praticato a contenuto formativo, le
+imprese dovranno corrispondere, tenuto conto di quanto disposto dalla contrattazione collettiva,
+retribuzioni mensili pari:
+- per il 1° trimestre, al 50%;
+- per il 2° trimestre, al 55%;
+- per il 3° trimestre, al 60%;
+- per il 4° trimestre, al 70%;
+- per il 5° trimestre e fino al termine del rapporto a tempo determinato, all’80%.
+
