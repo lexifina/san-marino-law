@@ -1,0 +1,7 @@
+Art. 4
+
+Il numero massimo di permessi di soggiorno speciali per i membri dell'equipaggio di natanti
+
+sammarinesi, di cui all'art. 10, comma 2, lettera c) della Legge 18 giugno 2010 n. 118 e successive
+modifiche, è di 10.
+
