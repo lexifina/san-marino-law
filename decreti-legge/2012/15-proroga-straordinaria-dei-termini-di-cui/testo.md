@@ -1,0 +1,33 @@
+REPUBBLICA DI SAN MARINO
+DECRETO - LEGGE 28 febbraio 2012 n.15
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Visti i presupposti di necessità ed urgenza di cui all’art. 2, comma 2, punto b) della Legge
+Costituzionale 15 dicembre 2005 n. 183 ed all’art. 12 della Legge Qualificata 15 dicembre 2005 n.
+184 e più precisamente:
+- la necessità di prorogare il termine per il reclamo avverso le liste elettorali (articolo 7 Legge
+31 gennaio 1996 n.6) onde consentire l’esercizio dei diritti garantiti dalla vigente Legge
+Elettorale, necessità determinata dai ritardi di inoltro delle liste elettorali presso le sedi
+all’estero ai sensi dell’articolo 6, comma 5, della Legge 31 gennaio 1996 n.6, a causa della
+chiusura di alcuni uffici pubblici in occasione delle straordinarie condizioni meteorologiche
+che hanno colpito il territorio;
+- l’urgenza determinata dalla scadenza dei termini;
+Vista la deliberazione del Congresso di Stato n.1 adottata nella seduta del 28 febbraio 2012;
+Visto l’articolo 5, comma 2, della Legge Costituzionale n. 185/2005 e gli articoli 9 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto legge:
+PROROGA STRAORDINARIA DEI TERMINI DI CUI ALL’ART. 7 DELLA LEGGE 31
+GENNAIO 1996 N.6 PER I RECLAMI E LE DECISIONI INERENTI LE LISTE
+ELETTORALI
+Articolo Unico
+Il termine per la presentazione dei reclami da parte dei cittadini, ai sensi dell’articolo 7,
+comma 1, della Legge 31 gennaio 1996 n.6, è prorogato in via straordinaria per l’anno in corso, alle
+ore dodici del 15 marzo 2012.
+Il termine per la decisione di cui all’articolo 7, comma 2, della Legge 31 gennaio 1996 n.6, è
+prorogato in via straordinaria per l’anno in corso al 30 marzo 2012.
+Dato dalla Nostra Residenza, addì 28 febbraio 2012/1711 d.F.R
+I CAPITANI REGGENTI
+Gabriele Gatti – Matteo Fiorini
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
