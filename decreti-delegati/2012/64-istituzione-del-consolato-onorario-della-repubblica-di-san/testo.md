@@ -1,0 +1,33 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 20 giugno 2012 n.64
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 14 della Legge 19 aprile 1979 n.13;
+Visto l’Accordo per lo stabilimento delle relazioni diplomatiche fra la Repubblica di San Marino e
+la Repubblica di Singapore, firmato a New York il 16 giugno 2005, ratificato dal Consiglio Grande
+e Generale nella seduta del 28 ottobre 2005;
+Visto il Decreto 31 ottobre 2005 n.154;
+Vista la deliberazione del Congresso di Stato n.3 adottata nella seduta del’11 giugno 2012;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+ISTITUZIONE DEL CONSOLATO ONORARIO
+DELLA REPUBBLICA DI SAN MARINO A SINGAPORE
+
+Articolo Unico
+
+E’ istituito il Consolato Onorario della Repubblica di San Marino a Singapore, con
+giurisdizione sull’intero territorio della Repubblica di Singapore.
+
+Dato dalla Nostra Residenza, addì 20 giugno 2012/1711 d.F.R
+
+I CAPITANI REGGENTI
+Maurizio Rattini – Italo Righi
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
