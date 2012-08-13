@@ -1,0 +1,55 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 10 agosto 2012 n.128
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 16, ultimo comma, della Legge 18 dicembre 2006 n.135;
+Vista la deliberazione del Congresso di Stato n.37 adottata nella seduta 30 luglio 2012;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+EMISSIONE DI UNA SERIE DI FRANCOBOLLI DENOMINATA “EMISSIONE
+FILATELICA STRAORDINARIA IN FAVORE
+DELLE TERRE EMILIANE COLPITE DAL SISMA”
+
+Articolo Unico
+
+E’ autorizzata l’emissione, in data 30 agosto 2012, di una serie di francobolli denominata
+“Emissione filatelica straordinaria in favore delle terre emiliane colpite dal sisma” le cui
+caratteristiche sono di seguito elencate:
+
+Valori
+
+un valore da € 1,00 in minifogli da 8 francobolli
+Tiratura
+
+150.000 serie
+Stampa
+
+offset a quattro colori a cura di OeSD
+Dentellatura
+
+14x14
+Formato dei francobolli
+mm 40x30
+Autore del bozzetto
+Fabio Ferrini
+
+Una pianta verde con la forma di una mano stilizzata tesa verso l’alto che sostiene il mattone della
+rinascita e della ricostruzione.
+
+A completare il francobollo la legenda “San Marino”, il valore del francobollo “1,00”, la legenda
+“pro emilia”, il nome dell’autore del bozzetto “fabio ferrini”, l’anno di emissione e il poligrafico
+che ha curato la stampa.
+
+Dato dalla Nostra Residenza, addì 10 agosto 2012/1711 d.F.R
+
+I CAPITANI REGGENTI
+Maurizio Rattini – Italo Righi
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Valeria Ciavatta
