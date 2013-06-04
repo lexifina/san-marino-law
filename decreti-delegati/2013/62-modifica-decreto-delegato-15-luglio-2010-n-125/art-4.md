@@ -1,0 +1,139 @@
+Art. 4
+
+1.
+Gli effetti economici della soppressione delle Case del Castello dall’elenco fruitori del
+servizio di cui agli Allegati 1 e 2 del Decreto Delegato 15 luglio 2010 n.125, come modificati dai
+precedenti articoli, decorrono dal 1° gennaio 2012.
+
+Data dalla Nostra Residenza, addì 3 giugno 2013/1712 d.F.R.
+
+I CAPITANI REGGENTI
+Antonella Mularoni – Denis Amici
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Gian Carlo Venturini
+
+Allegato 1 - Elenco utenti fruitori del servizio.
+
+N.
+FRUITORE
+1.
+AGENZIA INFORMAZIONE FINANZIARIA
+2.
+AZIENDA DI STATO DI PRODUZIONE
+3.
+AZIENDA DI STATO FILATELICO NUMISMATICA
+4.
+AZIENDA DI STATO PER I SERVIZI PUBBLICI
+5.
+FEDERAZIONE BALESTRIERI
+6.
+BANCA CENTRALE - B.C.S.M.
+7.
+CENTRO SOCIALE DOGANA
+8.
+CENTRO SOCIALE FIORENTINO
+9.
+COMITATO OLIMPICO - C.O.N.S.
+10.
+ENTE GIOCHI
+11.
+ENTE POSTE
+12.
+ISTITUTO MUSICALE SAMMARINESE
+13.
+ISTITUTO SICUREZZA SOCIALE - I.S.S.
+14.
+SAN MARINO R.T.V.
+15.
+ENTE PER L’AVIAZIONE CIVILE
+16.
+UNESCO
+17.
+UNIVERSITA’ DEGLI STUDI
+
+Allegato 2 - Tabella conteggio utenze e canone per i fruitori del servizio.
+
+TABELLE conteggio utenze e canone
+Canone annuo per
+linea
+€ 90,00
+N.
+FRUITORE
+UTENZE
+CANONE
+1.
+AGENZIA INFORMAZIONE FINANZIARIA
+21
+€  1.890,00
+2.
+AZIENDA DI STATO DI PRODUZIONE
+77
+€  6.930,00
+3.
+AZIENDA DI STATO FILATELICO NUMISMATICA
+49
+€  4.410,00
+4.
+AZIENDA DI STATO PER I SERVIZI PUBBLICI
+177
+€ 15.930,00
+5.
+FEDERAZIONE BALESTRIERI
+2
+€     180,00
+6.
+BANCA CENTRALE - B.C.S.M.
+198
+€ 17.820,00
+7.
+CENTRO SOCIALE DOGANA
+3
+€     270,00
+8.
+CENTRO SOCIALE FIORENTINO
+6
+€     540,00
+9.
+COMITATO OLIMPICO - C.O.N.S.
+62
+€  5.580,00
+10.
+ENTE GIOCHI
+2
+€     180,00
+11.
+ENTE POSTE
+86
+€  7.740,00
+12.
+ISTITUTO MUSICALE SAMMARINESE
+9
+€     810,00
+13.
+ISTITUTO SICUREZZA SOCIALE - I.S.S.
+153
+€ 13.770,00
+14.
+SAN MARINO R.T.V.
+125
+€ 11.250,00
+15.
+ENTE PER L’AVIAZIONE CIVILE
+5
+€      450,00
+16.
+UNESCO
+2
+€      180,00
+17.
+UNIVERSITA’ DEGLI STUDI
+103
+€   9.270,00
+
+Totale
+1080
+€ 97.200,00
+Canone a forfait per interconnessione impianti P.A. con Rete Ospedaliera I.S.S.
+€  4.000,00
