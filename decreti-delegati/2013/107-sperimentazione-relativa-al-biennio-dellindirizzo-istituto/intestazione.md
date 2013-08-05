@@ -1,0 +1,15 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 5 agosto 2013 n.107
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 28, comma 6, della Legge 12 febbraio 1998 n.21;
+Vista la deliberazione del Congresso di Stato n.34 adottata nella seduta 16 luglio 2013;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+SPERIMENTAZIONE RELATIVA AL BIENNIO DELL’INDIRIZZO ISTITUTO
+TECNICO INDUSTRIALE DELLA SCUOLA SECONDARIA SUPERIORE
+
