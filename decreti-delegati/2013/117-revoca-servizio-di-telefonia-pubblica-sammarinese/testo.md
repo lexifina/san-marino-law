@@ -1,0 +1,22 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 9 agosto 2013 n.117
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Visto l’articolo 6 del Decreto 1° settembre 1994 n.78;
+Vista la deliberazione del Congresso di Stato n.28 adottata nella seduta 30 luglio 2013;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+REVOCA SERVIZIO DI TELEFONIA PUBBLICA SAMMARINESE
+FUNZIONANTE CON CARTE PREPAGATE
+Articolo Unico
+1. Sono abrogati i decreti 1 settembre 1994 n.78 e 2 agosto 1996 n. 108, in materia di Telefonia
+Pubblica Sammarinese e di carte telefoniche prepagate.
+2. Conseguentemente è revocato il servizio Pubblico di Telefonia Sammarinese funzionante
+con carte prepagate.
+Dato dalla Nostra Residenza, addì 9 agosto 2013/1712 d.F.R.
+I CAPITANI REGGENTI
+Antonella Mularoni – Denis Amici
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Gian Carlo Venturini
