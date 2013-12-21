@@ -1,0 +1,14 @@
+Art. 80
+(Liquidazione volontaria)
+
+1.
+In caso di liquidazione della società il reddito di impresa relativo al periodo compreso tra
+l’inizio dell’esercizio e l’inizio della liquidazione è determinato in base al bilancio redatto dal
+liquidatore e soggetto al regime di tassazione ordinaria  sulla base della dichiarazione dei redditi,
+redatta a norma del Titolo VI, da presentarsi entro sei mesi dalla data di apertura della liquidazione.
+2.
+Il reddito di impresa relativo al periodo compreso tra l’inizio e la chiusura della liquidazione,
+che costituisce un unico periodo d’imposta, soggetto al regime di tassazione ordinaria, è determinato
+in base al bilancio finale di liquidazione e la relativa dichiarazione deve essere presentata prima del
+deposito della relazione finale.
+
