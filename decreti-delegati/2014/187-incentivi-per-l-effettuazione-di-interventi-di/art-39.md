@@ -1,0 +1,17 @@
+Art. 39
+(Norme transitorie)
+
+1.
+In riferimento alle pratiche edilizie per le quali sia stata presentata comunicazione di inizio
+lavori prima dell'entrata in vigore del presente decreto delegato e per le quali non sia stata
+presentata entro la stessa data comunicazione di fine lavori, rimane la facoltà di richiedere gli
+incentivi di tipo fiscale previsti dall’articolo 1 del Decreto Delegato 21 settembre 2009 n. 128 e
+successive modificazioni. Le predette richieste dovranno essere depositate entro il 31 dicembre
+2014.
+2.
+La convenzione finanziaria stipulata in data 26 settembre 2012 tra l’Ecc.ma Camera della
+Repubblica di San Marino e gli Istituti di Credito per l'erogazione dei finanziamenti previsti al Capo
+VII del Decreto Delegato 17 luglio 2012 n. 84, per i quali l’articolo 23 della Legge n. 174/2013
+prorogava gli effetti all’anno 2014, continua ad esplicare i suoi effetti in  riferimento ai
+finanziamenti di cui all'articolo 19 del presente decreto.
+
