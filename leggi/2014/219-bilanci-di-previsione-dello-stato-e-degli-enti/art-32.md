@@ -1,0 +1,6 @@
+Art.32
+(Promozione ed incentivi per il comparto turistico – commerciale e le attività consortili)
+1. I fondi stanziati per l’esercizio finanziario 2015 sul capitolo 1-4-2396 “Fondo per la
+promozione ed incentivi per il comparto turistico – commerciale e le attività consortili” di
+€90.000,00 sono destinati per il contributo dello Stato alle attività del Consorzio Fidi della
+Repubblica di San Marino.
