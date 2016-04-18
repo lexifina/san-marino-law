@@ -1,0 +1,17 @@
+Art. 3
+(Agente pagatore)
+
+1.
+La Banca Centrale della Repubblica di San Marino, in qualità di agente pagatore, ai sensi
+dell’articolo 40, comma 1, lettera d) della Legge 29 giugno 2005 n. 96, interviene, per conto
+dell’Emittente, nel regolamento delle operazioni di sottoscrizione, di pagamento delle cedole e di
+rimborso dei titoli del debito pubblico di cui al presente decreto delegato.
+2.
+Il pagamento delle cedole e il rimborso a scadenza o anticipato, sono eseguiti dall’agente
+pagatore previa messa a disposizione delle somme necessarie da parte dell’Emittente.
+3.
+La Banca Centrale della Repubblica di San Marino regola le operazioni di cui al commi
+precedenti sui conti intrattenuti presso la stessa Banca Centrale dai soggetti autorizzati all’esercizio
+dell’attività di cui alla lettera A dell’Allegato 1 alla Legge 17 novembre 2005 n.165 che aderiscono
+direttamente al servizio di gestione accentrata prestato dalla medesima Banca Centrale.
+
