@@ -1,0 +1,36 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 4 maggio 2016 n.56
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 59, comma 2, della Legge 20 dicembre 2013 n.174;
+Visto l’articolo 23 della Legge 22 dicembre 2015 n.189;
+Vista la deliberazione del Congresso di Stato n42 adottata nella seduta del 26 aprile 2016;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+PROROGA DEI TERMINI DI PRESENTAZIONE DELLA DOMANDA DI
+AMMISSIONE ALL’AGEVOLAZIONE DI CUI ALL’ARTICOLO 4 DEL DECRETO
+DELEGATO 30 OTTOBRE 2014 N. 175 “SOSPENSIONE PAGAMENTO QUOTE
+CAPITALE MUTUI E FINANZIAMENTI PER LA PRIMA CASA”
+
+Articolo Unico
+
+1.
+Il termine di presentazione della domanda di ammissione di cui all’articolo 4 del Decreto
+Delegato 30 ottobre 2014 n. 175 “Sospensione pagamento quote capitale mutui e finanziamenti per
+la prima casa”, è prorogato al 30 giugno 2018.
+2.
+Le modifiche delle formalità conseguenti all’ammissione della domanda di cui al comma
+che precede, sono esenti dalle imposte di bollo, registro, ipotecarie e trascrizione.
+
+Dato dalla Nostra Residenza, addì 4 maggio 2016/1715 d.F.R.
+
+I CAPITANI REGGENTI
+Gian Nicola Berti – Massimo Andrea Ugolini
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Gian Carlo Venturini
