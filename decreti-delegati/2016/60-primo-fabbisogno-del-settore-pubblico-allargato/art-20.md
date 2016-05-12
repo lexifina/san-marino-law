@@ -1,0 +1,52 @@
+Art.20
+1. Il personale è assegnato all’UO sui profili di ruolo (PDR) sotto indicati a mente dell’articolo 21, comma 3, lettera c)
+della Legge 31 luglio 2009 n.105. Il fabbisogno dell’UO prevede i seguenti PDR:
+
+Nr.
+
+Profili di Ruolo (PDR)
+
+1
+
+Ausiliario di Base (AUSBA)
+
+32
+
+Ausiliario Tecnico (AUSTEC)
+
+6
+
+Operatore Amministrativo (OPAMMI)
+
+3
+
+Operatore Tecnico (OPETE)
+
+3
+
+Operatore Specializzato Amministrativo (OPSPAMMI)
+
+4
+
+Operatore Specializzato Tecnico (OPSTEC)
+
+1
+
+Collaboratore Amministrativo (COLLAMMI)
+
+1
+
+Collaboratore Contabile (COLLCONT)
+
+3
+
+Collaboratore Tecnico (COLLTEC)
+
+1
+
+Esperto Amministrativo (ESPAMMI)
+
+3
+
+Esperto Tecnico (ESPTEC)
+
