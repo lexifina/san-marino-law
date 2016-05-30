@@ -1,0 +1,4005 @@
+Art.9
+(Entrata in vigore)
+1. La presente legge entra in vigore il quinto giorno successivo a quello della sua legale
+pubblicazione.
+Data dalla Nostra Residenza, addì 30 maggio 2016/1715 d.F.R.
+I CAPITANI REGGENTI
+Gian Nicola Berti – Massimo Andrea Ugolini
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Gian Carlo Venturini
+1
+3
+1 3
+2
+2 2
+2
+)sp
+)sp 9
+5 3
+4
+8
+6
+7
+9
+8
+7
+48
+74
+16
+11
+14
+29
+50
+25
+23
+42
+45
+43
+41
+40
+39
+38
+82
+18
+17
+15
+34
+33
+35
+37
+36
+32
+81
+72
+66
+12
+64
+63
+13
+52
+53
+65
+68
+12
+11
+48
+49
+44
+31
+51
+59
+67
+62
+73
+77
+76
+79
+83
+24
+14
+13
+10 55
+54
+58
+56
+57
+53
+52
+50
+674
+677
+675
+672
+676
+678
+673
+609
+603
+656
+657
+659 658
+651
+646 652
+650
+598
+591 593
+560
+617
+618
+616
+507
+170
+424
+421
+389
+340
+110
+132
+277
+118
+269
+251
+561
+140
+332
+101
+259
+513
+594
+135
+255
+260
+102
+258
+261
+276
+273
+516
+446
+450
+514
+460
+515
+266
+314
+510
+508
+445
+173
+511 513
+499
+443
+154 243 244
+662
+157 161
+579
+152 153
+570
+347
+150
+138
+530
+328
+595
+511
+137
+163
+395
+599
+453
+451
+394
+497
+455
+457
+142
+165
+162
+258
+418
+563
+554
+556
+289
+298 293
+143
+301
+300
+299
+291
+224
+230
+558
+307
+302
+184
+559 562
+148
+149
+427
+168 419
+423
+169
+456
+158
+159
+160
+619 615
+732
+733
+731
+167
+557
+207 208
+166
+146
+151
+155
+140
+139
+75
+187
+608
+610
+602
+600
+655
+592 594
+590 588
+620
+609
+483
+570
+503
+422
+604
+553
+569
+551
+563
+485
+260
+318
+333
+509
+512
+462
+448
+580
+579
+502
+597
+504
+306
+493 598 602
+603
+494
+297
+294
+295
+252
+290
+280 287
+286
+305
+281 282
+283
+288
+219
+277
+251
+614
+613
+608
+607
+393
+145
+la
+la
+di
+la
+San
+dei
+dei
+Via
+dei
+Strada
+Strada
+Bugari
+Strada
+Strada
+Strada
+Strada
+Miche le
+Ciarulla
+Giacinti
+Ciarulla
+Casamp ino
+Strada Ca rdio
+Via Allia ria
+Via fo sso d ei Magna ni
+Strada Acq ua Sa lata
+Strada dell' Assenzio
+Via de i Cerri
+Via de i Cerri
+Via de i Cerri
+Via de i Cerri
+2
+2
+2
+2 2
+1
+)zs
+1
+5
+31
+80
+671
+606
+649
+647
+654
+648
+425
+217
+225
+452
+604
+601
+653
+499
+601
+284
+292
+304
+221
+Ca' Borgo
+Eulime lla
+Variante P.R.G.
+Proposta di variante PRG
+1
+3
+1 3
+2
+2 2
+2
+)zs
+)sp
+)sp 9
+5 3
+4
+8
+6
+7
+9
+8
+7
+48
+74
+16
+11
+14
+29
+50
+25
+23
+42
+45
+43
+41
+40
+39
+38
+82
+18
+17
+15
+34
+33
+35
+37
+36
+32
+81
+72
+66
+12
+64
+63
+13
+52
+53
+65
+68
+12
+11
+48
+49
+44
+31
+51
+59
+67
+62
+73
+77
+76
+79
+83
+24
+14
+13
+10 55
+54
+58
+56
+57
+53
+52
+50
+674
+677
+675
+672
+676
+678
+673
+609
+603
+656
+657
+659 658
+651
+646 652
+650
+598
+591 593
+560
+617
+618
+616
+507
+170
+424
+421
+389
+340
+110
+132
+277
+118
+269
+251
+561
+140
+332
+101
+259
+513
+594
+135
+255
+260
+102
+258
+261
+276
+273
+516
+446
+450
+514
+460
+515
+266
+314
+510
+508
+445
+173
+511 513
+499
+443
+154 243 244
+662
+157 161
+579
+152 153
+570
+347
+150
+138
+530
+328
+595
+511
+137
+163
+395
+599
+453
+451
+394
+497
+455
+457
+142
+165
+162
+258
+418
+563
+554
+556
+289
+298 293
+143
+301
+300
+299
+291
+224
+230
+558
+307
+302
+184
+559 562
+148
+149
+427
+168 419
+423
+169
+456
+158
+159
+160
+619 615
+732
+733
+731
+167
+557
+207 208
+166
+146
+151
+155
+140
+139
+75
+187
+608
+610
+602
+600
+655
+592 594
+590 588
+620
+609
+483
+570
+503
+422
+604
+553
+569
+551
+563
+485
+260
+318
+333
+509
+512
+462
+448
+580
+579
+502
+597
+504
+306
+493 598 602
+603
+494
+297
+294
+295
+252
+290
+280 287
+286
+305
+281 282
+283
+288
+219
+277
+251
+614
+613
+608
+607
+393
+145
+la
+la
+di
+la
+San
+dei
+dei
+Via
+dei
+Strada
+Strada
+Bugari
+Strada
+Strada
+Strada
+Strada
+Miche le
+Ciarulla
+Giacinti
+Ciarulla
+Casamp ino
+Strada Ca rdio
+Via Allia ria
+Via fo sso d ei Magna ni
+Strada Acq ua Sa lata
+Strada dell' Assenzio
+Via de i Cerri
+Via de i Cerri
+Via de i Cerri
+Via de i Cerri
+2
+2
+2
+2 2
+1
+)zs
+1
+5
+31
+80
+671
+606
+649
+647
+654
+648
+425
+217
+225
+452
+604
+601
+653
+499
+601
+284
+292
+304
+221
+Ca' Borgo
+Eulime lla
+Situazione attuale di PRG Base Catastale aggiornata al 2015
+Repubblica di San Marino
+DIPARTIMENTO TERRITORIO E AMBIENTE
+UFFICIO URBANISTICA
+Base Catastale aggiornata al 2015
+Scala:1:200.000
+Legenda
+Verde Esistente
+Delimitazione Altezze come da Art.2 Legge 7 agosto 2015 n.137
+Verde Privato
+Verde Attrezzato Giardini Pubblici
+Parchi a P.P.
+Zone A1-A2 : Centri Storici a P.P.
+Zone A3 : Case a Catalogo (Legge 18/09/1990 n.103)
+Zone B : Aree Residenziali ad Intervento Diretto
+Zone BE : Aree Residenziali Sparse ad Intervento Diretto
+Zone C : Aree Residenziali di Completamento e Servizi a P.P.
+Zone D : Aree Produttive ad Intervento Diretto
+Zone D1 : Aree Produttive a P.P.
+Zone D2 : Aree Produttive di Riserva
+Zone R1 : Aree di Ristrutturazione Edilizia ed Urbanistica a P.P.
+Perimetro di Intervento a Progetto Unitario con i Territori Confinanti
+Zone per Servizi a P.P.
+Zone a Vincolo Particolare
+Zona a Deposito di materiale all'aperto
+Zona a Progetto Speciale di Sviluppo
+scala 1:5.000 scala 1:5.000
+Zona per lo Sviluppo Tecnologico a P.P. per la realizzazione di un
+Parco Scientifico Tecnologico
+Allegato "A"
+Località: CIARULLA
+124
+2
+3
+2
+4
+4
+3
+2
+2
+(sp
+(tc
+)p
+)p
+)p
+)tc
+)zs
+)sp
+8
+9
+7
+30
+31
+34
+13
+12
+45
+39
+40
+35
+44
+41
+11
+10
+26
+28
+27
+46
+67
+93
+98
+42
+67
+66
+65
+59
+63
+52
+50
+78
+75
+74
+89
+90
+94
+95
+58
+57
+54
+55
+66
+61
+56
+86
+87
+84
+38
+63
+37
+62
+722
+419
+658
+773
+772
+534
+540
+697
+696
+702
+693
+701
+675
+700
+787
+695
+561
+136
+199
+607
+449
+442
+441
+491
+587 440
+450
+486
+485
+474
+559
+210
+538
+216 198
+174
+657
+647
+648
+618
+547
+689
+137
+608
+152
+154
+172
+134
+152
+132
+549
+564
+412 380
+420
+281
+253
+413
+529
+501 417
+153
+151
+114
+115
+122
+138
+123
+770
+774
+681
+680
+682
+683
+752
+751
+750 684
+694
+153
+176
+173
+640
+175
+155
+560
+561
+500 573
+690
+563
+462
+439
+627 622
+704
+706
+711
+117
+315
+317
+101
+356
+499
+451
+438
+477
+128
+121
+120
+119
+175
+698
+700
+136
+138
+184
+174
+173
+137
+179
+520
+171
+170
+125
+133
+169 163
+168
+165
+166
+230 231
+116
+114
+641
+304
+172
+169
+313
+291
+164
+253
+177
+160
+132
+100
+320
+321
+129
+116
+117
+366
+365
+255
+132
+131
+129
+135
+134
+172
+127
+130
+213
+127
+124
+126
+181
+180
+274
+157
+281
+200
+292
+293
+124
+126
+123
+122
+279
+216
+651
+319
+317
+131
+130
+156
+135
+112
+133
+677
+203
+649
+609
+539 469
+436
+379
+699
+525
+322
+201
+225
+224
+139
+278
+245
+405 249
+251
+619
+625
+184
+305
+171
+178
+182
+180 264
+784
+200
+303
+717
+226
+290
+170
+167 488 178
+412
+411
+544
+617
+246
+385
+370
+307
+586
+585
+757
+775
+626
+545
+681
+680
+671
+667
+685
+668
+670
+318
+487
+669
+183
+175
+176
+174
+179
+Gaviano
+di
+Re
+di
+di
+di
+Re
+di
+Ca'
+Via
+Via
+del
+Atto
+Prato
+Valli
+Valli Prato
+Monte
+delle
+Strada
+Strada
+Strada
+Ge nghe
+Strada
+Strada
+Ge nghe
+Strada
+Strada
+Amadore
+Cerreto
+vicin ale
+Monte Cerret o
+Via Rovere Lung a
+Piazzale il Castagn eto
+Piazzale Ca va della Fon te
+Via Bia gio di Sa ntolin o
+Via Biagio d i Santo lino
+Via Biagio d i Santo lino
+Via Biagio d i Santo lino
+Via Biag io di San tolino
+C
+3
+3
+27
+a
+R1
+AR
+)a
+)p
+29
+76
+83
+185
+524
+331
+650
+264
+631
+716
+177
+Ca' Amadore
+delle
+Strada
+Variante P.R.G.
+Proposta di variante PRG
+124
+2
+3
+2
+4
+4
+3
+2
+2
+(p
+(sp
+(tc
+)p
+)p
+)tc
+)zs
+)sp
+8
+9
+7
+30
+31
+34
+13
+12
+45
+39
+40
+35
+44
+41
+11
+10
+26
+28
+27
+46
+67
+93
+98
+42
+67
+66
+65
+59
+63
+52
+50
+78
+75
+74
+89
+90
+94
+95
+58
+57
+54
+55
+66
+61
+56
+86
+87
+84
+38
+63
+37
+62
+722
+419
+658
+773
+772
+534
+540
+697
+696
+702
+693
+701
+675
+700
+787
+695
+561
+136
+199
+607
+449
+442
+441
+491
+587 440
+450
+486
+485
+474
+559
+210
+538
+216 198
+174
+657
+647
+648
+618
+547
+689
+137
+608
+152
+154
+172
+134
+152
+132
+549
+564
+412 380
+420
+281
+253
+413
+529
+501 417
+153
+151
+114
+115
+122
+138
+123
+770
+774
+681
+680
+682
+683
+752
+751
+750 684
+694
+153
+176
+173
+640
+175
+155
+560
+561
+500 573
+690
+563
+462
+439
+627 622
+704
+706
+711
+117
+315
+317
+101
+356
+499
+451
+438
+477
+128
+121
+120
+119
+175
+698
+700
+136
+138
+184
+174
+173
+137
+179
+520
+171
+170
+125
+133
+169 163
+168
+165
+166
+230 231
+116
+114
+641
+304
+172
+169
+313
+291
+164
+253
+177
+160
+132
+100
+320
+321
+129
+116
+117
+366
+365
+255
+132
+131
+129
+135
+134
+172
+127
+130
+213
+127
+124
+126
+181
+180
+274
+157
+281
+200
+292
+293
+124
+126
+123
+122
+279
+216
+651
+319
+317
+131
+130
+156
+135
+112
+133
+677
+203
+649
+609
+539 469
+436
+379
+699
+525
+322
+201
+225
+224
+139
+278
+245
+405 249
+251
+619
+625
+184
+305
+171
+178
+182
+180 264
+784
+200
+303
+717
+226
+290
+170
+167 488 178
+412
+411
+544
+617
+246
+385
+370
+307
+586
+585
+757
+775
+626
+545
+681
+680
+671
+667
+685
+668
+670
+318
+487
+669
+183
+175
+176
+174
+179
+Gaviano
+di
+Re
+di
+di
+di
+Re
+di
+Ca'
+Via
+Via
+del
+Atto
+Prato
+Valli
+Valli Prato
+Monte
+delle
+Strada
+Strada
+Strada
+Ge nghe
+Strada
+Strada
+Ge nghe
+Strada
+Strada
+Amadore
+Cerreto
+vicin ale
+Monte Cerret o
+Via Rovere Lung a
+Piazzale il Castagn eto
+Piazzale Ca va della Fon te
+Via Bia gio di Sa ntolin o
+Via Biagio d i Santo lino
+Via Biagio d i Santo lino
+Via Biagio d i Santo lino
+Via Biag io di San tolino
+C
+3
+3
+27
+a
+R1
+AR
+)a
+)p
+29
+76
+83
+185
+524
+331
+650
+264
+631
+716
+177
+Ca' Amadore
+delle
+Strada
+Situazione attuale di PRG Base Catastale aggiornata al 2015
+Repubblica di San Marino
+DIPARTIMENTO TERRITORIO E AMBIENTE
+UFFICIO URBANISTICA
+Base Catastale aggiornata al 2015
+Scala:1:200.000
+Legenda
+Verde Esistente
+Delimitazione Altezze come da Art.2 Legge 7 agosto 2015 n.137
+Verde Privato
+Verde Attrezzato Giardini Pubblici
+Parchi a P.P.
+Zone A1-A2 : Centri Storici a P.P.
+Zone A3 : Case a Catalogo (Legge 18/09/1990 n.103)
+Zone B : Aree Residenziali ad Intervento Diretto
+Zone BE : Aree Residenziali Sparse ad Intervento Diretto
+Zone C : Aree Residenziali di Completamento e Servizi a P.P.
+Zone D : Aree Produttive ad Intervento Diretto
+Zone D1 : Aree Produttive a P.P.
+Zone D2 : Aree Produttive di Riserva
+Zone R1 : Aree di Ristrutturazione Edilizia ed Urbanistica a P.P.
+Perimetro di Intervento a Progetto Unitario con i Territori Confinanti
+Zone per Servizi a P.P.
+Zone a Vincolo Particolare
+Zona a Deposito di materiale all'aperto
+Zona a Progetto Speciale di Sviluppo
+scala 1:5.000 scala 1:5.000
+Zona per lo Sviluppo Tecnologico a P.P. per la realizzazione di un
+Parco Scientifico Tecnologico
+Allegato "B"
+Località: CA' AMADORE
+113
+1
+1
+3
+1 3
+2
+2
+2
+2
+3
+4
+2
+2
+1
+2
+1
+2
+2
+(cu
+(cp
+( (is cp
+9
+74
+88
+51
+15
+47
+29
+22
+25
+23
+69
+30
+28 26
+27
+21
+55
+20
+12
+11
+19
+60
+64
+54
+58
+70
+65
+66
+40
+53
+90
+67
+81
+59
+88
+90
+67
+62
+73
+77
+76
+79
+83
+67
+24
+90
+99
+88
+89
+16 18
+14
+13
+53
+52
+50
+45
+46
+44
+81
+82
+48
+91
+83
+80
+84 87
+10 55
+54
+58
+56
+57
+53
+52
+68
+89
+96
+97
+93
+95
+86
+674
+677
+675
+672
+676
+678
+673
+795
+797
+798
+799
+651
+646 652
+650
+791
+790 789
+774
+765
+766
+767
+153
+775
+534
+772
+721
+770
+769
+336
+300
+556
+554
+708
+560
+723
+547 448
+430
+678
+171
+659
+658
+651
+664
+652
+572 571
+581
+617
+618
+616
+390
+170
+424
+421
+389
+391
+555
+405
+566
+695
+647 446
+239
+236
+606
+410
+364
+357
+358
+331
+315
+316
+154 243 244
+662
+157 161
+579
+152 153
+570
+407
+205
+563
+406
+468
+467
+513
+515
+404
+514
+512
+511
+620
+631
+626
+352
+359
+355
+363
+173
+557
+207
+121
+120 119
+169
+172
+170
+118
+248
+232
+660
+168
+322
+246
+648
+245 244
+166
+117
+167
+621
+101
+103 165
+161
+639
+231
+638
+645
+642
+636
+644
+643
+234 637
+436
+230
+356
+564
+562
+555
+325
+163
+395
+160
+881
+111
+112
+301
+302
+561
+560
+552
+551
+703
+549
+759
+561
+713
+674
+670
+323 599
+373 6
+598 40
+635
+412 243 241
+288
+240
+599
+453
+533 535
+226
+721
+451
+394
+628
+586
+629
+348
+618
+497
+455
+473
+492
+224
+154
+278
+148
+219
+279
+429
+220
+216
+223
+589
+584
+582
+580
+576
+574
+157
+457
+650
+673
+672
+671
+247
+649
+693
+578
+675
+221
+317
+627
+835
+753
+142
+165
+162
+258
+418
+563
+554
+556
+565
+289
+298 293
+143
+301
+300
+299
+291
+224
+230
+558
+307
+302
+184
+564 559 562
+148
+189
+190
+354 409
+594
+303
+222
+781
+337
+149
+427
+168 419
+423
+169
+456
+158
+159
+160
+420
+619 615
+737
+445
+403
+405
+591
+444
+585
+269
+619
+449
+451
+275
+270
+250
+504
+481
+484
+459
+456
+453
+450
+458
+457
+454
+488
+491
+455
+452
+490
+487
+167
+557
+207 208
+166
+146
+151
+155
+140
+139
+559
+558
+539
+565 566
+335
+677
+253
+382
+529
+282
+159
+158
+667
+532
+225
+527
+252
+553
+1586
+1387
+1386
+1284
+1257
+1373
+1385
+1372
+1371
+1282
+1281
+1291 1289
+1288
+1050
+1283
+1425
+1295
+1293
+1296
+1285
+1052
+1132
+1133
+1103
+1105
+1104
+85
+57
+75
+94
+187
+793
+792
+655
+784
+781
+780
+474
+768
+771
+548
+447
+681
+679
+6
+662 61
+654
+653
+657
+588
+620
+609
+422
+604
+553
+592
+235
+416
+415
+362
+544
+414 417
+407
+593
+656
+655
+707
+502
+597
+504
+705
+709 702 710
+306
+720 366
+493
+340
+598 602
+573
+583
+530
+537
+536
+587
+575
+577
+603
+494
+297
+294
+295
+252
+290
+280 287
+286
+305
+281 282
+283
+288
+219
+271
+277
+251
+614
+764
+613
+742 741
+608
+607
+739
+738
+590
+476
+475
+393
+145
+567
+460 461
+100
+545
+604
+669
+668
+538
+1253 1252
+1405
+1287
+1404
+1245
+Seggiano
+di
+di
+la
+di
+la
+San
+San
+dei
+Nona
+Bugari
+Strada
+Strada
+Strada
+Strada
+Bugari
+Strada
+Strada
+Strada
+Strada
+Strada
+Strada
+Strada
+Miche le
+Miche le
+Lorioli
+Aulo ce to
+Ciarulla
+Ciarulla
+Filb erzia
+Gu ald aria Gu ald aria
+Casamp ino
+Turrit ella
+Filiberzia
+San Michele
+Via Aurilia
+strada Cape llini
+Strada Dorsan o
+strada Scu do M ozzo
+2
+2
+C
+1
+3
+)zs
+)sp
+66
+56
+80
+92
+671
+649
+647
+654
+648
+743
+680
+425
+347
+150
+138
+641
+694
+550
+567
+452
+428 752
+267
+485
+489
+600
+1290 1292
+1134
+653
+773
+426
+663
+411
+696
+499
+601
+284
+292
+304
+221
+268
+Ca' Borgo
+San Michele
+Borrana
+Variante P.R.G.
+Proposta di variante PRG
+113
+1
+3
+1 3
+2
+2
+2
+2
+3
+4
+2
+2
+1
+2
+1
+2
+2
+(cu
+(cp
+( (is cp
+9
+74
+88
+51
+15
+47
+29
+22
+25
+23
+69
+30
+28 26
+27
+21
+55
+20
+12
+11
+19
+60
+64
+54
+58
+70
+65
+66
+40
+53
+90
+67
+81
+59
+88
+90
+67
+62
+73
+77
+76
+79
+83
+67
+24
+90
+99
+88
+89
+16 18
+14
+13
+53
+52
+50
+45
+46
+44
+81
+82
+48
+91
+83
+80
+84 87
+10 55
+54
+58
+56
+57
+53
+52
+68
+89
+96
+97
+93
+95
+86
+674
+677
+675
+672
+676
+678
+673
+795
+797
+798
+799
+651
+646 652
+650
+791
+790 789
+774
+765
+766
+767
+153
+775
+534
+772
+721
+770
+769
+336
+300
+556
+554
+708
+560
+723
+547 448
+430
+678
+171
+659
+658
+651
+664
+652
+572 571
+581
+617
+618
+616
+390
+170
+424
+421
+389
+391
+555
+405
+566
+695
+647 446
+239
+236
+606
+410
+364
+357
+358
+331
+315
+316
+154 243 244
+662
+157 161
+579
+152 153
+570
+407
+205
+563
+406
+468
+467
+513
+515
+404
+514
+512
+511
+620
+631
+626
+352
+359
+355
+363
+173
+557
+207
+121
+120 119
+169
+172
+170
+118
+248
+232
+660
+168
+322
+246
+648
+245 244
+166
+117
+167
+621
+101
+103 165
+161
+639
+231
+638
+645
+642
+636
+644
+643
+234 637
+436
+230
+356
+564
+562
+555
+325
+163
+395
+160
+881
+111
+112
+301
+302
+561
+560
+552
+551
+703
+549
+759
+561
+713
+674
+670
+323 599
+373 6
+598 40
+635
+412 243 241
+288
+240
+599
+453
+533 535
+226
+721
+451
+394
+628
+586
+629
+348
+618
+497
+455
+473
+492
+224
+154
+278
+148
+219
+279
+429
+220
+216
+223
+589
+584
+582
+580
+576
+574
+157
+457
+650
+673
+672
+671
+247
+649
+693
+578
+675
+221
+317
+627
+835
+753
+142
+165
+162
+258
+418
+563
+554
+556
+565
+289
+298 293
+143
+301
+300
+299
+291
+224
+230
+558
+307
+302
+184
+564 559 562
+148
+189
+190
+354 409
+594
+303
+222
+781
+337
+149
+427
+168 419
+423
+169
+456
+158
+159
+160
+420
+619 615
+737
+445
+403
+405
+591
+444
+585
+269
+619
+449
+451
+275
+270
+250
+504
+481
+484
+459
+456
+453
+450
+458
+457
+454
+488
+491
+455
+452
+490
+487
+167
+557
+207 208
+166
+146
+151
+155
+140
+139
+559
+558
+539
+565 566
+335
+677
+253
+382
+529
+282
+159
+158
+667
+532
+225
+527
+252
+553
+1586
+1387
+1386
+1284
+1257
+1373
+1385
+1372
+1371
+1282
+1281
+1291 1289
+1288
+1050
+1283
+1425
+1295
+1293
+1296
+1285
+1052
+1132
+1133
+1103
+1105
+1104
+85
+57
+75
+94
+187
+793
+792
+655
+784
+781
+780
+474
+768
+771
+548
+447
+681
+679
+6
+662 61
+654
+653
+657
+588
+620
+609
+422
+604
+553
+592
+235
+416
+415
+362
+544
+414 417
+407
+593
+656
+655
+707
+502
+597
+504
+705
+709 702 710
+306
+720 366
+493
+340
+598 602
+573
+583
+530
+537
+536
+587
+575
+577
+603
+494
+297
+294
+295
+252
+290
+280 287
+286
+305
+281 282
+283
+288
+219
+271
+277
+251
+614
+764
+613
+742 741
+608
+607
+739
+738
+590
+476
+475
+393
+145
+567
+460 461
+100
+545
+604
+669
+668
+538
+1253 1252
+1405
+1287
+1404
+1245
+Seggiano
+di
+di
+la
+di
+la
+San
+San
+dei
+Nona
+Bugari
+Strada
+Strada
+Strada
+Strada
+Bugari
+Strada
+Strada
+Strada
+Strada
+Strada
+Strada
+Strada
+Miche le
+Miche le
+Lorioli
+Aulo ce to
+Ciarulla
+Ciarulla
+Filb erzia
+Gu ald aria Gu ald aria
+Casamp ino
+Turrit ella
+Filiberzia
+San Michele
+Via Aurilia
+strada Cape llini
+Strada Dorsan o
+strada Scu do M ozzo
+2
+2
+C
+1
+3
+)zs
+)sp
+66
+56
+80
+92
+671
+649
+647
+654
+648
+743
+680
+425
+347
+150
+138
+641
+694
+550
+567
+452
+428 752
+267
+485
+489
+600
+1290 1292
+1134
+653
+773
+426
+663
+411
+696
+499
+601
+284
+292
+304
+221
+268
+Ca' Borgo
+San Michele
+Borrana
+Situazione attuale di PRG Base Catastale aggiornata al 2015
+Repubblica di San Marino
+DIPARTIMENTO TERRITORIO E AMBIENTE
+UFFICIO URBANISTICA
+Base Catastale aggiornata al 2015
+Scala:1:200.000
+Legenda
+Verde Esistente
+Delimitazione Altezze come da Art.2 Legge 7 agosto 2015 n.137
+Verde Privato
+Verde Attrezzato Giardini Pubblici
+Parchi a P.P.
+Zone A1-A2 : Centri Storici a P.P.
+Zone A3 : Case a Catalogo (Legge 18/09/1990 n.103)
+Zone B : Aree Residenziali ad Intervento Diretto
+Zone BE : Aree Residenziali Sparse ad Intervento Diretto
+Zone C : Aree Residenziali di Completamento e Servizi a P.P.
+Zone D : Aree Produttive ad Intervento Diretto
+Zone D1 : Aree Produttive a P.P.
+Zone D2 : Aree Produttive di Riserva
+Zone R1 : Aree di Ristrutturazione Edilizia ed Urbanistica a P.P.
+Perimetro di Intervento a Progetto Unitario con i Territori Confinanti
+Zone per Servizi a P.P.
+Zone a Vincolo Particolare
+Zona a Deposito di materiale all'aperto
+Zona a Progetto Speciale di Sviluppo
+Allegato "C"
+Località: SAN MICHELE
+scala 1:5.000 scala 1:5.000
+Zona per lo Sviluppo Tecnologico a P.P. per la realizzazione di un
+Parco Scientifico Tecnologico
+134
+134
+3
+2
+2
+2 2
+3
+3
+3 3
+4
+1
+3 4
+2
+2
+2
+1
+(p
+(tc
+(se
+(sm
+6
+5
+7 8
+9
+32
+95
+58
+93
+96
+94
+91 92
+89
+87
+35
+29
+13
+28 27
+48
+47
+46
+57
+55
+81
+49 50
+53
+52
+54
+37
+56
+99
+31
+90
+62
+84
+83
+34
+58
+85
+37
+15
+38
+60
+59
+42
+34
+79
+80
+78
+14
+12
+30
+11
+10
+60 36
+56
+33
+59
+63
+38
+35
+86
+677
+676
+675
+504
+498
+575
+243
+531
+204
+405 402
+403
+120
+139
+137
+118
+134 132
+136
+135
+169
+323
+170
+341
+327
+101
+100
+288
+121
+348
+603
+480
+484
+486
+141
+140
+656
+133
+132
+131
+144
+142 647
+613
+633
+174
+526
+126
+591
+120
+123
+642
+641
+119
+557
+562
+561
+560
+473
+214
+387
+390
+168
+439
+309
+469
+471
+470
+472
+482
+466
+468
+483
+481
+485
+459
+458
+457
+462
+464
+463
+465
+467
+460
+461
+602 428
+303
+310
+176
+399 194
+397
+330
+411
+300
+102
+164
+170
+385
+427
+527
+128
+146
+160
+161
+165
+130
+175
+637
+636
+121
+406
+403
+314
+149
+150
+151
+245 244
+670
+669
+668
+492
+491
+660
+401
+440
+119
+120
+206
+324
+167
+166
+658
+590
+342
+315
+151
+213
+249
+638
+618
+524
+529
+525
+122
+358
+531
+445
+627
+623
+136
+137
+336
+387
+260
+255 256
+152
+408
+624
+335
+124
+408
+325
+510
+403
+311
+398
+283
+313
+282
+507
+324
+345
+217
+196
+307
+326
+139
+134
+409
+475
+410
+476
+329
+142
+198
+199
+200
+234
+203
+201
+172
+153 405
+328
+404
+205 407
+388
+232
+231
+197
+190
+216
+299
+192
+259
+185
+189
+172
+187 173 186
+175
+174
+170
+377
+338
+248 339
+246
+202
+246
+596
+195
+193
+304
+569 179
+177
+568
+178 420
+645
+383
+371
+440
+570
+573
+578
+354
+412
+372
+244
+207
+171
+170
+177
+178
+416
+180
+181 182
+412 176
+487
+152
+159
+164
+179
+177
+593
+173
+186
+185
+184
+329
+149
+208
+394
+175
+222
+235
+209
+404
+243
+180
+314
+444 451
+614
+171
+172
+418
+171 166
+165
+118 375
+115
+113
+114
+163
+162
+116
+160
+495
+538
+493
+539 494
+646
+643
+380
+193
+169
+167
+168
+184 161
+192
+191
+595
+215
+182
+179
+176
+181 178
+177
+245
+579 396 343 576 351
+359
+385
+640
+388
+412
+401
+390
+389
+479
+474
+443
+340
+446 275 442 406
+434
+407
+404
+594
+331
+415
+129
+294
+103
+285
+61
+443
+119
+171
+634
+378
+581
+281
+442
+524
+435
+432
+457
+659
+382
+580
+622
+418 460
+419
+470
+471
+25
+256 4 255
+253
+252
+635
+587
+536
+535
+530
+528
+532
+534
+533
+509
+505 502
+416 469
+138
+436
+474 288
+294
+292
+508
+176
+477
+453
+306
+472
+477
+434
+480
+384
+298
+293
+297
+296
+295
+294
+454
+435 433
+488
+471
+284
+303
+287
+285
+301
+299
+298
+302
+300 503
+297
+355
+247
+340
+599
+525
+411
+469
+413
+413
+420
+148
+327
+145
+450
+419
+404
+612 433
+416
+Caldese
+Scalbati
+Via Piana
+Via
+del
+del
+dei
+Pier
+vic.
+della
+Passo della
+Maria
+Paolo
+della
+della
+della
+Murcia
+Strada
+Strada
+Alveda
+Strada
+Strada
+Dritta
+Strada
+Strada
+Strada
+Strada
+Strada
+Murcia
+Strada
+Strada
+Strada
+Strada
+Filippi
+Giude ra
+Caldese
+Caldese
+Saudelli
+Lucarino
+Ammastri
+Scalba ti
+Scalba ti
+Bandirola
+To rrigino
+Bandirola
+Vacellona
+Strada Murcia
+Via Salice
+Strada Saud elli
+Strada della Giu dera
+Via Salice
+Via del Progresso
+Via del Progresso
+25
+135
+2
+2
+C
+C
+C
+1
+A2
+510
+150
+661
+159
+360
+444
+305
+447
+571
+148
+382
+441
+572
+183
+146
+639
+585
+344
+437
+478
+473
+415
+475
+479
+476
+446
+305 410
+481
+486
+296
+Bandirola
+Via Dritta
+Via
+Via
+Piazza
+Via Arnio la
+V.Ghiandilauro Variante P.R.G.
+Proposta di variante PRG
+134
+134
+3
+2
+2
+2 2
+3
+3
+3 3
+4
+1
+3 4
+2
+2
+2
+1
+(tc
+(se
+(sm
+6
+5
+7 8
+9
+32
+95
+58
+93
+96
+94
+91 92
+89
+87
+35
+29
+13
+28 27
+48
+47
+46
+57
+55
+81
+49 50
+53
+52
+54
+37
+56
+99
+31
+90
+62
+84
+83
+34
+58
+85
+37
+15
+38
+60
+59
+42
+34
+79
+80
+78
+14
+12
+30
+11
+10
+60 36
+56
+33
+59
+63
+38
+35
+86
+677
+676
+675
+504
+498
+575
+243
+531
+204
+405 402
+403
+120
+139
+137
+118
+134 132
+136
+135
+169
+323
+170
+341
+327
+101
+100
+288
+121
+348
+603
+480
+484
+486
+141
+140
+656
+133
+132
+131
+144
+142 647
+613
+633
+174
+526
+126
+591
+120
+123
+642
+641
+119
+557
+562
+561
+560
+473
+214
+387
+390
+168
+439
+309
+469
+471
+470
+472
+482
+466
+468
+483
+481
+485
+459
+458
+457
+462
+464
+463
+465
+467
+460
+461
+602 428
+303
+310
+176
+399 194
+397
+330
+411
+300
+102
+164
+170
+385
+427
+527
+128
+146
+160
+161
+165
+130
+175
+637
+636
+121
+406
+403
+314
+149
+150
+151
+245 244
+670
+669
+668
+492
+491
+660
+401
+440
+119
+120
+206
+324
+167
+166
+658
+590
+342
+315
+151
+213
+249
+638
+618
+524
+529
+525
+122
+358
+531
+445
+627
+623
+136
+137
+336
+387
+260
+255 256
+152
+408
+624
+335
+124
+408
+325
+510
+403
+311
+398
+283
+313
+282
+507
+324
+345
+217
+196
+307
+326
+139
+134
+409
+475
+410
+476
+329
+142
+198
+199
+200
+234
+203
+201
+172
+153 405
+328
+404
+205 407
+388
+232
+231
+197
+190
+216
+299
+192
+259
+185
+189
+172
+187 173 186
+175
+174
+170
+377
+338
+248 339
+246
+202
+246
+596
+195
+193
+304
+569 179
+177
+568
+178 420
+645
+383
+371
+440
+570
+573
+578
+354
+412
+372
+244
+207
+171
+170
+177
+178
+416
+180
+181 182
+412 176
+487
+152
+159
+164
+179
+177
+593
+173
+186
+185
+184
+329
+149
+208
+394
+175
+222
+235
+209
+404
+243
+180
+314
+444 451
+614
+171
+172
+418
+171 166
+165
+118 375
+115
+113
+114
+163
+162
+116
+160
+495
+538
+493
+539 494
+646
+643
+380
+193
+169
+167
+168
+184 161
+192
+191
+595
+215
+182
+179
+176
+181 178
+177
+245
+579 396 343 576 351
+359
+385
+640
+388
+412
+401
+390
+389
+479
+474
+443
+340
+446 275 442 406
+434
+407
+404
+594
+331
+415
+129
+294
+103
+285
+61
+443
+119
+171
+634
+378
+581
+281
+442
+524
+435
+432
+457
+659
+382
+580
+622
+418 460
+419
+470
+471
+25
+256 4 255
+253
+252
+635
+587
+536
+535
+530
+528
+532
+534
+533
+509
+505 502
+416 469
+138
+436
+474 288
+294
+292
+508
+176
+477
+453
+306
+472
+477
+434
+480
+384
+298
+293
+297
+296
+295
+294
+454
+435 433
+488
+471
+284
+303
+287
+285
+301
+299
+298
+302
+300 503
+297
+355
+247
+340
+599
+525
+411
+469
+413
+413
+420
+148
+327
+145
+450
+419
+404
+612 433
+416
+Caldese
+Scalbati
+Via Piana
+Via
+del
+del
+dei
+Pier
+vic.
+della
+Passo della
+Maria
+Paolo
+della
+della
+della
+Murcia
+Strada
+Strada
+Alveda
+Strada
+Strada
+Dritta
+Strada
+Strada
+Strada
+Strada
+Strada
+Murcia
+Strada
+Strada
+Strada
+Strada
+Filippi
+Giude ra
+Caldese
+Caldese
+Saudelli
+Lucarino
+Ammastri
+Scalba ti
+Scalba ti
+Bandirola
+To rrigino
+Bandirola
+Vacellona
+Strada Murcia
+Via Salice
+Strada Saud elli
+Strada della Giu dera
+Via Salice
+Via del Progresso
+Via del Progresso
+25
+135
+2
+2
+C
+C
+C
+1
+A2
+30 R2
+510
+150
+661
+159
+360
+444
+305
+447
+571
+148
+382
+441
+572
+183
+146
+639
+585
+344
+437
+478
+473
+415
+475
+479
+476
+446
+305 410
+481
+486
+296
+Bandirola
+Via Dritta
+Via
+Via
+Piazza
+Via Arnio la
+V.Ghiandilauro
+Situazione attuale di PRG Base Catastale aggiornata al 2015
+Repubblica di San Marino
+DIPARTIMENTO TERRITORIO E AMBIENTE
+UFFICIO URBANISTICA
+Base Catastale aggiornata al 2015
+Scala:1:200.000
+Legenda
+Verde Esistente
+Delimitazione Altezze come da Art.2 Legge 7 agosto 2015 n.137
+Verde Privato
+Verde Attrezzato Giardini Pubblici
+Parchi a P.P.
+Zone A1-A2 : Centri Storici a P.P.
+Zone A3 : Case a Catalogo (Legge 18/09/1990 n.103)
+Zone B : Aree Residenziali ad Intervento Diretto
+Zone BE : Aree Residenziali Sparse ad Intervento Diretto
+Zone C : Aree Residenziali di Completamento e Servizi a P.P.
+Zone D : Aree Produttive ad Intervento Diretto
+Zone D1 : Aree Produttive a P.P.
+Zone D2 : Aree Produttive di Riserva
+Zone R1 : Aree di Ristrutturazione Edilizia ed Urbanistica a P.P.
+Perimetro di Intervento a Progetto Unitario con i Territori Confinanti
+Zone per Servizi a P.P.
+Zone a Vincolo Particolare
+Zona a Deposito di materiale all'aperto
+Zona a Progetto Speciale di Sviluppo
+Località: VILLA FILIPPI
+Allegato "D"
+scala 1:5.000 scala 1:5.000
+Zona per lo Sviluppo Tecnologico a P.P. per la realizzazione di un
+Parco Scientifico Tecnologico
+Allegato E alla Legge 30 maggio 2016 n.69
+ALLEGATO "E"
+ZONA R2 30
+LOCALITA': Montegiardino
+PROGRAMMA: Trasformazione dell'area adiacente alla Zona A3 afferente a Villa Filippi
+FUNZIONI AMMESSE: Gruppo c) 1-6-13-9 (solo sale riunioni, sale conferenze e simili).
+PRESCRIZIONI PARTICOLARI: UT=2500 mq/ha
+ Il Piano Particolareggiato dovrà essere approvato contestualmente a
+quello volto a disciplinare l'adiacente edificato in Zona A3 (art. 214
+della Legge 19 luglio 1995, n. 87 e successive integrazioni e/o
+modifiche) e prevedere garanzia fidejussoria in favore dell'Ecc.ma
+Camera della Repubblica di San Marino che assicuri la corretta e
+puntuale realizzazione degli interventi edilizi autorizzati.
+ Progetto edilizio unitario con l'adiacente edificato in Zona A3 (art. 214
+della Legge 19 luglio 1995, n. 87 e successive integrazioni e/o
+modifiche).
+ Parere della Commissione per la Conservazione dei Monumenti e degli
+oggetti di antichità ed arte e del Comitato Tecnico Scientifico.
