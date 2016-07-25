@@ -1,0 +1,15 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 25 luglio 2016 n.85
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 35 della Legge 3 aprile 2014 n. 48;
+Vista la deliberazione del Congresso di Stato n.21 adottata nella seduta 19 luglio 2016;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MODIFICHE AL DECRETO DELEGATO 24 LUGLIO 2014 N.120
+– IV CONTO ENERGIA
+
