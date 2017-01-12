@@ -1,0 +1,48 @@
+REPUBBLICA DI SAN MARINO
+DECRETO - LEGGE 12 gennaio 2017 n.5
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visti i presupposti di necessità ed urgenza di cui all’articolo 2, comma 2, punto b) della Legge
+Costituzionale 15 dicembre 2005 n.183 e all’articolo 12 della Legge Qualificata 15 dicembre 2005
+n.184 e più precisamente:
+-
+la necessità di prorogare il termine relativo alla stipula degli atti notarili di trasferimento
+previsto all’articolo 8, comma 4, del Decreto Delegato 5 giugno 2015 n.84, al fine di
+consentire il perfezionamento delle pratiche in corso ed evitarne la conseguente decadenza
+nonché per consentire la rettifica della deliberazione del Consiglio Grande e Generale
+laddove si siano riscontrati, all’atto delle procedure finalizzate al frazionamento catastale,
+differenze in termini di superficie di alcune porzioni di terreno oggetto di vendita;
+-
+l’urgenza di apportare immediatamente tali modifiche in considerazione della prossima
+scadenza del termine per la stipula degli atti notarili di trasferimento previsto all’articolo 8,
+comma 4, del Decreto Delegato 5 giugno 2015 n.83;
+Vista la deliberazione del Congresso di Stato n.13 adottata nella seduta del 9 gennaio 2017;
+Visto l’articolo 5, comma 2, della Legge Costituzionale n.185/2005 e gli articoli 9 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto-legge:
+
+PROROGA DEL TERMINE DI CUI ALL’ARTICOLO 8, COMMA 4, DEL
+DECRETO DELEGATO 5 GIUGNO 2015 N.84 “PROCEDURE PER LA VENDITA
+DI ESIGUE PORZIONI O RELITTI DI TERRENO DI PROPRIETÀ
+DELL’ECC.MA CAMERA”
+
+Articolo Unico
+
+1.
+Il termine di 6 (sei) mesi dalla data della delibera del Consiglio Grande e Generale previsto,
+per la stipula dell’atto notarile di trasferimento, all’articolo 8, comma 4 del Decreto Delegato 5
+giugno 2015 n.84, è prorogato di ulteriori 6 (sei) mesi.
+2.
+La stipula degli atti di trasferimento di cui al superiore comma, pertanto, dovrà avvenire
+entro il 19 luglio 2017.
+
+Dato dalla Nostra Residenza, addì 12 gennaio 2017/1716 d.F.R.
+
+I CAPITANI REGGENTI
+Marino Riccardi – Fabio Berardi
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
