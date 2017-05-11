@@ -1,0 +1,54 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 11 maggio 2017 n.48
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 16, ultimo comma, della Legge 18 dicembre 2006 n.135;
+Visto l’articolo 13 della Legge 20 dicembre 2013 n.174;
+Vista la deliberazione del Congresso di Stato n.13 adottata nella seduta dell’8 maggio 2017;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+INTEGRAZIONE DECRETO DELEGATO 3 FEBBRAIO 2017 N. 18 “EMISSIONE
+DI CINQUE SERIE DI FRANCOBOLLI DENOMINATE: „EUROPA – CASTELLI‟
+– „30° ANNIVERSARIO DELLA NASCITA DI MARCO SIMONCELLI‟ – „100°
+ANNIVERSARIO DELLE APPARIZIONI DI FATIMA‟ – „GIOCHI DEI PICCOLI
+STATI D‟EUROPA SAN MARINO 2017‟ –„70° ANNIVERSARIO DELLA
+NASCITA DI DAVID BOWIE‟”
+
+Articolo Unico
+
+1.
+E’ autorizzata la ristampa e la messa in vendita di francobolli “Europa - Castelli”, le cui
+caratteristiche sono di seguito elencate:
+
+Europa – Castelli
+
+Valori:
+n.1 valore da € 0,95 in fogli da 12 francobolli
+Tiratura aggiuntiva:
+n.42.000 francobolli
+Stampa:
+offset a quattro colori, un Pantone, inchiostro invisibile giallo fluorescente a
+cura di Cartor Security Printing
+Dentellatura:
+13¼ x 13
+Formato francobolli:  30x40 mm
+Bozzettista:
+Antonio Giuffrida
+
+Il valore da euro 0,95 rappresenta la Seconda Torre, detta Cesta. A completare il valore “0,95”,
+“San Marino”, lo Stemma della Repubblica, la legenda “EUROPA Castelli”, il nome dell’autore del
+bozzetto e l’anno di emissione “2017”.
+
+Dato dalla Nostra Residenza, addì 11 maggio 2017/1716 d.F.R.
+
+I CAPITANI REGGENTI
+Mimma Zavoli – Vanessa D’Ambrosio
+
+p. IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Il Segretario di Stato
+Simone Celli
