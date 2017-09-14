@@ -1,0 +1,116 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 14 settembre 2017 n.106
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 16, ultimo comma, della Legge 18 dicembre 2006 n.135;
+Visto l’articolo 13 della Legge 20 dicembre 2013 n.174;
+Vista la deliberazione del Congresso di Stato n.10 adottata nella seduta dell’11 settembre 2017;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MODIFICHE AL DECRETO DELEGATO 20 LUGLIO 2017 N.86 - EMISSIONE
+DI CINQUE SERIE DI FRANCOBOLLI DENOMINATE: “NATALE” – “PRIMA
+REGGENZA INTERAMENTE FEMMINILE” - “LA PASSWORD SEI TU” - “10°
+ANNIVERSARIO DEL DIVIETO DI SPERIMENTAZIONE ANIMALE A SAN
+MARINO” - “GIORNATA MONDIALE DEL RIFUGIATO”
+
+Articolo Unico
+
+1.
+E’ autorizzata la ristampa e la messa in vendita di tre serie di francobolli denominate
+“Natale” - “10° anniversario del divieto di sperimentazione animale a San Marino” - “Giornata
+mondiale del rifugiato”, le cui caratteristiche sono di seguito elencate:
+
+Natale
+
+Valori:
+
+n.1 valore da € 0,95 in fogli da 12 francobolli
+Tiratura aggiuntiva:  4.992 serie
+Stampa:
+due Pantoni, lamina similoro, nero in sovrastampa, inchiostro invisibile
+giallo fluorescente a cura di Cartor Security Printing
+Dentellatura:
+13¼ x 13
+Formato francobolli: 30x40 mm
+Bozzettista:
+
+Cecilia Marzocchi
+
+Il valore da € 0,95 mostra alcune mani che, tendendo verso la stella in alto, formano ed accolgono
+con il loro gesto un albero di Natale e il monte Titano, verso il quale sale in alto a destra la funivia.
+
+A completare il valore “0,95”, “San Marino”, lo Stemma della Repubblica, la legenda “Natale”, il
+nome dell’autrice del bozzetto e l’anno di emissione “2017”.
+
+10° anniversario del divieto di sperimentazione animale a San Marino
+
+Valori:
+n.3 valori da € 0,95-1,20-2,00 in fogli da 12 francobolli con bandella a
+sinistra del foglio
+Tiratura aggiuntiva:  4.992 serie
+Stampa:
+offset a quattro colori, inchiostro invisibile giallo fluorescente a cura di
+Cartor Security Printing Dentellatura: 13¼ x 13
+Formato francobolli: 30x40 mm
+Bozzettista:
+
+Franco Matticchio
+
+Nel valore da € 0,95 è rappresentato un topolino, posto dietro ad un microscopio, simbolo della
+sperimentazione. A completare il valore “0,95”, “San Marino”, lo Stemma della Repubblica, la
+legenda “10° anniversario del divieto di sperimentazione animale a San Marino”, il nome
+dell’autore del bozzetto, l’anno di emissione “2017”.
+Il francobollo da € 1,20 raffigura una scimmia, situata dietro ad un microscopio. A completare il
+valore “1,20”, “San Marino”, lo Stemma della Repubblica, la legenda “10° anniversario del divieto
+di sperimentazione animale a San Marino”, il nome dell’autore del bozzetto, l’anno di emissione
+“2017”.
+Il valore da € 2,00 mostra un gatto, posizionato dietro ad un microscopio. A completare il valore
+“2,00”, “San Marino”, lo Stemma della Repubblica, la legenda “10° anniversario del divieto di
+sperimentazione animale a San Marino”, il nome dell’autore del bozzetto, l’anno di emissione
+“2017”.
+La bandella del valore da € 0,95 riproduce un letto con alcuni animali addormentati, mentre quella
+del francobollo da € 1,20 mostra animali in libertà.
+Sulla bandella del valore da € 2,00 è raffigurato un parco con alcuni animali seduti sulla panchina
+e un cane sull’altalena appesa ad un albero. Le tre bandelle riportano la legenda “10° anniversario
+del divieto di sperimentazione animale a San Marino”.
+
+Giornata mondiale del rifugiato
+
+Valori:
+
+trittico formato da n.3 valori da €2,00 cadauno
+Tiratura aggiuntiva:  15.000 trittici
+Fogli:
+
+da 4 trittici
+Stampa:
+4 colori offset, due Pantoni, inchiostro invisibile giallo fluorescente a cura di
+Cartor Security Printing Dentellatura: 13¼ x 13¼
+Formato francobolli: 35x35 mm
+Bozzettista:
+
+La Tigre
+
+Il primo valore da € 2,00 mostra un viso rosa sorridente. A completare il valore “2,00”, “San
+Marino”, lo Stemma della Repubblica, la legenda “Giornata mondiale del rifugiato”, il nome
+dell’autore del bozzetto e l’anno di emissione “2017”.
+Il secondo valore da € 2,00 mostra un volto di colore che sorride. A completare il valore “2,00”,
+“San Marino”, lo Stemma della Repubblica, la legenda “Giornata mondiale del rifugiato”, il nome
+dell’autore del bozzetto e l’anno di emissione “2017”.
+
+Sul terzo francobollo da € 2,00 è riportato una faccia dalla pelle chiara con la bocca sorridente. A
+completare il valore “2,00”, “San Marino”, lo Stemma della Repubblica, la legenda “Giornata
+mondiale del rifugiato”, il nome dell’autore del bozzetto e l’anno di emissione “2017”.
+
+Dato dalla Nostra Residenza, addì 14 settembre 2017/1717 d.F.R.
+
+I CAPITANI REGGENTI
+Mimma Zavoli – Vanessa D’Ambrosio
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
