@@ -1,0 +1,23 @@
+Art. 18
+(Controllo del cinghiale al di fuori del periodo di caccia e nelle Zone di divieto di caccia)
+
+1.
+Il controllo del cinghiale al di fuori del periodo di caccia ed anche nelle Zone di divieto di
+caccia è di competenza del Servizio Vigilanza Ecologica dell’UGRAA, che lo attua anche avvalendosi
+della collaborazione della FSdC tramite cacciatori abilitati ai sensi dell'articolo 8.
+2.
+Il controllo del cinghiale è predisposto sulla base di oggettive necessità gestionali
+segnalate. L’UGRAA, in accordo con il CNS, indica le aree, i tempi, (possibilmente nei periodi
+stabiliti per la caccia al cinghiale), le quantità e le forme e metodi d'intervento (selezione, girata o
+battuta-braccata) per l'attuazione del controllo, fermo restando il rispetto delle norme contenute
+nel presente decreto delegato.
+3.
+Durante l’anno solare è vietata la pasturazione e ogni forma o tecnica atta a favorire
+l’insediamento e l’incremento dei cinghiali nelle aree abilitate alla caccia al cinghiale e in tutte le
+altre aree del territorio, salvo interventi mirati nelle aree individuate per la caccia di selezione.
+
+4.
+Incorre nelle sanzioni previste dalle leggi vigenti e dal successivo articolo 22 chiunque, in
+possesso di cinghiali regolarmente detenuti in allevamenti registrati presso l’UOS Sanità
+Veterinaria e Igiene Alimentare del Dipartimento Prevenzione dell’ISS, li lasci liberi sul territorio.
+
