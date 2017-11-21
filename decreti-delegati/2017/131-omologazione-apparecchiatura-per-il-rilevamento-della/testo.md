@@ -1,0 +1,34 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 21 novembre 2017 n.131
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 68, comma 1, del Decreto Delegato 26 maggio 2008 n.81;
+Vista la deliberazione del Congresso di Stato n.9 adottata nella seduta del 14 novembre 2017;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+OMOLOGAZIONE APPARECCHIATURA
+PER IL RILEVAMENTO DELLA VELOCITÀ
+
+Articolo Unico
+
+1.
+Ai sensi dell’articolo 68, comma 1, del Decreto Delegato 26 maggio 2008 n. 81, con il
+presente decreto delegato è omologata la seguente apparecchiatura per il rilevamento della velocità
+già in dotazione al Corpo di Polizia Civile:
+
+- Autovelox 106 (CPU 106 matricola 951905 marca Sodi Scientifica e rilevatore di velocità per
+autovelox 106 matricola 951196 marca Sodi Scientifica);
+- Flash 106 (numero seriale 949893 marca Sodi Scientifica).
+
+Dato dalla Nostra Residenza, addì 21 novembre 2017/1717 d.F.R.
+
+I CAPITANI REGGENTI
+Matteo Fiorini – Enrico Carattoni
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
