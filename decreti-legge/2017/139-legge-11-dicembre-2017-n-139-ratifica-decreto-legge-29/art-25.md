@@ -1,0 +1,11 @@
+Art. 25
+
+1.
+Dopo l’articolo 16-decies della Legge 17 giugno 2008 n. 92 e successive modifiche introdotto
+con il precedente articolo è introdotto il seguente Titolo II ter:
+
+“TITOLO II TER
+PAESI CON CARENZE STRATEGICHE IN MATERIA DI PREVENZIONE E CONTRASTO DEL
+RICICLAGGIO E DEL FINANZIAMENTO DEL TERRORISMO E CHE PONGONO MINACCE
+SIGNIFICATIVE ALLA PACE E ALLA SICUREZZA INTERNAZIONALE”
+
