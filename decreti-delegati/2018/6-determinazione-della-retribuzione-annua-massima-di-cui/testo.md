@@ -1,0 +1,30 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 23 gennaio 2018 n.6
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 32, nono comma, della Legge 11 febbraio 1983 n.15 e successive modifiche;
+Vista la deliberazione del Congresso di Stato n.34 adottata nella seduta del 22 gennaio 2017;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+DETERMINAZIONE DELLA RETRIBUZIONE ANNUA MASSIMA DI CUI
+ALL’ARTICOLO 32, COMMA 6, DELLA LEGGE 11 FEBBRAIO 1983 N. 15 E
+SUCCESSIVE MODIFICHE
+
+Articolo Unico
+
+1.
+Per l’anno 2018 la retribuzione annua massima da prendere a base per il calcolo della
+pensione rimane invariata e pari ad euro 45.501,63 (quarantacinquemilacinquecentouno/63).
+
+Dato dalla Nostra Residenza, addì 23 gennaio 2018/1717 d.F.R.
+
+I CAPITANI REGGENTI
+Matteo Fiorini – Enrico Carattoni
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
