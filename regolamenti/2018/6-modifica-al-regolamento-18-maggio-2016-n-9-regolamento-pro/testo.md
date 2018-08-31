@@ -1,0 +1,36 @@
+REPUBBLICA DI SAN MARINO
+REGOLAMENTO 31 agosto 2018 n.6
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 60-bis, comma 2, della Legge 16 dicembre 2013 n.166, così come introdotto
+dall’articolo 6 del Decreto Delegato 24 febbraio 2016 n.19;
+Vista la deliberazione del Congresso di Stato n.14 adottata nella seduta del 30 agosto 2018;
+Visti l’articolo 5, comma 5, della Legge Costituzionale n. 185/2005 e l’articolo 13 della Legge
+Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente regolamento:
+
+MODIFICA AL REGOLAMENTO 18 MAGGIO 2016 N. 9 - REGOLAMENTO ‘PRO
+CULTURA’ – ACCESSO ALLE DEDUZIONI PREVISTE PER DONAZIONI E
+LIBERALITÀ A FAVORE DI PROGETTI DI RECUPERO, CONSERVAZIONE E
+VALORIZZAZIONE DEI BENI CULTURALI E SUCCESSIVE MODIFICHE
+
+Articolo Unico
+(Finanziabilità dei progetti individuati ai sensi del Regolamento 18 maggio 2016 n.9)
+
+1.
+Tra i progetti di cui all’articolo 2, comma 2, del Regolamento 18 maggio 2016 n.9 -
+Regolamento “PRO CULTURA” – accesso alle deduzioni previste per donazioni e liberalità a
+favore di progetti di recupero, conservazione e valorizzazione dei beni culturali finanziabili
+anche per l’anno 2018 ai sensi dell’integrazione al Regolamento PRO CULTURA promulgata
+in data 21 giugno 2018 n.3, viene aggiunto il progetto “Cinema Teatro Turismo”.
+
+Dato dalla Nostra Residenza, addì 31 agosto 2018/1717 d.F.R.
+
+I CAPITANI REGGENTI
+Stefano Palmieri – Matteo Ciacci
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
