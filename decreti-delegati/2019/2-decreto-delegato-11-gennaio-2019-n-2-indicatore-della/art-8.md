@@ -1,0 +1,14 @@
+Art. 8
+(Indicatore della Condizione Economica per l’Equità)
+
+1.
+L’ICEE è calcolato in via ordinaria, con riferimento al nucleo familiare di appartenenza del
+dichiarante come rapporto tra l’ICE e il parametro della scala di equivalenza corrispondente alla
+specifica composizione del nucleo familiare.
+2.
+L’ICEE differisce, rispetto al calcolo ordinario, per le prestazioni di natura socio-sanitaria
+residenziale di cui alla Legge 28 settembre 1992 n. 80 e successive modifiche, con le modalità
+previste all’articolo 10 e può essere sostituito da analogo indicatore, definito “ICEE corrente” e
+calcolato con riferimento all’anno solare in cui viene sottoscritta la DRP, quando ricorrano le
+condizioni di cui all’articolo 9.
+
