@@ -1,0 +1,37 @@
+REPUBBLICA DI SAN MARINO
+REGOLAMENTO 28 gennaio 2019 n.2
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 60, comma 1, lettera g), della Legge 23 dicembre 2014 n.219;
+Vista la deliberazione del Congresso di Stato n.68 adottata nella seduta del 29 dicembre 2018;
+Visti l’articolo 5, comma 5, della Legge Costituzionale n. 185/2005 e l’articolo 13 della Legge
+Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente regolamento:
+
+REGOLAMENTO “MODIFICA ALL’ARTICOLO 3 DEL REGOLAMENTO 20 FEBBRAIO
+2015 N.3 – REGOLAMENTO PER LA GESTIONE DEI FINANZIAMENTI IN FAVORE
+DEGLI ESERCENTI DEL CIRCUITO SMAC CARD FINALIZZATI
+ALL’ABBATTIMENTO DEGLI ONERI PER LA CERTIFICAZIONE DEI RICAVI DI CUI
+ALL’ARTICOLO 100 DELLA LEGGE 16 DICEMBRE 2013 N.166 E DEL DECRETO
+DELEGATO 3 NOVEMBRE 2014 N. 176”
+
+Articolo Unico
+
+1.
+Dopo il comma 3, dell’articolo 3, del Regolamento 20 febbraio 2015 n.3 è aggiunto il comma
+3 bis:
+“3 bis Eventuali miglioramenti contrattuali nella gestione dei canoni del Servizio SMaC Card,
+convenuti con Centro Servizi S.r.l., saranno esclusivamente destinati al contenimento dell’importo
+del rimborso unitario riconosciuto dallo Stato per singolo POS previsto al comma 1 del presente
+articolo fermo restando il mantenimento dello stesso costo in capo all’operatore economico”.”
+
+Dato dalla Nostra Residenza, addì 28 gennaio 2019/1718 d.F.R.
+
+I CAPITANI REGGENTI
+Mirco Tomassoni – Luca Santolini
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
