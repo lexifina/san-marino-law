@@ -1,0 +1,35 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 28 febbraio 2019 n.40
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 39, comma 10, della Legge 24 dicembre 2018 n.173;
+Vista la deliberazione del Congresso di Stato n.11 adottata nella seduta del 25 febbraio 2019;
+Visto l’articolo 5, comma 3, della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MODIFICA DELL’ARTICOLO 39 DELLA LEGGE 24 DICEMBRE 2018 N.173 -
+DIFFERIMENTO DEI TERMINI PER LA SEMPLIFICAZIONE DELLE
+PROCEDURE DI CERTIFICAZIONE DEI RICAVI NEI CONFRONTI DI
+SOGGETTI PRIVATI
+
+Articolo Unico
+
+1.
+Il comma 9 ed il comma 10, dell’articolo 39, della Legge 24 dicembre 2018 n.173 sono così
+modificati:
+“9.
+Le disposizioni del presente articolo entrano in vigore l’1 gennaio 2020.
+10.
+Il presente articolo può essere modificato con decreto delegato.”.
+
+Dato dalla Nostra Residenza, addì 28 febbraio 2019/1718 d.F.R.
+
+I CAPITANI REGGENTI
+Mirco Tomassoni – Luca Santolini
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
