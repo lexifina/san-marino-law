@@ -1,0 +1,22 @@
+REPUBBLICA DI SAN MARINO
+
+ERRATA CORRIGE
+
+ALLA LEGGE QUALIFICATA 5 AGOSTO 2019 N.2
+
+NUOVE NORME IN MATERIA ELETTORALE
+
+(MODIFICHE ALLA LEGGE 31 GENNAIO 1996 N.6 “LEGGE ELETTORALE” COSÌ COME
+MODIFICATA DALLA LEGGE QUALIFICATA N.1/2007, DALLA LEGGE QUALIFICATA N.1/2008 E
+DALLA LEGGE QUALIFICATA N.3/2016. MODIFICHE ALLA LEGGE QUALIFICATA 16 DICEMBRE
+2005 N.186 COME MODIFICATA DALLA LEGGE QUALIFICATA N.1/2007)
+
+A seguito di errore materiale - intervenuto nella redazione definitiva della Legge Qualificata
+5 agosto 2019 n.2-  sono stati erroneamente numerati gli ultimi tre articoli della stessa, indicati con
+i numeri 4, 5 e 2 anziché rispettivamente con i numeri 5, 6 e 7.
+
+San Marino, addì 16 settembre 2019/1719 d.F.R.
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
