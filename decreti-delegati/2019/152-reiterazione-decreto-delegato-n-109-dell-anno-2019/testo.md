@@ -1,0 +1,30 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 27 settembre 2019 n.152
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto il Decreto Delegato n.109 dell’anno 2019;
+Visto il Decreto Reggenziale 23 settembre 2019 n.146;
+Visto l’articolo 33, comma 10 della Legge Qualificata 3 agosto 2018 n.3;
+Vista la deliberazione del Congresso di Stato n.1 adottata nella seduta del 27 settembre 2019;
+Visto l’articolo 5 della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2, della Legge
+Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+REITERAZIONE DECRETO DELEGATO N.109 DELL’ANNO 2019
+
+Articolo Unico
+
+1.
+Il Decreto Delegato 28 giugno 2019 “Disposizioni in materia di imposta straordinaria sugli
+immobili” è reiterato a tutti gli effetti di legge nel testo già pubblicato.
+
+Dato dalla Nostra Residenza, addì 27 settembre 2019/1719 d.F.R.
+
+I CAPITANI REGGENTI
+Nicola Selva – Michele Muratori
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Guerrino Zanotti
