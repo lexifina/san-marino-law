@@ -1,0 +1,22 @@
+REPUBBLICA DI SAN MARINO
+DECRETO - LEGGE 6 luglio 2020 n.111
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Valutati i presupposti di necessità ed urgenza di cui all’articolo 2, comma 2, lettera b) della Legge
+Costituzionale 15 dicembre 2005 n.183 e all’articolo 12 della Legge Qualificata 15 dicembre 2005
+n.184 e, precisamente la necessità e l’urgenza di dichiarare l’abrogazione del Decreto – Legge 1
+luglio 2020 n.109 - Misure straordinarie di sostegno agli operatori economici post COVID-19, in
+quanto presentato alle Associazioni di Categoria congiuntamente al testo del Decreto Delegato
+SMAC Turistica, come ausilio e completamento, e, al momento sono venute a mancare le
+condizioni per l’emanazione di quest’ultimo decreto delegato;
+Vista la delibera del Congresso di Stato n.1 adottata nella seduta del 6 luglio 2020;
+Visti l’articolo 5, comma 2, della Legge Costituzionale n.185/2005 e gli articoli 9, comma 1, e 10,
+comma 2, della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto-legge:
+
+ABROGAZIONE DECRETO - LEGGE 1 LUGLIO 2020 N. 109 – MISURE
+STRAORDINARIE DI SOSTEGNO AGLI OPERATORI ECONOMICI POST
+COVID-19
+
