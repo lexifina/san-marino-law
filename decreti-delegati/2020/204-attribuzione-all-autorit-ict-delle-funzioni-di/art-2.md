@@ -1,0 +1,9 @@
+Art. 2
+(Modifica del titolo del Decreto Delegato n.146/2018)
+
+1.
+Il titolo del Decreto Delegato n.146/2018 è così modificato:
+“DISCIPLINA DEI SERVIZI PUBBLICI DI TELECOMUNICAZIONI E NORME IN MATERIA DI
+SVILUPPO DIGITALE – COSTITUZIONE DELLA SOCIETÀ ‘PUBLIC NETCO’ E DELLA
+‘AUTORITÀ ICT’”.
+
