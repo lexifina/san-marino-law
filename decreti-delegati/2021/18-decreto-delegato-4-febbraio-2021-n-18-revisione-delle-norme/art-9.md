@@ -1,0 +1,52 @@
+Art. 9
+(Atti esenti dall’imposta di bollo)
+
+1.
+Fatte salve le disposizioni contenute in norme speciali, gli atti, in originale, in copia
+autentica o per estratto di cui all’articolo 3 sono esenti dall’imposta di bollo:
+a) se rilasciati nell’interesse esclusivo dello Stato e dell’Amministrazione Pubblica;
+b) se rilasciati o formati in applicazione delle norme in materia:
+1) tributaria;
+2) di ordinamento contabile pubblico,
+3) di espropriazione per cause di pubblica utilità;
+4) di previdenza e sicurezza sociale;
+c)
+se rilasciati ai fini della riscossione di tasse, imposte, tributi, sanzioni ed ogni altra entrata di
+spettanza dell’Ecc.ma Camera, di Aziende Autonome di Stato e di Enti del Settore Pubblico
+Allargato;
+
+d) se rilasciati o formati per l’iscrizione nelle liste di avviamento al lavoro e nelle graduatorie per
+l’insegnamento;
+e)
+se rilasciati o formati per le controversie presso la Commissione Permanente Conciliativa e la
+Commissione di Disciplina in materia, rispettivamente, di lavoro privato e pubblico;
+f)
+se rilasciati o formati per l’esercizio di diritti elettorali e di democrazia diretta;
+g)
+se rilasciati o formati per l’ammissione alle strutture sanitarie, sociosanitarie ed assistenziali
+pubbliche;
+h) se rilasciati o formati per l’ammissione, la frequenza e gli esami nelle Scuole, le pagelle, gli
+attestati ed i diplomi rilasciati dalle Scuole medesime;
+i)
+se rilasciati o formati per l’arruolamento nei corpi militari volontari della Repubblica;
+l)
+se formati da uffici, enti ed organi pubblici quali documento elettronico avente le
+caratteristiche definite dall’Autorità per la Vigilanza e le garanzie nei servizi pubblici ICT e
+trasmessi al domicilio digitale dei soggetti richiedenti.
+2.
+Sono, inoltre esenti dall’imposta di bollo:
+a) i fogli dei repertori tenuti dal Notaio ad Acta, dall’UO Istituti Culturali - Archivio Pubblico e
+dalla Cancelleria del Tribunale;
+b) le certificazioni di medici, veterinari, farmacisti e sanitari;
+c)
+gli atti di cui all’articolo 3, comma 1, lettera a), numeri 1), 2), 3), 4), 8), lettera c) e lettera d),
+numero 2), qualora le ordinanze di cui all’articolo 1, comma 2 lo prevedano in quanto assorbiti
+nel diritto di pratica ivi stabilito;
+d) gli atti di cui all’articolo 3, comma 1, lettera a), numeri 3), 4), 9), 10) e 11) e lettera d), numero
+2), formati e presentati da soggetti privati con le modalità di cui agli articoli 11 e 12;
+e) le offerte presentate, con le modalità di cui all’articolo 12, da soggetti privati per concorrere alle
+gare di cui all’articolo 3, comma 1, lettera f).
+
+Sezione V
+Norme finali
+
