@@ -1,0 +1,32 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 12 febbraio 2021 n.21
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 32, nono comma, della Legge 11 febbraio 1983 n.15 e successive modifiche;
+Visto l’articolo 14 della Legge 5 ottobre 2011 n.158;
+Vista la deliberazione del Congresso di Stato n.20 adottata nella seduta del 10 febbraio 2021;
+Visto l’articolo 5, comma 3, della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+DETERMINAZIONE DELLA RETRIBUZIONE ANNUA MASSIMA DI CUI
+ALL’ARTICOLO 32, SESTO COMMA, DELLA LEGGE 11 FEBBRAIO 1983 N.15
+E SUCCESSIVE MODIFICHE
+
+Articolo Unico
+
+1.
+Per l’anno 2021 la retribuzione annua massima da prendere a base per il calcolo della
+pensione è pari ad euro 46.232,16 (quarantaseimiladuecentotrentadue/16).
+
+Dato dalla Nostra Residenza, addì 12 febbraio 2021/1720 d.F.R.
+
+I CAPITANI REGGENTI
+Alessandro Cardelli – Mirko Dolcini
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Elena Tonnini
