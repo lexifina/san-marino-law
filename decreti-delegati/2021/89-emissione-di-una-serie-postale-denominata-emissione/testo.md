@@ -1,0 +1,67 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 17 maggio 2021 n.89
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 16, comma quarto, della Legge 18 dicembre 2006 n.135;
+Vista la deliberazione del Congresso di Stato n.15 adottata nella seduta del 10 maggio 2021;
+Visto l’articolo 5, comma 3, della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+EMISSIONE DI UNA SERIE POSTALE DENOMINATA “EMISSIONE
+CONGIUNTA SAN MARINO - ITALIA. CENTENARIO DEL DISTACCAMENTO
+DEI CARABINIERI A SAN MARINO”
+
+Articolo Unico
+
+1.
+E’ autorizzata l’emissione, in data 1 giugno 2021, di una serie postale denominata
+“Emissione congiunta San Marino - Italia. Centenario del distaccamento dei Carabinieri a San
+Marino”, le cui caratteristiche sono di seguito elencate:
+
+Emissione congiunta San Marino - Italia. Centenario del distaccamento dei
+Carabinieri a San Marino
+
+Valori:
+n.1 valore da euro 2,60 in foglietto
+Tiratura:
+70.000 foglietti
+Stampa:
+rotocalcografia a cura dell’Istituto Poligrafico e Zecca dello Stato S.p.A.,
+in quadricromia, su carta 100 g/mq patinata gommata, fluorescente non
+filigranata
+Formato francobollo:
+40 x 48 mm
+Formato foglietto:
+95 x 85 mm
+Dentellatura:
+13 x 13½
+Bozzettista:
+Maria Carmela Perrini
+
+Il francobollo da euro 2,60 raffigura la Piazza della Libertà di San Marino con, a sinistra, un
+Carabiniere vestito in alta uniforme, visto di spalle, accanto ad un Gendarme, a destra, vestito in
+alta uniforme, visto di spalle, diretti a piedi verso la Statua della Libertà e il Palazzo Pubblico. In
+alto a sinistra è riportato l’emblema dell’Arma dei Carabinieri, dal quale parte una fascia con il
+tricolore italiano che continua verso il bordo superiore del foglietto, mentre in alto a destra è
+
+riprodotto l’emblema del Corpo della Gendarmeria della Repubblica di San Marino, dal quale
+parte una fascia biancoazzurra che continua verso il bordo superiore del foglietto.
+A completare il valore “2,60”, “San Marino”, le legende “Centenario del distaccamento dei
+Carabinieri a San Marino”, “I.P.Z.S. S.p.A. - ROMA - 2021” e il nome dell’autrice del bozzetto.
+Il foglietto riporta lo Stemma della Repubblica di San Marino in alto a sinistra all’interno del
+riquadro che racchiude l’illustrazione della scena; nella cornice bianca esterna compaiono, in
+basso al centro, la legenda “Centenario del distaccamento dei Carabinieri a San Marino”, e, in
+basso lungo il lato sinistro, il sito www.ufn.sm..
+
+Dato dalla Nostra Residenza, addì 17 maggio 2021/1720 d.F.R.
+
+I CAPITANI REGGENTI
+Gian Carlo Venturini – Marco Nicolini
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Elena Tonnini
