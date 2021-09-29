@@ -1,0 +1,174 @@
+Art. 4
+(Valutazione degli apprendimenti)
+1. Sono oggetto delle valutazioni periodiche e finali gli apprendimenti riferiti ai traguardi di
+competenza stabiliti per ciascuna delle discipline contenute nel documento di cui all’articolo 1 del
+presente decreto delegato (Italiano, Lingue Europee, Storia, Geografia, Matematica, Scienze,
+Tecnologie, Arte e Comunicazione Visiva, Musica, Educazione Fisica) e per le aree di formazione
+previste nel documento di cui all’articolo 2 della Legge n. 95/2019 (Competenze di cittadinanza e
+Competenze digitali), tenendo conto del raccordo previsto all’articolo 3,
+comma 2.
+2. La valutazione periodica e finale degli apprendimenti riferiti ai traguardi di competenza
+previsti per gli insegnamenti di “Religione Cattolica” e di “Etica, Cultura e Società” viene effettuata
+secondo le modalità stabilite nell’articolo 4 della Legge 6 giugno 2019 n. 96.
+Dato dalla Nostra Residenza, addì 29 settembre 2021/1721 d.F.R.
+I CAPITANI REGGENTI
+Gian Carlo Venturini – Marco Nicolini
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Elena Tonnini
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
+Allegato "A" al Decreto Delegato 29 settembre 2021 n.169
