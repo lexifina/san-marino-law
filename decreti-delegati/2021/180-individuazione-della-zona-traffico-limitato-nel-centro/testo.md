@@ -1,0 +1,66 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 21 ottobre 2021 n.180
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 1, terzo comma, e l’articolo 16, terzo comma, del Decreto Delegato 26 maggio 2008
+n. 81 e successive modifiche;
+Vista la deliberazione del Congresso di Stato n.4 adottata nella seduta del 18 ottobre 2021;
+Visto l’articolo 5, comma 3, della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+INDIVIDUAZIONE DELLA ZONA TRAFFICO LIMITATO NEL CENTRO
+STORICO DEL CASTELLO DELLA CITTÀ DI SAN MARINO
+
+Articolo Unico
+
+1.
+La Zona Traffico Limitato (ZTL) relativa all’area della vecchia cinta della Città di San
+Marino (Centro Storico) è individuata come da planimetria di cui all’Allegato A.
+
+Dato dalla Nostra Residenza, addì 21 ottobre 2021/1721 d.F.R.
+
+I CAPITANI REGGENTI
+Francesco Mussoni - Giacomo Simoncini
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Elena Tonnini
+
+1
+2
+3
+Cava
+Citta'
+Colombaia
+La Rupe
+Fratta
+Gengone
+Scalette
+µ
+0
+50
+100
+150
+25
+ Metri
+Legenda
+Varchi ZTL - Città di San Marino
+1 - Porta della Fratta
+2 - Intersezione via Donna Felicissima,
+via Paolo III, via Gino Zani
+3 - Porta Nova
+Strade in ZTL
+ZTL
+Scalinata
+Sentiero/Strada pedonale
+Androne/Galleria
+Parcheggio
+Altre strade
+Centro Storico
+Area del Centro Storico
+Allegato A al Decreto Delegato 21 ottobre 2021 n.180
+Allegato A
