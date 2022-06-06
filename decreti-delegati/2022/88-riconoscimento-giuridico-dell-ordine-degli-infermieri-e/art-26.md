@@ -1,0 +1,10 @@
+Art. 26
+(Composizione)
+
+1.
+Il Collegio dei Revisori dei Conti è composto di due Revisori effettivi che rimangono in
+carica per tre anni e possono essere rieletti.
+2.
+Il revisore decaduto, dimesso o deceduto è sostituito dall’iscritto che sia risultato primo tra i
+non eletti e resta in carica fino alla scadenza dell’intero Collegio.
+
