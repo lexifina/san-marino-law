@@ -1,0 +1,36 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 12 luglio 2022 n.103
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 66 della Legge 22 dicembre 2021 n. 207;
+Vista la deliberazione del Congresso di Stato n.15 adottata nella seduta del 6 luglio 2022;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MODIFICA DEL DECRETO DELEGATO 6 APRILE 2022 N.57 – CONIAZIONE
+UFFICIALE E MESSA IN CIRCOLAZIONE DI MONETE IN EURO, FIOR DI
+CONIO, MILLESIMO 2022
+
+Articolo Unico
+
+1.
+L’ articolo 3 del Decreto Delegato 6 aprile 2022 n.57 è così modificato:
+
+“Art. 3
+
+1.
+Le monete coniate ai sensi del presente decreto delegato sono poste in circolazione a partire
+dal 26 luglio 2022.”.
+
+Dato dalla Nostra Residenza, addì 12 luglio 2022/1721 d.F.R.
+
+I CAPITANI REGGENTI
+Oscar Mina – Paolo Rondelli
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Elena Tonnini
