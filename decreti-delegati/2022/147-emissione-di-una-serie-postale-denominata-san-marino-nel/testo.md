@@ -1,0 +1,51 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 24 ottobre 2022 n.147
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 66, comma 2, della Legge 22 dicembre 2021 n.207;
+Vista la deliberazione del Congresso di Stato n.13 adottata nella seduta del 17 ottobre 2022;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+EMISSIONE DI UNA SERIE POSTALE DENOMINATA
+“SAN MARINO NEL CUORE”
+
+Articolo Unico
+
+1.
+E’ autorizzata l’emissione, in data 12 novembre 2022, di una serie postale denominata “San
+Marino nel cuore”, le cui caratteristiche sono di seguito elencate:
+San Marino nel cuore
+Valori:
+foglietto formato da n.1 valore da euro 2,75
+Tiratura:
+18.000 foglietti
+Stampa:
+offset a quattro colori, un Pantone e inchiostro invisibile giallo fluorescente
+a cura di Cartor Security Printing
+Dentellatura:
+14 x 14
+Formato francobollo: 30 x 50 mm
+Formato foglietto:
+60 x 80 mm
+Fotografia:
+Carmen Carlini
+Il valore da euro 2,75 inquadra una veduta del Monte Titano e lo stemma della Repubblica sulla
+bandiera di San Marino.
+A completare il valore “2,75”, “San Marino”, lo Stemma della Repubblica e l’anno di emissione
+“2022”.
+Una figura di spalle, avvolta nella bandiera di San Marino, la legenda “San Marino nel cuore”, il sito
+www.ufn.sm e la scritta “Foto: C. Carlini” sono riportati sullo sfondo del foglietto.
+
+Dato dalla Nostra Residenza, addì 24 ottobre 2022/1722 d.F.R.
+
+I CAPITANI REGGENTI
+Maria Luisa Berti – Manuel Ciavatta
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Elena Tonnini
