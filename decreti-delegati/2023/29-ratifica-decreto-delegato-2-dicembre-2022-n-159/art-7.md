@@ -1,0 +1,6 @@
+Art. 7
+
+1.
+Il numero massimo di permessi di soggiorno per programmi vacanza/lavoro, di cui
+all’articolo 10-bis della Legge n.118/2010 è di 1.125.
+
