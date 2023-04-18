@@ -1,0 +1,20 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 18 aprile 2023 n.63
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+Visto l’articolo 1, comma 1, della Legge 30 ottobre 1996 n.131;
+Vista la deliberazione del Congresso di Stato n.33 adottata nella seduta del 17 aprile 2023;
+Visti l’articolo 5, comma 3, della Legge Costituzionale n. 185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+NOMINA AVVOCATO D’UFFICIO
+Articolo Unico
+1. E’ nominato Avvocato d’Ufficio l’Avv. Pietro Menicucci.
+2. La durata dell’incarico dell’Avv. Pietro Menicucci, che decorre dalla data del 19 aprile 2023,
+è di un anno.
+Dato dalla Nostra Residenza, addì 18 aprile 2023/1722 d.F.R.
+I CAPITANI REGGENTI
+Alessandro Scarano – Adele Tonnini
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Elena Tonnini
