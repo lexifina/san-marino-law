@@ -1,0 +1,8 @@
+Art. 1
+(Finalità)
+
+1.
+Il presente decreto delegato, adottato ai sensi del comma 31, dell’articolo 10 della Legge 23
+dicembre 2022 n. 171, è volto ad introdurre disposizioni transitorie per il trasferimento di immobili
+da costruire.
+
