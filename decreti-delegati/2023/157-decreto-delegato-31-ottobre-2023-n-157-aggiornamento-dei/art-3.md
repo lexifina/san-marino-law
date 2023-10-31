@@ -1,0 +1,184 @@
+Art. 3
+(Disposizioni finali)
+
+1.
+L’Allegato A al presente decreto delegato è aggiornato con cadenza biennale, in
+ottemperanza all’articolo 6, comma 1 della Legge 5 ottobre 2011 n.158, su proposta del Comitato
+Esecutivo dell’Istituto Sicurezza Sociale.
+2.
+Il Decreto Delegato 30 marzo 2012 n.37 è abrogato. Sono fatti salvi gli atti compiuti e gli
+effetti prodotti durante la sua vigenza.
+
+Dato dalla Nostra Residenza, addì 31 ottobre 2023/1723 d.F.R.
+
+I CAPITANI REGGENTI
+Filippo Tamagnini – Gaetano Troina
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Gian Nicola Berti
+
+Allegato A
+TABELLA 1
+Coefficienti I Pilastro
+Et
+à
+Divisore
+Coefficiente
+57
+23,9070
+4,1829%
+58
+23,3202
+4,2881%
+59
+22,7290
+4,3997%
+60
+22,1314
+4,5185%
+61
+21,5259
+4,6456%
+62
+20,9169
+4,7808%
+63
+20,3043
+4,9251%
+64
+19,6880
+5,0792%
+65
+19,0674
+5,2446%
+66
+18,4425
+5,4223%
+67
+17,8148
+5,6133%
+68
+17,1847
+5,8191%
+69
+16,5534
+6,0411%
+70
+15,9190
+6,2818%
+71
+15,2884
+6,5409%
+72
+14,6550
+6,8236%
+73
+14,0185
+7,1334%
+74
+13,3777
+7,4751%
+75
+12,7369
+7,8512%
+Allegato A al Decreto Delegato 31 ottobre 2023 n.157
+
+Allegato B
+TABELLA 2
+Coefficienti di Rivalutazione
+1976
+1.156004
+1977
+1.190509
+1978
+1.216775
+1979
+1.210426
+1980
+1.203363
+1981
+1.226929
+1982
+1.214364
+1983
+1.205767
+1984
+1.202694
+1985
+1.186164
+1986
+1.160219
+1987
+1.142703
+1988
+1.126341
+1989
+1.115314
+1990
+1.105217
+1991
+1.101013
+1992
+1.097075
+1993
+1.088611
+1994
+1.072990
+1995
+1.065726
+1996
+1.062054
+1997
+1.055871
+1998
+1.053597
+1999
+1.056503
+2000
+1.051781
+2001
+1.047781
+2002
+1.043698
+2003
+1.041614
+2004
+1.039272
+2005
+1.040506
+2006
+1.035386
+2007
+1.033937
+2008
+1.034625
+2009
+1.033201
+2010
+1.017935
+2011
+1.016165
+2012
+1.011344
+2013
+1.001643
+2014
+0.998073
+2015
+1.005058
+2016
+1.004684
+2017
+1.005205
+2018
+1.013478
+2019
+1.018254
+2020
+1.019199
+2021
+0.999785
+2022
+1.009973
+Allegato B al Decreto Delegato 31 ottobre 2023 n.157
