@@ -1,0 +1,12 @@
+Art. 2
+(Modifica del Titolo I della Legge n.125/2014)
+
+1.
+Il Titolo I della Legge n.125/2014 è così sostituito:
+
+“TITOLO I
+AUTORITÀ PER L’AVIAZIONE CIVILE, LA NAVIGAZIONE MARITTIMA E L’OMOLOGAZIONE
+
+CAPO I
+DEFINIZIONE E ATTRIBUZIONI
+
