@@ -1,0 +1,34 @@
+REPUBBLICA DI SAN MARINO
+DECRETO DELEGATO 22 dicembre 2023 n.193
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 4 della Legge 29 ottobre 1981 n.86;
+Vista la deliberazione del Congresso di Stato n.23 adottata nella seduta del 21 dicembre 2023;
+Visti l’articolo 5, comma 2, della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+EMISSIONE NUOVA MARCA DA BOLLO
+
+Articolo unico
+
+1.
+Con decorrenza 1° gennaio 2024 sarà messo in vendita un nuovo formato di marca da
+bollo, con dimensioni mm. 30x40, stampato su carta gommata, con ologramma dello Stemma di
+San Marino, con micro testo e nano testo di sicurezza nel seguente valore:
+-
+Marca da bollo euro 15 – colore rosa
+come risulta dall’Allegato A al presente decreto delegato.
+
+Dato dalla Nostra Residenza, addì 22 dicembre 2023/1723 d.F.R.
+
+I CAPITANI REGGENTI
+Filippo Tamagnini – Gaetano Troina
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Gian Nicola Berti
+
+Allegato A al Decreto Delegato 22 dicembre 2023 n.193
