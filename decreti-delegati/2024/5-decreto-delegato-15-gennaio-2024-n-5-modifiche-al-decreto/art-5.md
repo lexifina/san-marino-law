@@ -1,0 +1,38 @@
+Art. 5
+(Modifiche all’articolo 60 del Decreto Delegato n.81/2008 e successive modifiche)
+
+1.
+La lettera a), del numero 3, dell’articolo 60 del Decreto Delegato n.81/2008 e successive
+modifiche, è così modificata:
+“a) chiunque viola le disposizioni:
+1) dell’articolo 36, lettera b) e lettera d) (Obblighi generali dei conducenti);
+2) dell’articolo 39, comma 2 (Circolazione sulla destra. Precedenza);
+3) dell’articolo 40, lettere b) e c) (Distanze di sicurezza ed altri obblighi);
+4) dell’articolo 44, lettere a) e b) (Efficienza dei veicoli);
+5) dell’articolo 46, lettere b), c), d) del comma primo e secondo comma (Divieto di sorpasso);
+6) dell’articolo 47, lettere a), f) e g) (Divieto di sosta);
+7) dell’articolo 48, lettera a) (Divieto di circolazione con pneumatici che non sono in buone
+condizioni), lettera e) (Divieto di gareggiare in velocità), nonché lettera f) punto 1 (divieto
+di utilizzo di apparecchi radiotelefonici).”.
+2.
+Dopo la lettera n ter), del numero 3, dell’articolo 60 del Decreto Delegato n.81/2008 e
+successive modifiche, è aggiunta la seguente lettera n quater):
+“n quater) Chiunque accede o percorre le rotatorie in violazione delle prescrizioni di cui
+all’articolo 39-ter.”.
+3.
+Dopo il numero 5, dell’articolo 60 del Decreto Delegato n.81/2008 e successive modifiche,
+è aggiunto il seguente numero 6:
+“6– Nel rispetto del principio di gradualità delle sanzioni in proporzione alla gravità dell’illecito,
+chiunque supera i limiti di velocità, oltre la tolleranza strumentale di cui all’articolo 10 del Decreto
+Delegato 27 aprile 2009 n.58, è punito:
+a)
+se il superamento è sino a 10 km/h, con la sanzione pecuniaria amministrativa di prima
+categoria;
+b) se il superamento è sino a 35 km/h, con la sanzione pecuniaria amministrativa di seconda
+categoria;
+c)
+se il superamento è sino a 60 km/h, con la sanzione pecuniaria amministrativa di terza
+categoria, oltre a quanto previsto dall’articolo 66;
+d) se il superamento è di oltre 60 km/h, con la sanzione pecuniaria amministrativa di terza
+categoria raddoppiata fino al massimo, oltre a quanto previsto dall’articolo 66.”.
+
