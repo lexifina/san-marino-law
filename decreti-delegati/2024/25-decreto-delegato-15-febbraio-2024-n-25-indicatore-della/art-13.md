@@ -1,0 +1,32 @@
+Art. 13
+(Sistema informativo e attestazione dell’ICEE)
+
+1.
+L’Ufficio Informatica, Tecnologia, Dati e Statistica garantisce la gestione tecnica ed
+informatica del sistema informativo dell'ICEE. La messa in opera e concreta applicazione del
+presente decreto e dei suoi relativi decreti attuativi è delegata all’Ufficio Tributario.
+2.
+La situazione economica e sociale del dichiarante e del suo nucleo familiare è accertata
+dall’Ufficio Tributario. Per tali fini all’Ufficio Tributario è consentito l’accesso a tutte le banche
+dati della Pubblica Amministrazione e del Settore Pubblico Allargato, senza preventiva
+autorizzazione.
+3.
+L’attestazione riportante l’ICEE, il contenuto della DRP, nonché gli elementi informatici
+necessari al calcolo acquisiti dall’amministrazione pubblica, è resa disponibile dall’Ufficio
+Tributario al dichiarante mediante accesso a specifica area individuata nell’applicativo ICE.
+4.
+L’attestazione riportante l’ICEE, salvo diversa previsione di legge, calcolato a seguito della
+compilazione della DRP, è presentata, anche in via telematica all’Ente erogatore competente a cui
+è richiesta la prestazione, nei modi e nei termini dallo stesso indicati ai sensi delle norme di
+riferimento, a cura dell’interessato, del suo rappresentate legale o di terzi appositamente
+delegati.
+5.
+Gli Enti erogatori delle prestazioni sono titolari del trattamento dei dati relativi agli utenti
+delle prestazioni da essi erogate, compreso l’ICEE e, solo se previsto dalla normativa vigente, di
+parte o tutte le informazioni analitiche contenute nella DRP acquisite dall’Ufficio Tributario.
+6.
+È fatto salvo il diritto dell’interessato, nel caso in cui rilevi inesattezze negli elementi
+acquisiti dall’Amministrazione, di produrre osservazioni, entro trenta giorni tramite posta
+raccomandata o in via telematica, nelle forme previste dal regolamento di cui all’articolo 12,
+con eventuale produzione di documenti.
+
