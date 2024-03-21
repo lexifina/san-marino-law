@@ -1,0 +1,16 @@
+Art. 13
+(Abrogazioni)
+
+1.
+Sono abrogati il Decreto Delegato 27 settembre 2023 n.135 e il Decreto Delegato 22
+dicembre 2023 n.189. Sono fatti salvi gli atti e gli effetti conformemente compiuti durante la
+vigenza degli stessi.
+
+Dato dalla Nostra Residenza, addì 21 marzo 2024/1723 d.F.R.
+
+I CAPITANI REGGENTI
+Filippo Tamagnini – Gaetano Troina
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Gian Nicola Berti
