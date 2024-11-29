@@ -1,0 +1,51 @@
+Articolo 12
+Canoni
+
+1.
+I canoni provenienti da uno Stato Contraente e pagati a un residente dell’altro
+Stato Contraente sono imponibili in detto altro Stato. Tuttavia, tali canoni sono
+imponibili anche nello Stato Contraente dal quale essi provengono e in
+conformità alla legislazione di detto Stato, ma, se l’effettivo beneficiario dei
+canoni è un residente dell’altro Stato Contraente, l’imposta così applicata non
+può eccedere il 10 percento dell’ammontare lordo dei canoni.
+
+2.
+Ai fini del presente articolo il termine “canoni” designa i compensi di qualsiasi
+natura corrisposti per l’uso o la concessione in uso di un diritto d’autore su opere
+letterarie, artistiche o scientifiche, ivi compresi i software, le pellicole
+cinematografiche e le registrazioni per trasmissioni radiofoniche o televisive, di
+brevetti, marchi di fabbrica o di commercio, disegni o modelli, progetti, formule
+o processi segreti, nonché per l’uso o la concessione in uso di attrezzature
+industriali, commerciali o scientifiche o per informazioni concernenti esperienze
+di carattere industriale, commerciale o scientifico.
+
+3.
+Le disposizioni del paragrafo 1 non si applicano nel caso in cui il beneficiario
+effettivo dei canoni, residente di uno Stato Contraente, eserciti nell’altro Stato
+Contraente, da cui provengono i canoni, un’attività economica per mezzo di una
+stabile organizzazione ivi situata e a cui si ricollegano effettivamente i diritti o i
+beni generatori dei canoni. In tal caso si applicano le disposizioni dell’articolo 7
+della presente Convenzione.
+
+4.
+I canoni si considerano provenienti da uno Stato Contraente quando il debitore
+è un residente di quello Stato. Tuttavia, quando il debitore dei canoni, sia esso
+residente o no di uno Stato Contraente, ha in uno Stato Contraente una stabile
+organizzazione a cui si ricollegano effettivamente i diritti o i beni generatori dei
+canoni, i canoni stessi si considerano provenienti dallo Stato in cui è situata la
+stabile organizzazione.
+
+5.
+Se, in conseguenza di particolari relazioni esistenti tra il debitore e il beneficiario
+effettivo o tra ciascuno di essi e terze persone, l’ammontare dei canoni, tenuto
+conto dell’uso, diritto o informazione per i quali sono pagati, eccede quello che
+sarebbe stato convenuto tra debitore e beneficiario effettivo in assenza di simili
+relazioni, le disposizioni del presente articolo si applicano soltanto a
+quest’ultimo ammontare. In tal caso, la parte eccedente dei pagamenti è
+imponibile in conformità della legislazione di ciascuno Stato Contraente e tenuto
+conto delle altre disposizioni della presente Convenzione.
+
+Allegato "A" al Decreto Consiliare 28 novembre 2024 n.184
+
+- 14 -
+
