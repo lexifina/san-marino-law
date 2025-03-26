@@ -1,7 +1,7 @@
 # Art. 14
-(Il Magistrato Dirigente)
+(Il Dirigente del Tribunale)
 
-1. Il Magistrato Dirigente è nominato dal Consiglio Giudiziario, tra i Magistrati di carriera con un’anzianità di servizio di almeno cinque anni, per la durata di quattro anni, rinnovabile una sola volta per ulteriori quattro anni, previa valutazione dell’attività svolta.
+1. Il Dirigente del Tribunale è nominato dal Consiglio Giudiziario, tra i Magistrati di carriera con un’anzianità di servizio di almeno cinque anni in possesso di effettive capacità di direzione e di organizzazione, per la durata di cinque anni, rinnovabile una sola volta per ulteriori cinque anni, previa valutazione dell’attività svolta. Il Consiglio Giudiziario, con motivata delibera, può nominare il Dirigente del Tribunale fra personalità esterne alla Magistratura sammarinese di carriera, di chiarissima fama e comprovata esperienza nella direzione di strutture ed uffici giudiziari di grado elevato, per un periodo di almeno cinque anni. L’incarico ha la durata di cinque anni, rinnovabile una sola volta per ulteriori cinque anni, previa valutazione dell’attività svolta.
 
 2. Al Magistrato Dirigente sono attribuite le funzioni di:
 
@@ -21,7 +21,7 @@ g) decidere entro dieci giorni dalla ricezione sulle domande di astensione con d
 
 3. Il Magistrato Dirigente è tenuto, entro il mese di aprile d’ogni anno, a presentare al Consiglio Grande e Generale, per il tramite della Commissione Consiliare per gli Affari di Giustizia e a seguito di presa d’atto del Consiglio Giudiziario, la relazione sullo stato della giustizia dell’anno precedente, comprensiva dei rilievi sul lavoro giudiziario svolto dai Magistrati di ogni grado.
 
-4. In circostanze eccezionali e contingenti e per un periodo non superiore a tre anni, rinnovabile una sola volta e per un periodo non superiore a due anni se persistono le medesime circostanze, il Dirigente del Tribunale può essere nominato fra personalità esterne alla Magistratura sammarinese di carriera, di chiarissima fama e comprovata esperienza di direzione di strutture o uffici giudiziari. Egli è equiparato al Magistrato Dirigente ad ogni effetto.
+4. [ABROGATO]
 
 5. Su proposta del Magistrato Dirigente il Consiglio Giudiziario in seduta plenaria nomina, tra i Magistrati, un Dirigente supplente. Il Magistrato Dirigente, dandone comunicazione al Consiglio Giudiziario, può delegare il Dirigente Supplente:
 
