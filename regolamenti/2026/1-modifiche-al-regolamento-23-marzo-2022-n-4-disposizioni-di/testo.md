@@ -1,0 +1,34 @@
+REPUBBLICA DI SAN MARINO
+REGOLAMENTO 5 gennaio 2026 n.1
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Vista la deliberazione del Congresso di Stato n.21 adottata nella seduta del 30 dicembre 2025;
+Visti l’articolo 5, comma 5, della Legge Costituzionale n.185/2005 e l’articolo 13 della Legge
+Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente regolamento:
+
+MODIFICHE AL REGOLAMENTO 23 MARZO 2022 N.4 – DISPOSIZIONI DI
+ATTUAZIONE DEL DECRETO – LEGGE “AZIONI UTILI A GARANTIRE LA
+PACE E LA SICUREZZA INTERNAZIONALE E INTRODUZIONE
+STRAORDINARIA E TEMPORANEA DEL PERMESSO DI SOGGIORNO
+PROVVISORIO PER EMERGENZA UCRAINA”
+
+Articolo Unico
+
+1.
+Sono abrogati gli articoli 1, 3, 4 e 5 del Regolamento 23 marzo 2022 n.4.
+2.
+L’abrogazione dell’articolo 5 del Regolamento n.4/2022, così come prevista dal comma 1, in
+relazione all’erogazione del contributo sulla SMaC Card destinato ai cittadini ucraini con permesso
+di soggiorno provvisorio, ha efficacia a decorrere dal 1° febbraio 2026.
+
+Dato dalla Nostra Residenza, addì 5 gennaio 2026/1725 d.F.R.
+
+I CAPITANI REGGENTI
+Matteo Rossi – Lorenzo Bugli
+
+SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Andrea Belluzzi
