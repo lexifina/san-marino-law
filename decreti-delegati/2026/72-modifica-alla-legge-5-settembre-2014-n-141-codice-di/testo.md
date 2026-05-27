@@ -1,0 +1,36 @@
+REPUBBLICA DI SAN MARINO
+
+DECRETO DELEGATO 27 maggio 2026 n.72
+
+Noi Capitani Reggenti
+la Serenissima Repubblica di San Marino
+
+Visto l’articolo 23, comma 6 della Legge 5 settembre 2014 n.141;
+Vista la deliberazione del Congresso di Stato n.21 adottata nella seduta del 26 maggio 2026;
+Visto l’articolo 5, comma 3, della Legge Costituzionale n.185/2005 e gli articoli 8 e 10, comma 2,
+della Legge Qualificata n.186/2005;
+Promulghiamo e mandiamo a pubblicare il seguente decreto delegato:
+
+MODIFICA ALLA LEGGE 5 SETTEMBRE 2014 N.141 “CODICE DI CONDOTTA PER
+GLI AGENTI PUBBLICI”
+
+Articolo Unico
+
+1.
+Il comma 6, dell'articolo 2 della Legge 5 settembre 2014 n.141 è così modificato:
+
+"6.
+In relazione agli appartenenti alle Forze di Polizia, è approvato, mediante decreto delegato,
+uno specifico codice di condotta in conformità alle linee guida contenuta nel Codice Europeo di Etica
+per la Polizia di cui alla Raccomandazione REC (2001) 10 adottata dal Comitato dei Ministri del
+Consiglio d’Europa il 19 settembre 2001. Al fine di consentirne il costante aggiornamento, anche in
+conformità agli standard internazionali, possono essere adottate modifiche con decreto delegato.".
+
+Dato dalla Nostra Residenza, addì 27 maggio 2026/1725 d.F.R.
+
+I CAPITANI REGGENTI
+Alice Mina – Vladimiro Selva
+
+IL SEGRETARIO DI STATO
+PER GLI AFFARI INTERNI
+Andrea Belluzzi
