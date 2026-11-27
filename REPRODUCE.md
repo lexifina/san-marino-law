@@ -55,3 +55,7 @@ Rebuilding twice from the same files gives the same `git rev-parse HEAD`.
 The scripts, the README and these notes were written by Claude Code with Claude Opus 5.5 (`claude-opus-5-5`), working
 for Lexifina. No AI model writes or changes legal text, and none runs when the repository is built or checked: the
 build is the Python in `tools/build/`, run as recorded here.
+
+## Archivio Leggi, Decreti e Regolamenti
+
+The acts of the archive are listed per year (search form, `P0_anno=<year>`), each record card read for type, number, date, publication date and in-force date, the PDF downloaded and its text layer split at "Art. N" lines. Acts with no in-force date or with no text layer (scans) are held; no OCR. One commit per act, dated 12:00 Europe/Rome on the in-force day (before 1970: 1970-01-01, real day in the subject and `In-force`).
