@@ -53,3 +53,7 @@ Rebuilding twice from the same files gives the same `git rev-parse HEAD`.
 ## AI
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
+
+## Archivio Leggi, Decreti e Regolamenti
+
+The acts of the archive are listed per year (search form, `P0_anno=<year>`), each record card read for type, number, date, publication date and in-force date, the PDF downloaded and its text layer split at "Art. N" lines. Acts with no in-force date or with no text layer (scans) are held; no OCR. One commit per act, dated 12:00 Europe/Rome on the in-force day (before 1970: 1970-01-01, real day in the subject and `In-force`).
