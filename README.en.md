@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** 65 testi coordinati on the main subjects of San Marino law, one edition each, updated between 20 January 2012 and 28 October 2026, holding 526 acts (409 different ones; some are printed in more than one text) and 7,535 articles, among them the Declaration of Citizens' Rights (Legge 8 luglio 1974 n.59) as amended to 2025; their footnotes name 394 amending acts. [`laws.csv`](laws.csv) lists every text with its date; [`data/acts.csv`](data/acts.csv) lists the acts in each text.
 
-**Archive of laws, decrees and regulations:** 3310 acts from the Consiglio Grande e Generale's archive, one commit each, dated noon on the in-force day the official record card states; folders by type and year (`<type>/<year>/<number>-<subject>/`, one file per article, `intestazione.md` for the preamble, `testo.md` when there are no articles): `decreti-consiliari/` (252), `decreti-delegati/` (1900), `decreti-legge/` (436), `decreti-reggenziali/` (98), `errata-corrige/` (152), `leggi/` (190), `leggi-costituzionali/` (10), `leggi-qualificate/` (26), `regolamenti/` (246). The text is the official PDF's own text layer, no OCR; held: no text layer (scan); no OCR: 52; fetch failed 3 times: 16; no in-force date on scheda: 7159. See `STRUCTURE.md`.
+**Archive of laws, decrees and regulations:** 3725 acts from the Consiglio Grande e Generale's archive, 1951 to 2026, one commit each, dated noon on the in-force day the official record card states, or on the act's own date when the card gives none (acts before 1970 are dated 1970-01-01, in date order, with their day in the `In-force` trailer); folders by type and year (`<type>/<year>/<number>-<subject>/`, one file per article, `intestazione.md` for the preamble, `testo.md` when there are no articles, `parte-<n>/` when an annexed text numbers its articles again): `leggi/` (338), `leggi-costituzionali/` (15), `leggi-qualificate/` (33), `decreti/` (164), `decreti-consiliari/` (254), `decreti-delegati/` (1936), `decreti-legge/` (438), `decreti-reggenziali/` (145), `regolamenti/` (250), `errata-corrige/` (152). The text is the official PDF's own text layer; a scan is read by OCR and its commit says so (`Text-source: OCR`). Of the 10,667 leggi, decreti and regolamenti the archive lists, 3,574 are here (33.5%). See `STRUCTURE.md`.
 
 Each text is a folder named after its subject, with one folder per act named by kind, year and number and one file per article (`lavoro/legge-1961-7/art-23.md` is Article 23 of Legge 17 febbraio 1961 n.7, the Labour Protection Law, in the labour collection); `index.txt` lists a text's files in reading order.
 
@@ -68,7 +68,7 @@ Every law-text commit is credited to `Segreteria Istituzionale (Consiglio Grande
 ## What it does not show
 
 - **Any edition before the current one.** The Consiglio keeps none; earlier wording is only in the footnotes.
-- **Laws not in a testo coordinato.** The Consiglio's archive has every law and decree as enacted; they are not here, and neither are case law, treaties or bills.
+- **Case law, treaties and bills.** They are not here.
 - **Pictures, tables drawn as graphics, page numbers and the PDF's layout.**
 - **Text the PDF itself garbles**: a few PDFs have letters with no Unicode mapping, shown as `�`; notes with no call and calls with no note are listed in [`data/issues.csv`](data/issues.csv).
 
