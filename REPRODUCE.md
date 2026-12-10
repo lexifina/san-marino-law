@@ -52,7 +52,7 @@ Rebuilding twice from the same files gives the same `git rev-parse HEAD`.
 
 ## AI
 
-The scripts, the README and these notes were written by Claude Code with Claude Opus 5.5 (`claude-opus-5-5`), working
+The scripts, the README and these notes were written by an AI model, working
 for Lexifina. No AI model writes or changes legal text, and none runs when the repository is built or checked: the
 build is the Python in `tools/build/`, run as recorded here.
 
