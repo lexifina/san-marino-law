@@ -83,20 +83,20 @@ def render(commits: list[tuple], today: str, fetched_on: str) -> dict[str, bytes
 
     laws_csv = _csv([['folder', 'title', 'updated', 'date_source', 'acts', 'articles', 'notes', 'senza_note_pdf',
                       'categories', 'source']] +
-                    [[i['dir'] + '/', i['title'], i['day'], i['date_source'], len(b['acts']), b['articles'], b['notes'],
+                    [['testi-coordinati/' + i['dir'] + '/', i['title'], i['day'], i['date_source'], len(b['acts']), b['articles'], b['notes'],
                       'yes' if i['senza'] else 'no', ' | '.join(i['categories']),
                       'https://www.consigliograndeegenerale.sm' + i['url']] for i, b in sorted(commits, key=lambda c: c[0]['dir'])])
     acts_csv = _csv([['folder', 'act', 'heading', 'date', 'articles']] +
-                    [[i['dir'] + '/', a['key'], a['head'], a['date'], a['articles']] for i, b in commits for a in b['acts']])
+                    [['testi-coordinati/' + i['dir'] + '/', a['key'], a['head'], a['date'], a['articles']] for i, b in commits for a in b['acts']])
     amend_csv = _csv([['text', 'file', 'note', 'section', 'act', 'act_date', 'line']] + sorted(rows))
     issues = []
     for i, b in commits:
         for n in b['missing_notes']:
-            issues.append([i['dir'] + '/', n, 'called in the text, but the PDF has no note with this number'])
+            issues.append(['testi-coordinati/' + i['dir'] + '/', n, 'called in the text, but the PDF has no note with this number'])
         for n in b['uncalled']:
-            issues.append([i['dir'] + '/', n, 'a note nothing in the text calls (kept in notes-uncalled.md)'])
+            issues.append(['testi-coordinati/' + i['dir'] + '/', n, 'a note nothing in the text calls (kept in notes-uncalled.md)'])
         if i['date_source'] in ('month', 'retrieved'):
-            issues.append([i['dir'] + '/', '', f"no full update date; dated by {i['date_source']}: {i['day']}"])
+            issues.append(['testi-coordinati/' + i['dir'] + '/', '', f"no full update date; dated by {i['date_source']}: {i['day']}"])
     issues_csv = _csv([['text', 'note', 'issue']] + issues)
 
     corpus = {

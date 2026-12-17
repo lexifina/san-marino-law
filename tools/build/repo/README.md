@@ -13,7 +13,7 @@ Fa parte di [lexifina/global-law](https://github.com/lexifina/global-law), un'un
 
 **Che cosa contiene ora:** 65 testi coordinati sulle principali materie del diritto sammarinese, un'edizione ciascuno, aggiornati tra il 20 gennaio 2012 e il 28 ottobre 2026, che comprendono 526 atti (409 distinti; alcuni sono riportati in più di un testo) e 7.535 articoli, tra cui la Dichiarazione dei diritti dei cittadini (Legge 8 luglio 1974 n.59) con le modifiche fino al 2025; le loro note indicano 394 atti modificativi. [`laws.csv`](laws.csv) elenca ogni testo con la sua data; [`data/acts.csv`](data/acts.csv) elenca gli atti di ciascun testo.
 
-Ogni testo è una cartella che prende il nome dalla sua materia, con una cartella per atto denominata per tipo, anno e numero e un file per articolo (`lavoro/legge-1961-7/art-23.md` è l'articolo 23 della Legge 17 febbraio 1961 n.7, Legge per la tutela del lavoro e dei lavoratori, nella raccolta in materia di lavoro); `index.txt` elenca i file di un testo in ordine di lettura.
+Ogni testo è una cartella in `testi-coordinati/` che prende il nome dalla sua materia, con una cartella per atto denominata per tipo, anno e numero e un file per articolo (`testi-coordinati/lavoro/legge-1961-7/art-23.md` è l'articolo 23 della Legge 17 febbraio 1961 n.7, Legge per la tutela del lavoro e dei lavoratori, nella raccolta in materia di lavoro); `index.txt` elenca i file di un testo in ordine di lettura.
 
 Il testo è in italiano, la lingua ufficiale di San Marino, così come lo pubblica il Consiglio. Una traduzione in inglese non fa parte di questo archivio.
 
@@ -21,10 +21,10 @@ Il testo è in italiano, la lingua ufficiale di San Marino, così come lo pubbli
 
 | Domanda | Comando |
 | --- | --- |
-| Ogni edizione dell'articolo 23 della Legge per la tutela del lavoro (una finora) | `git log -p --word-diff -- lavoro/legge-1961-7/art-23.md` |
+| Ogni edizione dell'articolo 23 della Legge per la tutela del lavoro (una finora) | `git log -p --word-diff -- testi-coordinati/lavoro/legge-1961-7/art-23.md` |
 | Quali atti hanno modificato la Legge, secondo le sue note? | `grep lavoro/legge-1961-7/ data/amendments.csv` |
 | Ogni edizione della raccolta in materia di lavoro, con il giorno a cui è aggiornata | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lavoro` |
-| L'articolo 23 nell'edizione vigente al 1° gennaio 2026 | `python tools/in_force_on.py 2026-01-01 lavoro/legge-1961-7 art-23` |
+| L'articolo 23 nell'edizione vigente al 1° gennaio 2026 | `python tools/in_force_on.py 2026-01-01 testi-coordinati/lavoro/legge-1961-7 art-23` |
 
 **Fuori da git** pubblichiamo questo archivio anche online, gratuitamente:
 
@@ -39,7 +39,7 @@ Entrambi gli assistenti leggono l'archivio tramite il connettore gratuito Global
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add san-marino/national/acts
-python3 tools/law.py show 2026-01-01 san-marino/national/acts/lavoro/legge-1961-7/art-23.md
+python3 tools/law.py show 2026-01-01 san-marino/national/acts/testi-coordinati/lavoro/legge-1961-7/art-23.md
 ```
 
 Aperto in Claude Code, Cursor, VS Code o Codex, il clone avvia anche un server MCP locale con gli stessi strumenti ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

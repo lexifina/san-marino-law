@@ -15,7 +15,7 @@ Fa parte di [lexifina/global-law](https://github.com/lexifina/global-law), un'un
 
 **Archivio leggi, decreti e regolamenti:** 11195 atti dall'Archivio del Consiglio Grande e Generale, dal 6 al 2026, uno per commit, datati a mezzogiorno del giorno di entrata in vigore indicato nella scheda ufficiale, o della data dell'atto quando la scheda non la indica (gli atti anteriori al 1970 sono datati 1970-01-01, in ordine di data, con il giorno nel trailer `In-force`); cartelle per tipo e anno (`<tipo>/<anno>/<numero>-<oggetto>/`, un file per articolo, `intestazione.md` per il preambolo, `testo.md` se non ci sono articoli, `parte-<n>/` quando un testo allegato numera di nuovo gli articoli): `leggi/` (1971), `leggi-costituzionali/` (19), `leggi-qualificate/` (38), `decreti/` (4385), `decreti-consiliari/` (587), `decreti-delegati/` (2391), `decreti-legge/` (448), `decreti-reggenziali/` (441), `regolamenti/` (374), `errata-corrige/` (193), `statuti/` (12), `ordinanze/` (62), `notifiche/` (196), `verbali/` (3), `altri-atti/` (75). Il testo è quello del PDF ufficiale con il suo strato di testo; una scansione è letta con OCR e il suo commit lo dice (`Text-source: OCR`). Delle 10667 leggi, decreti e regolamenti elencati dall'archivio, 10655 sono qui (99,9%). Si veda `STRUCTURE.md`.
 
-Ogni testo è una cartella che prende il nome dalla sua materia, con una cartella per atto denominata per tipo, anno e numero e un file per articolo (`lavoro/legge-1961-7/art-23.md` è l'articolo 23 della Legge 17 febbraio 1961 n.7, Legge per la tutela del lavoro e dei lavoratori, nella raccolta in materia di lavoro); `index.txt` elenca i file di un testo in ordine di lettura.
+Ogni testo è una cartella in `testi-coordinati/` che prende il nome dalla sua materia, con una cartella per atto denominata per tipo, anno e numero e un file per articolo (`testi-coordinati/lavoro/legge-1961-7/art-23.md` è l'articolo 23 della Legge 17 febbraio 1961 n.7, Legge per la tutela del lavoro e dei lavoratori, nella raccolta in materia di lavoro); `index.txt` elenca i file di un testo in ordine di lettura.
 
 Il testo è in italiano, la lingua ufficiale di San Marino, così come lo pubblica il Consiglio. Una traduzione in inglese non fa parte di questo archivio.
 
@@ -23,10 +23,10 @@ Il testo è in italiano, la lingua ufficiale di San Marino, così come lo pubbli
 
 | Domanda | Comando |
 | --- | --- |
-| Ogni edizione dell'articolo 23 della Legge per la tutela del lavoro (una finora) | `git log -p --word-diff -- lavoro/legge-1961-7/art-23.md` |
+| Ogni edizione dell'articolo 23 della Legge per la tutela del lavoro (una finora) | `git log -p --word-diff -- testi-coordinati/lavoro/legge-1961-7/art-23.md` |
 | Quali atti hanno modificato la Legge, secondo le sue note? | `grep lavoro/legge-1961-7/ data/amendments.csv` |
 | Ogni edizione della raccolta in materia di lavoro, con il giorno a cui è aggiornata | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lavoro` |
-| L'articolo 23 nell'edizione vigente al 1° gennaio 2026 | `python tools/in_force_on.py 2026-01-01 lavoro/legge-1961-7 art-23` |
+| L'articolo 23 nell'edizione vigente al 1° gennaio 2026 | `python tools/in_force_on.py 2026-01-01 testi-coordinati/lavoro/legge-1961-7 art-23` |
 
 **Fuori da git** pubblichiamo questo archivio anche online, gratuitamente:
 
@@ -42,7 +42,7 @@ Entrambi gli assistenti leggono l'archivio tramite il connettore gratuito Global
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add san-marino/national/acts
-python3 tools/law.py show 2026-01-01 san-marino/national/acts/lavoro/legge-1961-7/art-23.md
+python3 tools/law.py show 2026-01-01 san-marino/national/acts/testi-coordinati/lavoro/legge-1961-7/art-23.md
 ```
 
 Aperto in Claude Code, Cursor, VS Code o Codex, il clone avvia anche un server MCP locale con gli stessi strumenti ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

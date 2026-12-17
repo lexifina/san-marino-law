@@ -96,6 +96,8 @@ def main() -> None:
     low = []
     rec_all = []
     for did, folder in sorted(texts):
+        if show(f'{args.ref}:testi-coordinati/{folder}/index.txt'):  # the folder since 2026-12-17
+            folder = f'testi-coordinati/{folder}'
         names = [n for n in show(f'{args.ref}:{folder}/index.txt').split('\n') if n]
         body, full = [], []
         defs: dict[str, list[str]] = {}  # a note called from several files is written in each: count it once

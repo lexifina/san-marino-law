@@ -32,6 +32,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).parent
+TOP = 'testi-coordinati'  # every text's folder is testi-coordinati/<subject>/ (at the top level until 2026-12-17)
 CACHE = HERE / '.cache'
 SITE = 'https://www.consigliograndeegenerale.sm'
 COMMITTER = 'Lexifina <san-marino@lexifina.com>'
@@ -184,7 +185,7 @@ def build_text(item: dict) -> dict:
                 paras = r['notes'][n] or ['']
                 foot.append(f'[^{n}]: {paras[0]}'.rstrip())
                 foot += [f'    {p}' for p in paras[1:]]
-                rows += note_rows(coll, f'{coll}/{path}', n, paras)
+                rows += note_rows(coll, f'{TOP}/{coll}/{path}', n, paras)
         out[path] = '\n'.join(lines + ([''] + foot if foot else [])) + '\n'
     missing = sorted({n for path in order for l in files[path] for n in re.findall(r'\[\^(\d+)\]', l)} - set(r['notes']),
                      key=int)
@@ -199,7 +200,7 @@ def build_text(item: dict) -> dict:
         out['notes-uncalled.md'] = '\n'.join(lines) + '\n'
         order.append('notes-uncalled.md')
     out['index.txt'] = '\n'.join(order) + '\n'
-    files_full = {f'{coll}/{p}': t for p, t in out.items()}
+    files_full = {f'{TOP}/{coll}/{p}': t for p, t in out.items()}  # testi-coordinati/<subject>/ since 2026-12-17
     return {'files': files_full, 'rows': rows, 'acts': acts, 'missing_notes': missing, 'uncalled': left,
             'notes': len(r['notes']), 'articles': sum(len(a['articles']) for a in r['acts']), 'pages': r['pages']}
 

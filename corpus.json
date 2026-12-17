@@ -26,7 +26,7 @@
   },
   "legal_basis": "Legge 25 gennaio 1991 n.8 (diritto d'autore), art. 98(f): free reproduction, even in full, of the acts of the State and of public administrations",
   "citation": {
-    "file": "([a-z0-9-]+/[a-z-]+-[0-9]{4}-[0-9]+)/art-([0-9]+(?:-[a-z]+)?)(?:--[0-9]+)?\\.md",
+    "file": "(?:testi-coordinati/)?([a-z0-9-]+/[a-z-]+-[0-9]{4}-[0-9]+)/art-([0-9]+(?:-[a-z]+)?)(?:--[0-9]+)?\\.md",
     "cites": "(^|[^0-9A-Za-z])([Aa]rticol[oi]|[Aa]rt\\.) ?{n}([^0-9]|$)"
   },
   "tool": "tools/in_force_on.py"

@@ -53,7 +53,7 @@ BASE = 'https://www.consigliograndeegenerale.sm'
 ARCH = BASE + '/on-line/home/archivio-leggi-decreti-e-regolamenti'
 FILES = BASE + '/contents/instance18/files/document/'
 COMMITTER = ('Lexifina', 'san-marino-law@lexifina.com')
-FOLDER = 'dichiarazione-dei-diritti-dei-cittadini-e-dei'
+FOLDER = 'testi-coordinati/dichiarazione-dei-diritti-dei-cittadini-e-dei'  # at the top level until 2026-12-17
 UA = 'lexifina-law/1.0'
 
 # key, title, date of the act, archive document id, PDF file, sha256, in-force date, its basis, articles

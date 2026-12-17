@@ -15,7 +15,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **Archive of laws, decrees and regulations:** 11195 acts from the Consiglio Grande e Generale's archive, 6 to 2026, one commit each, dated noon on the in-force day the official record card states, or on the act's own date when the card gives none (acts before 1970 are dated 1970-01-01, in date order, with their day in the `In-force` trailer); folders by type and year (`<type>/<year>/<number>-<subject>/`, one file per article, `intestazione.md` for the preamble, `testo.md` when there are no articles, `parte-<n>/` when an annexed text numbers its articles again): `leggi/` (1971), `leggi-costituzionali/` (19), `leggi-qualificate/` (38), `decreti/` (4385), `decreti-consiliari/` (587), `decreti-delegati/` (2391), `decreti-legge/` (448), `decreti-reggenziali/` (441), `regolamenti/` (374), `errata-corrige/` (193), `statuti/` (12), `ordinanze/` (62), `notifiche/` (196), `verbali/` (3), `altri-atti/` (75). The text is the official PDF's own text layer; a scan is read by OCR and its commit says so (`Text-source: OCR`). Of the 10,667 leggi, decreti and regolamenti the archive lists, 10,655 are here (99.9%). See `STRUCTURE.md`.
 
-Each text is a folder named after its subject, with one folder per act named by kind, year and number and one file per article (`lavoro/legge-1961-7/art-23.md` is Article 23 of Legge 17 febbraio 1961 n.7, the Labour Protection Law, in the labour collection); `index.txt` lists a text's files in reading order.
+Each text is a folder in `testi-coordinati/` named after its subject, with one folder per act named by kind, year and number and one file per article (`testi-coordinati/lavoro/legge-1961-7/art-23.md` is Article 23 of Legge 17 febbraio 1961 n.7, the Labour Protection Law, in the labour collection); `index.txt` lists a text's files in reading order.
 
 The text is in Italian, San Marino's official language, as the Consiglio publishes it. An English translation is not part of this record.
 
@@ -23,10 +23,10 @@ The text is in Italian, San Marino's official language, as the Consiglio publish
 
 | Question | Command |
 | --- | --- |
-| Every edition of Article 23 of the Labour Protection Law (one so far) | `git log -p --word-diff -- lavoro/legge-1961-7/art-23.md` |
+| Every edition of Article 23 of the Labour Protection Law (one so far) | `git log -p --word-diff -- testi-coordinati/lavoro/legge-1961-7/art-23.md` |
 | Which acts changed the Law, as its footnotes name them? | `grep lavoro/legge-1961-7/ data/amendments.csv` |
 | Every edition of the labour collection, with the day it is updated to | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lavoro` |
-| Article 23 in the edition current on 1 January 2026 | `python tools/in_force_on.py 2026-01-01 lavoro/legge-1961-7 art-23` |
+| Article 23 in the edition current on 1 January 2026 | `python tools/in_force_on.py 2026-01-01 testi-coordinati/lavoro/legge-1961-7 art-23` |
 
 **Outside git**, we also host this record publicly, for free:
 
@@ -42,7 +42,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add san-marino/national/acts
-python3 tools/law.py show 2026-01-01 san-marino/national/acts/lavoro/legge-1961-7/art-23.md
+python3 tools/law.py show 2026-01-01 san-marino/national/acts/testi-coordinati/lavoro/legge-1961-7/art-23.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
