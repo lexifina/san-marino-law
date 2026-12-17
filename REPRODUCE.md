@@ -44,7 +44,7 @@ The site offers no bulk download: each testo coordinato is one download from its
 ```sh
 git rev-list --merges --count main                  # 0
 git log --format='%(trailers:key=In-force,valueonly)' main | grep . | sort -c -r   # dates never go back
-python tools/in_force_on.py 2026-10-29 nuovo-codice-penale/legge-1974-17 art-1
+python tools/in_force_on.py 2026-10-29 testi-coordinati/nuovo-codice-penale/legge-1974-17 art-1
 python tools/build/check_repo.py .                  # letters and digits against the PDFs (needs the files)
 ```
 
