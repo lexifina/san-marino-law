@@ -16,7 +16,8 @@ folder names are the Consiglio's own Italian names for each kind of act.
   (`testi-coordinati/lavoro/`, `testi-coordinati/codice-della-strada/`, `testi-coordinati/nuovo-codice-penale/`), each
   with one folder per act it prints, named by kind, year and number (`testi-coordinati/lavoro/legge-1961-7/`).
 - `data/`: tables (`acts.csv`: the acts in each testo coordinato; `amendments.csv`: the amending acts their notes name;
-  `issues.csv`, `stats.json`, `verification.json`, `source-sha256.tsv`).
+  `issues.csv`, `stats.json`, `verification.json`, `source-sha256.tsv`; `paths.json`: each testo coordinato's folder,
+  by the name it had at the top of the repository until 2026-12-17, in the form the shared publisher reads).
 - `tools/`: `in_force_on.py` reads a testo coordinato, one act in it or one article on a given day; `build/` holds the
   builder of the testi coordinati and its checks; `constitution/` the script that adds the Declaration of Citizens'
   Rights.
