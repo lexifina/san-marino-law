@@ -4,7 +4,9 @@
     python tools/in_force_on.py 2026-10-01 patrocinio-gratuito/legge-1884-12-20                         # one act in it
     python tools/in_force_on.py 2026-10-01 nuovo-codice-penale/legge-1974-17 art-1                      # one article
 
-Reads the `In-force:` trailers (the "aggiornato al" date of each edition). The Consiglio Grande e Generale keeps
+Reads the `In-force:` trailers (the "aggiornato al" date of each edition, or an act's own date); a commit whose
+In-force a later correction commit fixes (Kind: correction, Supersedes: <that commit>) is read on the correction's
+In-force day. The Consiglio Grande e Generale keeps
 only the current edition, so a date before a text's edition has no version here. The texts are in
 testi-coordinati/<subject>/; until 2026-12-17 each was at the top level (<subject>/), so commits before then hold it
 there. A text may be named either way (lavoro or testi-coordinati/lavoro). Standard library only.
@@ -24,13 +26,34 @@ def exists(commit: str, path: str) -> bool:
                                text=True, encoding='utf-8').stdout.strip())
 
 
+_REDATED: dict = {}
+
+
+def redated(branch: str) -> dict[str, str]:
+    """{commit: in-force day} from the correction commits on branch (Kind: correction) that name the commit in a
+    Supersedes trailer: its own In-force was wrong, and the correction's In-force is the day its text took effect. The
+    commit keeps its place in the history; the newest correction wins."""
+    key = branch
+    if key not in _REDATED:
+        fmt = '%(trailers:key=Supersedes,valueonly,separator=%x1f)%x1e%(trailers:key=In-force,valueonly,separator=)%x1d'
+        out: dict[str, str] = {}
+        for rec in git('log', '--no-merges', '--grep=^Kind: *correction', f'--format={fmt}', branch).split('\x1d'):
+            sup, _, day = rec.strip('\n').partition('\x1e')
+            for h in sup.split('\x1f'):
+                if h.strip() and day.strip():
+                    out.setdefault(h.strip(), day.strip())
+        _REDATED[key] = out
+    return _REDATED[key]
+
+
 def commit_on(day: str, *paths: str) -> tuple[str | None, str | None]:
     """The last commit on or before `day` that touched one of `paths`, and the earliest date known for them."""
     fmt = '%H%x1f%(trailers:key=In-force,valueonly,separator=)'
     earliest = None
+    fix = redated('main')
     for line in git('log', '--first-parent', f'--format={fmt}', 'main', '--', *paths).splitlines():
         h, d = (line.split('\x1f') + [''])[:2]
-        d = d.strip()
+        d = fix.get(h, d.strip())
         if not d:
             continue
         earliest = d
